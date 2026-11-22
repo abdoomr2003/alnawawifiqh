@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بابُ النَّعْتِ — الدرس ١٨ من حقيبة المشجرات والتمرينات على الآجرومية ونظمها — فضيلة الشيخ الدكتور بشير الدماطي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#faf7ef;
+  --card:#ffffff;
+  --ink:#26241d;
+  --muted:#6b6455;
+  --green-900:#0d3b2a;
+  --green-700:#175139;
+  --green-600:#1e6a4f;
+  --green-100:#e6f0e9;
+  --gold-900:#8a6414;
+  --gold-700:#b08a2e;
+  --gold-500:#c9a227;
+  --gold-200:#ead9a8;
+  --gold-050:#faf3df;
+  --blue-700:#31567d;
+  --maroon-700:#7a3040;
+  --line:#e3dbc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Amiri','Traditional Arabic','Sakkal Majalla',serif;
+  font-size:19px;
+  line-height:2.05;
+  direction:rtl;
+}
+.page{max-width:920px;margin:0 auto;padding:0 20px 70px}
+
+/* ============ الغلاف ============ */
+.cover{
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201,162,39,.20), transparent 62%),
+    linear-gradient(168deg,#10402c 0%, #175139 48%, #0a2c1f 100%);
+  color:#f3ecd8;
+  padding:64px 22px;
+  min-height:96vh;
+  display:flex;align-items:center;justify-content:center;
+}
+.cover-frame{
+  position:relative;
+  width:100%;max-width:660px;
+  text-align:center;
+  padding:60px 40px 46px;
+  border:1.5px solid rgba(201,162,39,.8);
+  border-radius:4px;
+  box-shadow:0 0 0 7px rgba(201,162,39,.12), inset 0 0 0 1px rgba(201,162,39,.35), inset 0 0 70px rgba(0,0,0,.28);
+}
+.cover-frame::before{
+  content:'';position:absolute;inset:11px;
+  border:3px double rgba(201,162,39,.55);
+  border-radius:3px;pointer-events:none;
+}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-500)}
+.corner.c1{top:20px;right:20px;border-top-width:3px;border-right-width:3px}
+.corner.c2{top:20px;left:20px;border-top-width:3px;border-left-width:3px}
+.corner.c3{bottom:20px;right:20px;border-bottom-width:3px;border-right-width:3px}
+.corner.c4{bottom:20px;left:20px;border-bottom-width:3px;border-left-width:3px}
+.cover-basmala{font-size:22px;color:var(--gold-200);margin-bottom:6px}
+.cover-series{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:15px;letter-spacing:.5px;
+  color:var(--gold-200);
+  margin:18px 0 4px;
+}
+.cover-title{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:58px;font-weight:700;
+  color:#f7ead0;
+  margin:10px 0 2px;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover-sub{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#d9e8dd;margin:6px 0 4px;
+}
+.cover-speaker{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#f7ead0;
+  margin:16px 0 2px;
+}
+.cover-speaker .by{color:var(--gold-200);font-size:14.5px;letter-spacing:.4px}
+.cover-author{font-size:18px;color:#e9dfc2;margin-top:22px;line-height:1.9}
+.cover-author b{color:#f7ead0}
+.cover-link{
+  display:inline-block;
+  margin-top:26px;
+  padding:10px 30px;
+  border:1.5px solid var(--gold-500);
+  border-radius:99px;
+  color:#f7ead0;
+  text-decoration:none;
+  font-family:'Reem Kufi',sans-serif;
+  font-size:16px;
+  background:rgba(201,162,39,.10);
+  transition:background .2s;
+}
+.cover-link:hover{background:rgba(201,162,39,.24)}
+.cover-note{margin-top:26px;font-size:14.5px;color:#c8d4c6}
+.orn{display:block;margin:14px auto}
+
+/* ============ الفهرس ============ */
+.toc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:30px 34px 24px;
+  margin:40px 0 10px;
+  box-shadow:0 1px 2px rgba(60,50,20,.05);
+}
+.toc h2{
+  font-family:'Reem Kufi',sans-serif;
+  color:var(--green-900);
+  text-align:center;
+  margin:0 0 6px;
+  font-size:29px;
+}
+.toc ol{list-style:none;padding:0;margin:14px 0 0}
+.toc li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.toc .t-num{
+  background:var(--green-700);color:#fff;
+  min-width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:none;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc a:hover{color:var(--green-700)}
+.toc .dots{flex:1;border-bottom:2px dotted var(--gold-500);opacity:.55;transform:translateY(2px)}
+.toc ul.sub{list-style:none;margin:2px 0 6px;padding-right:44px}
+.toc ul.sub li{padding:2px 0}
+.toc ul.sub a{font-weight:400;color:var(--muted);font-size:17px}
+.toc ul.sub li::before{content:'—';color:var(--gold-700);margin-left:8px}
+
+/* ============ العناوين والأقسام ============ */
+section{margin:52px 0}
+.sec-head{
+  display:flex;align-items:center;gap:15px;
+  border-bottom:3px double var(--gold-500);
+  padding-bottom:10px;margin-bottom:20px;
+}
+.sec-num{
+  width:46px;height:46px;flex:none;border-radius:13px;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-size:23px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+h2{font-family:'Reem Kufi',sans-serif;color:var(--green-900);font-size:30px;margin:0}
+h3{
+  font-family:'Reem Kufi',sans-serif;color:var(--green-700);
+  font-size:23px;margin:34px 0 10px;
+}
+h3::before{
+  content:'';display:inline-block;width:11px;height:11px;
+  background:var(--gold-500);transform:rotate(45deg);
+  margin-left:10px;vertical-align:middle;
+}
+p{margin:0 0 14px}
+b,strong{color:var(--green-900)}
+.term{color:var(--gold-900);font-weight:700}
+.mark{color:var(--gold-900);font-weight:700}
+.ayq{color:var(--green-900);font-weight:700}
+.back-top{
+  display:block;text-align:left;
+  font-size:14.5px;color:var(--muted);
+  text-decoration:none;margin-top:18px;
+}
+.back-top:hover{color:var(--green-700)}
+
+/* ============ الصناديق ============ */
+.box{border-radius:12px;padding:18px 22px 15px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.tag{
+  display:inline-block;font-size:14px;font-weight:600;
+  padding:1px 15px;border-radius:99px;margin-bottom:9px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.matn{
+  background:linear-gradient(180deg,#fdf9ee,#f9f1da);
+  border:1.5px solid var(--gold-500);border-right-width:6px;
+}
+.matn .tag{background:var(--gold-700);color:#fff}
+.matn p{font-size:22px;font-weight:700;margin:0;color:#4a3b12;line-height:2.15}
+.matn p .src{display:block;font-size:15px;font-weight:400;color:var(--gold-900);margin-top:6px}
+.poem{margin:2px 0 0;text-align:center}
+.poem .ln{font-size:21px;font-weight:700;color:#4a3b12;line-height:2.35}
+.quran{background:linear-gradient(180deg,#eff6f1,#e8f1eb);border:1px solid #bcd8c6;border-right:5px solid var(--green-700)}
+.quran .tag{background:var(--green-700);color:#fff}
+.quran .ayah{font-size:23px;font-weight:700;color:var(--green-900);margin:0;line-height:2.1}
+.quran .ref{display:block;font-size:15px;color:var(--gold-900);margin-top:7px;font-weight:700}
+.note{background:#fff8e6;border:1.5px dashed var(--gold-500)}
+.note .tag{background:#fff;color:var(--gold-900);border:1px solid var(--gold-500)}
+.example{background:#fff;border:1px dashed #cbbf9d}
+.example .tag{background:#efe5c5;color:#6b5518}
+
+/* ============ أسئلة وأجوبة ============ */
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 20px 13px;margin:20px 0}
+.q{font-weight:700;color:var(--green-900)}
+.q .q-badge{background:var(--green-700)}
+.a{margin-top:9px;border-top:1px dashed var(--line);padding-top:10px}
+.a .q-badge{background:var(--gold-700)}
+.q-badge{
+  display:inline-block;color:#fff;font-size:13.5px;font-weight:600;
+  padding:1px 13px;border-radius:99px;margin-left:9px;
+  font-family:'Reem Kufi',sans-serif;vertical-align:middle;
+}
+
+/* ============ المخططات ============ */
+.diagram{
+  background:linear-gradient(180deg,#fffdf7,#faf7ef);
+  border:1px solid var(--line);border-radius:14px;
+  padding:22px 20px 16px;margin:26px 0;
+}
+.diagram figcaption,.diagram .dcap{
+  text-align:center;font-size:15.5px;color:var(--gold-900);
+  margin-top:14px;font-weight:700;
+}
+.tree-root{
+  max-width:420px;margin:0 auto;text-align:center;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;
+  padding:11px 20px;border-radius:12px;font-size:19px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.tree-root.gold{background:var(--gold-700)}
+.tree-stem{width:3px;height:26px;background:var(--gold-500);margin:0 auto}
+.tree-row{display:flex;gap:14px;position:relative;padding-top:26px}
+.tree-row.cols-2::before{right:25%;left:25%}
+.tree-row.cols-3::before{right:16.66%;left:16.66%}
+.tree-row.cols-4::before{right:12.5%;left:12.5%}
+.tree-row.cols-5::before{right:10%;left:10%}
+.tree-row::before{
+  content:'';position:absolute;top:0;height:3px;
+  background:var(--gold-500);
+}
+.node{
+  position:relative;flex:1;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;
+  padding:13px 13px 11px;text-align:center;
+}
+.node::before{
+  content:'';position:absolute;top:-26px;right:50%;
+  transform:translateX(50%);width:3px;height:26px;
+  background:var(--gold-500);
+}
+.node .n-title{font-family:'Reem Kufi',sans-serif;font-size:18.5px;color:var(--green-900);font-weight:600;margin-bottom:5px}
+.node .n-sub{font-size:16px;color:#54503f;line-height:1.95}
+.node .n-sub ul{margin:4px 0 0;padding-right:18px;text-align:right}
+.node.green{border-color:var(--green-600);background:#f3f9f5}
+.node.blue{border-color:var(--blue-700);background:#eff5fa}
+.node.maroon{border-color:var(--maroon-700);background:#faf1f3}
+.node.goldb{border-color:var(--gold-700);background:#fdf8e9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{
+  display:inline-block;background:var(--green-700);color:#fff;
+  border-radius:99px;padding:3px 18px;font-weight:700;font-size:17px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.chip.blue{background:var(--blue-700)}
+.chip.gold{background:var(--gold-700)}
+.chip.plain{background:#fff;color:var(--green-900);border:1.5px solid var(--green-600)}
+.flow-lane{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;margin-top:14px;
+}
+.flow-lane .fa{color:var(--gold-700);font-weight:700;font-size:20px}
+.flow-lane .lane-note{flex-basis:100%;font-size:16px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+@media (max-width:720px){
+  .tree-row{flex-direction:column;gap:26px}
+  .tree-row::before,.node::before{display:none}
+}
+
+/* ============ الجداول ============ */
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th{
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-weight:500;
+  padding:9px 12px;border:1px solid #10402c;font-size:16.5px;
+}
+td{border:1px solid var(--line);padding:8px 12px;background:#fff;vertical-align:top;line-height:1.9}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+
+/* ============ الخلاصة ============ */
+.summary-points{margin:0;padding-right:22px}
+.summary-points li{margin-bottom:10px}
+
+/* ============ الطباعة ============ */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{font-size:12.5pt;background:#fff}
+  .no-print{display:none!important}
+  .cover{min-height:auto;padding:90px 20px;page-break-after:always}
+  section{margin:26pt 0}
+  .box,.diagram,.qa,.table-wrap,figure{page-break-inside:avoid}
+  h2,h3{page-break-after:avoid}
+  a{color:inherit;text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ==================== الغلاف ==================== -->
+<header class="cover" id="cover">
+  <div class="cover-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="cover-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-series">سِلْسِلَة: حقيبة المشجرات والتمرينات على الآجرومية ونظمها</div>
+    <h1 class="cover-title">بابُ النَّعْتِ</h1>
+    <div class="cover-sub">الدرس ١٨: أولُ أبوابِ التوابعِ — تابعٌ يتبعُ المنعوتَ في إعرابِه وتعريفِه وتنكيرِه، حقيقيًّا وسببيًّا</div>
+    <div class="cover-speaker"><span class="by">إلقاءُ وشرحُ</span> فضيلةِ الشيخِ الدكتورِ بشير الدماطي <span class="by">حفظه الله</span></div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-author">
+      شرحٌ وتدريباتٌ على متنِ <b>المقدّمةِ الآجروميّةِ</b><br>
+      لصاحبِها الإمامِ <b>محمدِ بنِ محمدِ بنِ داودَ الصنهاجيِّ</b> «ابنِ آجروم» النحويِّ <b>(٦٧٢ – ٧٢٣ هـ)</b><br>
+      ومنظومتِها للعلامةِ النحويِّ <b>محمدِ بنِ آبِّه الشنقيطيِّ</b>
+    </div>
+    <a class="cover-link" href="https://www.youtube.com/watch?v=cd6lKjs3wDU" target="_blank" rel="noopener">⬥ الدرس الأصلي على يوتيوب ⬥</a>
+    <div class="cover-note">تحريرٌ كتابيٌّ مُعادُ صياغتِه من التفريغ الصوتي للدرس — للمراجعة والاستعمال الدراسي</div>
+  </div>
+</header>
+
+<main class="page">
+
+<!-- ==================== الفهرس ==================== -->
+<nav class="toc" id="toc">
+  <h2>فهرسُ المحتويات</h2>
+  <svg class="orn" width="200" height="16" viewBox="0 0 200 16" aria-hidden="true">
+    <line x1="4" y1="8" x2="76" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+    <path d="M100 1 L107 8 L100 15 L93 8 Z" fill="none" stroke="#b08a2e" stroke-width="1.4"/>
+    <line x1="124" y1="8" x2="196" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+  </svg>
+  <ol>
+    <li><span class="t-num">١</span><a href="#s1">افتتاحيةُ الدرسِ — بابُ التوابعِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٢</span><a href="#s2">نصُّ المتنِ ونظمُ الشنقيطيِّ</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s2a">متنُ ابنِ آجرومٍ: النعتُ والمعرفةُ والنكرةُ</a></li>
+        <li><a href="#s2b">أبياتُ الناظمِ في البابِ الثلاثةِ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٣</span><a href="#s3">النعتُ الحقيقيُّ وأمورُ المتابعةِ الأربعةُ</a><span class="dots"></span></li>
+    <li><span class="t-num">٤</span><a href="#s4">تطبيقاتٌ إعرابيّةٌ على النعتِ الحقيقيِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٥</span><a href="#s5">النعتُ السببيُّ</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s5a">حقيقتُه وعلامتُه الشكليّةُ</a></li>
+        <li><a href="#s5b">تطبيقاتُه بإعرابٍ كاملٍ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٦</span><a href="#s6">تطبيقاتٌ قرآنيّةٌ ونحويّةٌ على النعتِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٧</span><a href="#s7">مطابقةُ النعتِ للمنعوتِ — أسئلةٌ وأجوبةُ</a><span class="dots"></span></li>
+    <li><span class="t-num">٨</span><a href="#s8">النعتُ الجملةُ وشبهُ الجملةِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٩</span><a href="#s9">خلاصةُ الدرس</a><span class="dots"></span></li>
+  </ol>
+</nav>
+
+<!-- ==================== ١: افتتاحية ==================== -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">١</span><h2>افتتاحيةُ الدرسِ — بابُ التوابعِ</h2></div>
+
+  <p>الحمدُ للهِ حمدًا كما ينبغي لجلالِه وكمالِه، وصلاتُه وسلامُه على النبيِّ المصطفى وآلِه، وبعدُ: فحيّاكم اللهُ أيها الإخوةُ الكرامُ والأخواتُ الكريماتُ مع درسٍ جديدٍ من دروسِ متنِ الآجروميّةِ. ودرسُ اليومَ هو عن <b>النعتِ</b>؛ فسيبدأُ ابنُ آجرومٍ بالنعتِ مفتتحًا به <b>بابَ التوابعِ</b>.</p>
+
+  <p>والتوابعُ <b>أربعةُ أنواعٍ</b> كما سيأتي، وقد سُمّيت <span class="term">توابعَ</span> لأنها <b>تتبعُ ما قبلَها في أمورٍ عدّةٍ أهمُّها الإعرابُ</b>: فأهمُّ هذه الأمورِ أن يكونَ التابعُ مثلَ متبوعِه في الإعرابِ؛ إذًا إذا كان متبوعُه مرفوعًا يكونُ التابعُ مرفوعًا. والتابعُ قد يكونُ <span class="mark">نعتًا</span>، وقد يكونُ <span class="mark">عطفًا</span>، وقد يكونُ <span class="mark">توكيدًا</span>، وقد يكونُ <span class="mark">بدلًا</span>؛ فهذه التوابعُ كلُّها تتبعُ ما قبلَها في الإعرابِ بالأساسِ، وربما في أمورٍ أُخرى على تفصيلٍ سيأتي في كلِّ بابٍ على حِدةٍ.</p>
+
+  <figure class="diagram">
+    <div class="tree-root">التوابعُ — أربعةُ أنواعٍ</div>
+    <div class="tree-stem"></div>
+    <div class="tree-row cols-4">
+      <div class="node green"><div class="n-title">النعتُ</div><div class="n-sub">أولُها وأولُ ما ذكرَه ابنُ آجرومٍ<br><b>موضوعُ هذا الدرسِ</b></div></div>
+      <div class="node blue"><div class="n-title">العطفُ</div><div class="n-sub">ثاني التوابعِ<br>بحروفِه العشرةِ</div></div>
+      <div class="node maroon"><div class="n-title">التوكيدُ</div><div class="n-sub">ثالث التوابعِ</div></div>
+      <div class="node goldb"><div class="n-title">البدلُ</div><div class="n-sub">رابع التوابعِ</div></div>
+    </div>
+    <figcaption>شكل (١): سمّيت توابعَ لأنها تتبعُ ما قبلَها في أمورٍ أهمُّها الإعرابُ</figcaption>
+  </figure>
+
+  <div class="box note"><span class="tag">لماذا الكلامُ على التعريفِ والتنكيرِ هنا؟</span><p style="margin:0">البابُ الأولُ الذي ذكرَه ابنُ آجرومٍ هو <b>بابُ النعتِ</b> من التوابعِ، وفي حديثِه عن بابِ النعتِ تكلمَ أيضًا عن <b>التعريفِ والتنكيرِ</b>؛ لأنه قال في تعريفِ النعتِ إنه <b>يتبعُ منعوتَه في التعريفِ والتنكيرِ</b>، ومن ثَمَّ جرَّه هذا إلى حديثٍ عن المعرفةِ والنكرةِ. وسنقرأُ أولًا ما قالَه ابنُ آجرومٍ، ثم ننتقلُ إلى ما قالَه الناظمُ محمدُ بنُ آبِّه الشنقيطيُّ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: افتتاحيةُ الدرسِ — بابُ التوابعِ -->
+<aside class="tq-wrap" data-tq-anchor="s1">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">افتتاحيةُ الدرسِ — بابُ التوابعِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>التوابعُ في النحوِ أربعةُ أنواعٍ على ما قرَّرَه الدرسُ، فلماذا سُمّيت هذه الأربعةُ توابعَ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنها تتبعُ ما قبلَها في أمورٍ عدّةٍ أهمُّها الإعرابُ</span>
+            <span class="tq-why">هكذا قرَّرَ الدرسُ: فأهمُّ الأمورِ التي تتبعُ فيها التابعُ متبوعَه أن يوافقَه في إعرابِه؛ فإذا كان متبوعُه مرفوعًا كان التابعُ مرفوعًا، ونحوُ ذلك في النصبِ والخفضِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها تأتي في الجملةِ قبلَ متبوعاتِها</span>
+            <span class="tq-why">هذا عكسُ الواقعِ؛ فالتابعُ — ومنه النعتُ — يأتي بعدَ متبوعِه، فالنعتُ مثلًا يقعُ بعدَ منعوتِه لا قبله.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها تتبعُ ما قبلَها في اللفظِ لا في الإعرابِ</span>
+            <span class="tq-why">الإعرابُ هو أهمُّ ما تتبعُ فيه التوابعُ ما قبلَها بنصِّ الدرسِ، فالمتابعةُ حقيقيةٌ في الإعرابِ أصلًا لا مجردُ مشابهةٍ لفظيّةٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها لا محلَّ لها من الإعرابِ</span>
+            <span class="tq-why">عدمُ محلِّ الإعرابِ حكمٌ يخصُّ الجملَ لا التوابعَ الأربعةَ؛ فالتوابعُ معربةٌ تتبعُ متبوعاتِها في الإعرابِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٢: المتن والنظم ==================== -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">٢</span><h2>نصُّ المتنِ ونظمُ الشنقيطيِّ</h2></div>
+
+  <h3 id="s2a">متنُ ابنِ آجرومٍ: النعتُ والمعرفةُ والنكرةُ</h3>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«النَّعتُ: تابعٌ للمنعوتِ في رفعِهِ، ونصبِهِ، وخفضِهِ، وتعريفِهِ، وتنكيرِهِ. تقولُ: قامَ زيدٌ العاقلُ، ورأيتُ زيدًا العاقلَ، ومررتُ بزيدٍ العاقلِ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>ثم تكلمَ ابنُ آجرومٍ عن المعرفةِ فقال:</p>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«والمعرِفةُ خمسةُ أشياءَ: الاسمُ المضمرُ، نحوُ: أنا وأنتَ، والاسمُ العلمُ، نحوُ: زيدٌ ومكةَ، والاسمُ المبهمُ، نحوُ: هذا وهذهِ وهؤلاءِ، والاسمُ الذي فيه الألفُ واللامُ، نحوُ: الرجلُ والغلامُ، وما أُضيفَ إلى واحدٍ من هذه الأربعةِ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>ثم تكلمَ على النكرةِ فقال:</p>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«والنَّكِرةُ: كلُّ اسمٍ شائعٍ في جنسِهِ لا يختصُّ به واحدٌ دونَ آخرَ، وتقريبُهُ: كلُّ ما صحَّ دخولُ الألفِ واللامِ عليه، نحوُ: الرجلُ والفرسُ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: متنُ ابنِ آجرومٍ: النعتُ والمعرفةُ والنكرةُ -->
+<aside class="tq-wrap" data-tq-anchor="s2a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">متنُ ابنِ آجرومٍ: النعتُ والمعرفةُ والنكرةُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>بحسبِ نصِّ المتنِ، النعتُ تابعٌ للمنعوتِ في أمورٍ عدَّها ابنُ آجرومٍ؛ أيُّ الآتي يجمعُها كما وردت في المتنِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">رفعِهِ ونصبِهِ وخفضِهِ وتعريفِهِ وتنكيرِهِ</span>
+            <span class="tq-why">هذا نصُّ المتنِ: «النعتُ تابعٌ للمنعوتِ في رفعِهِ ونصبِهِ وخفضِهِ وتعريفِهِ وتنكيرِهِ»، ومن أمثلتِهِ: قامَ زيدٌ العاقلُ، ورأيتُ زيدًا العاقلَ، ومررتُ بزيدٍ العاقلِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">إعرابِهِ وتعريفِهِ وعددِهِ وتذكيرِهِ وتأنيثِهِ</span>
+            <span class="tq-why">العددُ والتذكيرُ والتأنيثُ من الأمورِ الأربعةِ التي فصَّلها الشيخُ في شرحِهِ للنعتِ الحقيقيِّ، وليست منصوصةً في لفظِ المتنِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">رفعِهِ ونصبِهِ وجرِّهِ وبنائِهِ</span>
+            <span class="tq-why">البناءُ ليس من أمورِ متابعةِ النعتِ؛ فالمتنُ نصَّ على الرفعِ والنصبِ والخفضِ والتعريفِ والتنكيرِ، والنعتُ تابعٌ معربٌ لا يُبنى.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تعريفِهِ وتنكيرِهِ فقط دون إعرابِهِ</span>
+            <span class="tq-why">المتابعةُ في الإعرابِ أولُ ما ذكرَه المتنُ وأهمُّه؛ فذكرُ الرفعِ والنصبِ والخفضِ صريحٌ في كلامِ ابنِ آجرومٍ فلا يصحُّ حذفُه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s2b">أبياتُ الناظمِ في البابِ الثلاثةِ</h3>
+
+  <p>وأنشدَ الناظمُ العلامةُ محمدُ بنُ آبِّه الشنقيطيُّ بابَ النعتِ فقال:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">النعتُ قَدْ قَالَ ذَوُو الأَلْبَابِ … يَتِّبِعُ لِلْمَنْعُوتِ فِي الإِعْرَابِ</div>
+      <div class="ln">كَذَاكَ فِي التَّعْرِيفِ وَالتَّنْكِيرِ … كَجَاءَ زَيْدٌ صَاحِبُ الأَمِيرِ</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <p>ثم تكلمَ على المعرفةِ والنكرةِ فقال:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">وَاعْلَمْ هُدِيتَ الرُّشْدَ إِنَّ المَعْرِفَهْ … خَمْسَةُ أَشْيَا عِنْدَ أَهْلِ المَعْرِفَهْ</div>
+      <div class="ln">وَهْيَ الضَّمِيرُ ثُمَّ الاسمُ العَلَمُ … وَذُو الأَدَاةِ ثُمَّ الاسمُ المُبْهَمُ</div>
+      <div class="ln">وَمَا إِلَى أَحَدِ هَذِي الأَرْبَعَهْ … أُضِيفَ فَافْهَمِ المِثَالَ وَاتْبَعَهْ</div>
+      <div class="ln">نَحْوُ: أَنَا، وَهِنْدٌ، وَالْغُلَامُ وَذَاكْ … وَابْنُ عَمِّنَا الهَمَامْ</div>
+      <div class="ln">وَإِنْ تَرَ اسْمًا شَائِعًا فِي جِنْسِهِ … وَلَمْ يُعَيِّنْ وَاحِدًا بِنَفْسِهِ</div>
+      <div class="ln">فَهْوَ المُنَكَّرُ، وَمَهْمَا تُرِدْ … تَقْرِيبَ حَدِّهِ لِفَهْمِ المُبْتَدِ</div>
+      <div class="ln">فَكُلُّ مَا لِلْأَلِفِ وَاللَّامِ يَصْلَحْ … كَالْفَرَسِ وَالْغُلَامِ</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <p>نلاحظُ هنا أنَّ الناظمَ تكلمَ على النعتِ، ثم على المعرفةِ بأنواعِها المختلفةِ، ثم على النكرةِ: أنَّها اسمٌ شائعٌ في جنسِه لا يدلُّ على معيَّنٍ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٣: النعت الحقيقي ==================== -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">٣</span><h2>النعتُ الحقيقيُّ وأمورُ المتابعةِ الأربعةُ</h2></div>
+
+  <p>بدايةً نتكلمُ أولًا على النعتِ كما قلنا: فالنعتُ <b>من التوابعِ</b>، والنعتُ يأتي بعدَ منعوتِه، والنعتُ يعني <span class="term">الصفةَ</span>. <b>ويشترطُ في النعتِ أن يكونَ وصفًا مشتقًّا</b> — يعني أن يكونَ من المشتقاتِ: <span class="mark">اسمَ فاعلٍ، واسمَ مفعولٍ، وصيغةَ مبالغةٍ، وصفةً مشبهةً، وأفعلَ تفضيلٍ</span>… إلى آخرِه؛ فالمهمُّ أن يكونَ <b>مشتقًّا</b>؛ لأنَّ المشتقَّ من الأسماءِ هو الذي يؤدي معنى <b>الوصفِ</b>.</p>
+
+  <p>ويتبعُ النعتُ منعوتَه السابقَ عليه في <b>أمورٍ أربعةٍ</b>:</p>
+
+  <figure class="diagram">
+    <div class="cards">
+      <div class="node green"><div class="n-title">١. الإعرابُ</div><div class="n-sub">إذا كان المنعوتُ مرفوعًا كان النعتُ مرفوعًا، ومنصوبًا فمنصوبًا، ومخفوضًا (مجرورًا) فكذلك</div></div>
+      <div class="node blue"><div class="n-title">٢. التعريفُ والتنكيرُ</div><div class="n-sub">معرفةً بعدَ معرفةٍ ونكرةً بعدَ نكرةٍ</div></div>
+      <div class="node maroon"><div class="n-title">٣. التأنيثُ والتذكيرُ</div><div class="n-sub">مذكَّرًا للمذكَّرِ ومؤنَّثًا للمؤنَّثِ</div></div>
+      <div class="node goldb"><div class="n-title">٤. العددُ</div><div class="n-sub">إفرادًا وتثنيةً وجمعًا: إذا كان المنعوتُ مفردًا كان النعتُ مفردًا، وإن كان جمعًا فجمعًا، وهكذا</div></div>
+    </div>
+    <div class="dcap">شكل (٢): الأمورُ الأربعةُ التي يتبعُ فيها النعتُ الحقيقيُّ منعوتَه</div>
+  </figure>
+
+  <div class="box note"><span class="tag">تنبيهٌ — قيدُ الأمورِ الأربعةِ</span><p style="margin:0">هذا كلُّه <b>إذا كان النعتُ نعتًا حقيقيًّا</b>؛ لأنَّ النعتَ نوعانِ: <b>نعتٌ حقيقيٌّ</b> وهو الأصلُ في بابِ النعتِ، <b>ونعتٌ سببيٌّ</b> سنتعرضُ له بعدُ قليلٍ. فأما النعتُ الحقيقيُّ فهو كما ذكرنا يتبعُ منعوتَه في أمورٍ أربعةٍ: في الإعرابِ، وفي التعريفِ والتنكيرِ، وفي الإفرادِ والتثنيةِ والجمعِ، وفي التأنيثِ والتذكيرِ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: النعتُ الحقيقيُّ وأمورُ المتابعةِ الأربعةُ -->
+<aside class="tq-wrap" data-tq-anchor="s3">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">النعتُ الحقيقيُّ وأمورُ المتابعةِ الأربعةُ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>النعتُ الحقيقيُّ يتبعُ منعوتَه في أمورٍ أربعةٍ؛ أيُّ مجموعةٍ من الآتي تجمعُ الأمورَ الأربعةَ كما عدَّها الدرسُ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">الإعرابُ، والتعريفُ والتنكيرُ، والتأنيثُ والتذكيرُ، والعددُ</span>
+            <span class="tq-why">هذه هي الأمورُ الأربعةُ: يوافقُ النعتُ منعوتَه في الإعرابِ، ويكونُ معرفةً بعدَ معرفةٍ ونكرةً بعدَ نكرةٍ، ومؤنَّثًا للمؤنَّثِ ومذكَّرًا للمذكَّرِ، ومفردًا وتثنيةً وجمعًا بحسبِ منعوتِه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الإعرابُ، والتعريفُ والتنكيرُ، والبناءُ، والعددُ</span>
+            <span class="tq-why">البناءُ ليس من الأمورِ الأربعةِ؛ فالنعتُ تابعٌ معربٌ يتبعُ منعوتَه في إعرابِه، ولا مدخلَ للبناءِ في أمورِ المتابعةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الإعرابُ، والتعريفُ والتنكيرُ، والصرفُ، والعددُ</span>
+            <span class="tq-why">الصرفُ ليس من الأمورِ الأربعةِ؛ وقد عدَّ الدرسُ الإعرابَ والتعريفَ والتنكيرَ والتأنيثَ والتذكيرَ والعددَ فحسب.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">التعريفُ والتنكيرُ، والتأنيثُ والتذكيرُ، والعددُ، دون الإعرابِ</span>
+            <span class="tq-why">الإعرابُ أولُ الأمورِ الأربعةِ وأهمُّها؛ إذ به استقرت تسميةُ التوابعِ كلِّها، فلا يصحُّ إسقاطُه من جملتها.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>لماذا يُشترطُ في النعتِ أن يكونَ وصفًا مشتقًّا؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ المشتقَّ من الأسماءِ هو الذي يؤدي معنى الوصفِ</span>
+            <span class="tq-why">النعتُ هو الصفةُ، ومعنى الوصفِ إنما يؤديهِ الاسمُ المشتقُّ نحوُ اسمِ الفاعلِ واسمِ المفعولِ وصيغةِ المبالغةِ والصفةِ المشبهةِ وأفعلِ التفضيلِ؛ فهذه وحدها تصلحُ نعتًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ المشتقَّ لا يُعرَبُ</span>
+            <span class="tq-why">العكسُ هو الصحيحُ؛ فالمشتقاتُ معربةٌ كغيرِها من الأسماءِ، والنعتُ المشتقُّ يتبعُ منعوتَه في الإعرابِ رفعًا ونصبًا وخفضًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ غيرَ المشتقِّ لا يقعُ في الكلامِ أصلًا</span>
+            <span class="tq-why">غيرُ المشتقِّ يقعُ في الكلامِ كثيرًا كالجامدِ من الأسماءِ، لكنه لا يؤدي معنى الوصفِ فلا يصلحُ أن يكونَ نعتًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ المشتقَّ يتبعُ ما بعدَه لا ما قبلَه</span>
+            <span class="tq-why">هذا وصفٌ للنعتِ السببيِّ في التذكيرِ والتأنيثِ خاصّةً، ولا تعلقَ له بشرطِ الاشتقاقِ؛ فالنعتُ كلُّه حقيقيًّا وسببيًّا يتبعُ ما قبلَه في الإعرابِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٤: تطبيقات النعت الحقيقي ==================== -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">٤</span><h2>تطبيقاتٌ إعرابيّةٌ على النعتِ الحقيقيِّ</h2></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ وبيِّن المطابقةَ: <span class="mark">«قامَ زيدٌ العاقلُ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>قامَ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ. <b>زيدٌ</b>: هو الفاعلُ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>العاقلُ</b>: نعتٌ لزيدٍ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه.<br>
+    ونلاحظُ هنا أنَّ كلمةَ «العاقلِ» — وهي النعتُ — وافقتِ المنعوتَ قبلَها «زيدًا» في <b>أمورٍ أربعةٍ</b>: <b>أولًا في الإعرابِ</b>: لمّا كانت «زيدٌ» مرفوعةً لأنها هي المنعوتُ وهي الفاعلُ هنا، كان النعتُ بعدَها وهو «العاقلُ» مرفوعًا كذلك. <b>كذلك نلاحظُ المطابقةَ في التعريفِ والتنكيرِ</b>: «زيدٌ» علمٌ فهي معرفةٌ، و«العاقلُ» أتت أيضًا معرفةً ولكن معرفةً <b>بالألفِ واللامِ</b>، فقد وجدنا موافقةً بين النعتِ والمنعوتِ. <b>كذلك من حيثُ العددُ</b> — يعني الإفرادُ والتثنيةَ والجمعَ — فزيدٌ مفردٌ و«العاقلُ» أتت مفردةً. <b>كذلك في التذكيرِ والتأنيثِ</b>: زيدٌ مذكَّرٌ و«العاقلُ» مذكَّرٌ كذلك.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ وبيِّن المطابقةَ: <span class="mark">«قامَتْ هندٌ العاقلةُ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>قامتْ</b>: «قامَ» فعلٌ ماضٍ مبنيٌّ على الفتحِ، والتاءُ فيه <b>تاءُ التأنيثِ</b>: حرفٌ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>هندٌ</b>: هي الفاعلُ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، وهي طبعًا <b>مؤنثةٌ بدليلِ وجودِ تاءِ التأنيثِ في الفعلِ الماضيِ</b> التي تدخلُ على الفعلِ الماضي لتدلَّ على أنَّ الفاعلَ مؤنثٌ. <b>هندٌ</b> هنا هي المنعوتُ، وبعدَها جاءت كلمةُ <b>العاقلةِ</b> وهي نعتٌ لها: أضافتْ وصفًا — أي صفةً — للمنعوتِ «هندٍ»، وهي صفةُ العقلِ.<br>
+    فنلاحظُ المطابقةَ بين النعتِ والمنعوتِ في الإعرابِ، وفي التعريفِ والتنكيرِ، وفي الإفرادِ (العددِ)، <b>وكذلك في التأنيثِ</b>: لمّا كان المنعوتُ مؤنثًا كان النعتُ كذلك مؤنثًا.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«رأيتُ زيدًا العاقلَ»</span> — وهو من أمثلةِ ابنِ آجرومٍ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>رأيتُ</b>: «رأى» فعلٌ ماضٍ مبنيٌّ على السكونِ لاتصالِه بتاءِ الفاعلِ (أو نقولُ: مبنيٌّ على الفتحِ المقدَّرِ)، والتاءُ تاءُ الفاعلِ: ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>زيدًا</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>العاقلُ</b> (العاقلَ): نعتٌ لزيدٍ، وهو طبعًا منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، وتبِعَ منعوتَه كما رأينا.<br>
+    <b>ولو اختلفْ إعرابُ المنعوتِ سيختلفُ بناءً عليه إعرابُ النعتِ</b>؛ فلا بدَّ أن يتبعَه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«رأيتُ فاطمةَ العاقلةَ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>رأيتُ</b>: فعلٌ ماضٍ مبنيٌّ على السكونِ لاتصالِه بتاءِ الفاعلِ، وتاءُ الفاعلِ ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>فاطمةَ</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، <b>وهي ممنوعةٌ من الصرفِ للعلميّةِ والتأنيثِ، ولذلك لم تُنوَّنْ</b>. ثم أتى بعدَها النعتُ لها: <b>العاقلةَ</b> نعتٌ منصوبٌ لها وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«مررتُ بفاطمةَ العاقلةِ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>مررتُ</b>: «مرَّ» فعلٌ ماضٍ مبنيٌّ على السكونِ لاتصالِه بتاءِ الفاعلِ، أو مبنيٌّ على الفتحِ المقدَّرِ <b>لكراهةِ توالي الأمثالِ</b>، والتاءُ تاءُ الفاعلِ: ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>الباءُ</b>: حرفُ جرٍّ مبنيٌّ على الكسرِ لا محلَّ له من الإعرابِ. <b>فاطمةَ</b>: اسمٌ مجرورٌ بالباءِ وعلامةُ جرِّه <b>الفتحةُ</b> لأنه ممنوعٌ من الصرفِ. <b>العاقلةُ</b> (العاقلةِ): هي هنا نعتٌ مجرورٌ؛ لأنَّ فاطمةَ قبلَها مجرورةٌ — منعوتٌ مجرورٌ فيكونُ النعتُ مجرورًا — <b>لكنَّ العلامةَ تختلفُ</b>: لأنَّ المنعوتَ كان ممنوعًا من الصرفِ فجُرَّ بالفتحةِ، أما النعتُ فليس ممنوعًا من الصرفِ فيُعرَبُ بالعلامةِ الأصليّةِ وهي <b>الكسرةُ الظاهرةُ على آخرِه</b>.<br>
+    فأقولُ: «مررتُ بفاطمةَ العاقلةِ»: «العاقلةِ» نعتٌ لفاطمةَ مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <h3>جدولُ التطبيقاتِ</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>التركيبُ</th><th>المنعوتُ وحالتُه</th><th>النعتُ وعلامتُه</th><th>ملاحظةٌ</th></tr></thead>
+      <tbody>
+        <tr><td>«قامَ زيدٌ العاقلُ»</td><td>زيدٌ — فاعلٌ مرفوعٌ بالضمةِ</td><td>العاقلُ — مرفوعٌ بالضمةِ الظاهرةِ</td><td>موافقةٌ في الأمورِ الأربعةِ كلِّها</td></tr>
+        <tr><td>«قامَتْ هندٌ العاقلةُ»</td><td>هندٌ — فاعلٌ مرفوعٌ بالضمةِ</td><td>العاقلةُ — مرفوعٌ بالضمةِ الظاهرةِ</td><td>تاءُ التأنيثِ في الفعلِ دليلُ تأنيثِ الفاعلِ</td></tr>
+        <tr><td>«رأيتُ زيدًا العاقلَ»</td><td>زيدًا — مفعولٌ به منصوبٌ بالفتحةِ</td><td>العاقلَ — منصوبٌ بالفتحةِ الظاهرةِ</td><td>مثالُ ابنِ آجرومٍ</td></tr>
+        <tr><td>«رأيتُ فاطمةَ العاقلةَ»</td><td>فاطمةَ — مفعولٌ به منصوبٌ بالفتحةِ (ممنوعٌ من الصرفِ للعلميّةِ والتأنيثِ فلم يُنوَّنْ)</td><td>العاقلةَ — منصوبٌ بالفتحةِ الظاهرةِ</td><td>النعتُ ليس ممنوعًا من الصرفِ</td></tr>
+        <tr><td>«مررتُ بفاطمةَ العاقلةِ»</td><td>فاطمةَ — مجرورٌ بالباءِ وعلامتُه الفتحةُ (ممنوعٌ من الصرفِ)</td><td>العاقلةِ — مجرورٌ وعلامتُه الكسرةُ الظاهرةُ</td><td>اتفقتِ الحالةُ واختلفتِ العلامةُ الفرعيّةُ</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>هذا بالنسبةِ للنعتِ إذا كان حقيقيًّا كما قلنا، وهو الأصلُ في بابِ النعتِ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تطبيقاتٌ إعرابيّةٌ على النعتِ الحقيقيِّ -->
+<aside class="tq-wrap" data-tq-anchor="s4">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تطبيقاتٌ إعرابيّةٌ على النعتِ الحقيقيِّ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في تركيبِ «مررتُ بفاطمةَ العاقلةِ»: ما إعرابُ «العاقلةِ» وعلامةُ جرِّها؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">نعتٌ لفاطمةَ مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه</span>
+            <span class="tq-why">فاطمةُ مجرورةٌ بالباءِ لكنها ممنوعةٌ من الصرفِ للعلميّةِ والتأنيثِ فجُرَّتْ بالفتحةِ، أما النعتُ «العاقلةِ» فليس ممنوعًا من الصرفِ فيُجرُّ بالعلامةِ الأصليّةِ وهي الكسرةُ الظاهرةُ؛ فقد اتفقتِ الحالةُ واختلفتِ العلامةُ الفرعيّةُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">نعتٌ لفاطمةَ مجرورٌ وعلامةُ جرِّه الفتحةُ تبعًا لمنعوتِه</span>
+            <span class="tq-why">الفتحةُ في «فاطمةَ» علّتُها منعُها من الصرفِ للعلميّةِ والتأنيثِ، وهذه علّةٌ خاصةٌ بالمنعوتِ لا تلحقُ النعتَ؛ فالنعتُ ليس ممنوعًا من الصرفِ فيأخذُ الكسرةَ الأصليّةَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">نعتٌ لفاطمةَ مجرورٌ وعلامةُ جرِّه الكسرةُ المقدَّرةُ</span>
+            <span class="tq-why">الكسرةُ هنا ظاهرةٌ لا مقدَّرةٌ؛ إذ لا مانعَ من ظهورِها على آخرِ «العاقلةِ»، وإنما تُقدَّرُ الكسرةُ في الاسمِ المعتلِّ الآخرِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">نعتٌ لفاطمةَ منصوبٌ تبعًا للفعلِ «مررتُ»</span>
+            <span class="tq-why">النعتُ يتبعُ منعوتَه لا الفعلَ؛ والمنعوتُ هنا مجرورٌ بحرفِ الجرِّ، فلا يكونُ النعتُ إلا مجرورًا مثلَه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٥: النعت السببي ==================== -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">٥</span><h2>النعتُ السببيُّ</h2></div>
+
+  <h3 id="s5a">حقيقتُه وعلامتُه الشكليّةُ</h3>
+
+  <p>هناك نوعٌ آخرُ من النعتِ اسمُه <span class="term">النعتُ السببيُّ</span>. والنعتُ السببيُّ <b>هو في الحقيقةِ ليس نعتًا للاسمِ السابقِ عليه</b>، وإنما هو <b>وصفٌ للاحقِ له</b>؛ كما في قولِه تعالى:</p>
+
+  <div class="box quran">
+    <span class="tag">آيةٌ كريمةٌ</span>
+    <p class="ayah">﴿رَبَّنَا أَخْرِجْنَا مِنْ هَذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا﴾<span class="ref">سورةُ النساءِ: ٧٥</span></p>
+  </div>
+
+  <p>نلاحظُ هنا أنَّ <span class="mark">«الظالمِ»</span> وقعتْ نعتًا بعدَ <span class="mark">«القريةِ»</span> — من هذه القريةِ الظالمِ — فهي نعتٌ للقريةِ، ولكنها في المعنى وفي الحقيقةِ <b>موجَّهةٌ لما هو بسببٍ من القريةِ</b> — يعني بصِلةٍ من القريةِ — ولذلك سمَّوه <b>النعتَ السببيَّ</b>.</p>
+
+  <p>فنلاحظُ هنا أنَّ النعتَ السببيَّ <b>لم يوافقِ المنعوتَ في الأمورِ الأربعةِ</b> التي ذكرناها: هو وافقَه في <b>الإعرابِ وفي التعريفِ والتنكيرِ</b>، أما في <b>التذكيرِ والتأنيثِ</b> فنجده موافقًا <b>لما بعدَه</b> — للمتوجَّهِ إليه. فـ«الظالمُ» المفروضُ أنها لو كانت نعتًا حقيقيًّا لكانت مؤنثةً لأنها نعتٌ للقريةِ والقريةُ مؤنثةٌ، لكن الملاحظُ أنَّ القريةَ مؤنثةٌ و«الظالمَ» التي هي نعتٌ هنا أتت <b>مذكَّرةً</b>؛ لأنَّ النعتَ السببيَّ في التذكيرِ والتأنيثِ <b>يتبعُ ما بعدَه لا ما قبلَه</b>.</p>
+
+  <div class="box note"><span class="tag">العلامةُ الشكليّةُ للنعتِ السببيِّ</span><p style="margin:0">يشترطُ — أو هي علامةٌ شكليّةٌ للنعتِ السببيِّ — أن يكونَ هذا النعتُ <b>مشتقًّا له مرفوعٌ بعدَه</b>: يعني له فاعلٌ، أو إذا كان النعتُ اسمَ مفعولٍ فيكونُ بعدَه نائبُ فاعلٍ، وهكذا كما في الآيةِ الكريمةِ التي ذكرناها: <span class="mark">﴿مِنْ هَذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا﴾</span>.</p></div>
+
+  <p>وهذا النعتُ السببيُّ يتبعُ المنعوتَ قبلَه في <b>الإعرابِ</b> — وهذا شيءٌ أساسيٌّ — وكما قلنا في <b>التعريفِ والتنكيرِ</b>، أما في غيرِ ذلك — يعني في التذكيرِ والتأنيثِ كما قلنا — فلا يتبعُ ما قبلَه وإنما يتبعُ ما بعدَه، وهو في المعنى متوجِّهٌ في الحقيقةِ إلى ما بعدَه الذي هو بسببٍ مما قبلَه — بصلةٍ؛ فما بعدَ النعتِ يكونُ متصلًا بصلةٍ وسببٍ بينَه وبينَ ما قبلَ النعتِ.</p>
+
+  <figure class="diagram">
+    <div class="flow-lane">
+      <span class="chip plain">القريةِ (منعوتٌ مجرورٌ)</span><span class="fa">←</span>
+      <span class="chip gold">الظالمِ (نعتٌ سببيٌّ)</span><span class="fa">←</span>
+      <span class="chip">أهلُها (فاعلٌ للنعتِ)</span>
+      <div class="lane-note">الهاءُ في «أهلِها» عائدةٌ على «القريةِ» — وهذا دليلٌ على أنَّ كلمةَ «أهلِها» بسببٍ من القريةِ، ولذلك كان النعتُ قبلَها نعتًا سببيًّا؛ لأنه متوجِّهٌ لها وهي بسببٌ مما قبلَ النعتِ. أي: القريةُ التي <b>يظلمُ أهلُها</b>.</div>
+    </div>
+    <div class="dcap">شكل (٣): توجُّهُ النعتِ السببيِّ في الآيةِ</div>
+  </figure>
+
+  
+<!-- ✦ تدريب مدمج: حقيقتُه وعلامتُه الشكليّةُ -->
+<aside class="tq-wrap" data-tq-anchor="s5a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">حقيقتُه وعلامتُه الشكليّةُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِه تعالى: ﴿مِنْ هَذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا﴾ جاء النعتُ «الظالمِ» مذكَّرًا مع أنَّ «القريةَ» مؤنثةٌ؛ ما الذي تكشفُه هذه المخالفةُ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أنه نعتٌ سببيٌّ؛ إذ يتبعُ في التذكيرِ والتأنيثِ ما بعدَه لا المنعوتَ قبلَه</span>
+            <span class="tq-why">النعتُ السببيُّ متوجِّهٌ في المعنى إلى «أهلِها» وهو مذكَّرٌ فوافقَه في التذكيرِ، ومن علامتِه الشكليّةِ أن يكونَ مشتقًّا له مرفوعٌ بعدُه كما في «الظالمِ أهلُها»، والتقديرُ: القريةُ التي يظلمُ أهلُها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنه نعتٌ حقيقيٌّ جازت فيه مخالفةُ المنعوتِ</span>
+            <span class="tq-why">النعتُ الحقيقيُّ لا تجوزُ فيه مخالفةُ المنعوتِ في التأنيثِ والتذكيرِ؛ فمخالفتُه هنا دليلٌ على أنه ليس بنعتٍ حقيقيٍّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أن «الظالمِ» وصفٌ للقريةِ نفسِها من غيرِ تأويل</span>
+            <span class="tq-why">لو كان وصفًا للقريةِ نفسِها لقيل «الظالمةُ» بتاءِ التأنيثِ؛ وإنما هو وصفٌ لأهلِها الذين هم بسببٍ وصلةٍ من القريةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أن «أهلَها» هو المنعوتُ و«الظالمِ» تابعٌ له في الإعرابِ</span>
+            <span class="tq-why">«أهلُها» فاعلٌ لاسمِ الفاعلِ «الظالمِ» الذي عمِلَ عملَ الفعلِ، والمنعوتُ هو «القريةِ» المجرورةُ قبلَه؛ فالنعتُ مجرورٌ لأجلِها لا لأجلِ «أهلِها».</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s5b">تطبيقاتُه بإعرابٍ كاملٍ</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿رَبَّنَا أَخْرِجْنَا مِنْ هَذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا﴾</span> [النساء: ٧٥] — كيف نُعرِبُ «الظالمَ أهلُها»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الظالمِ</b>: نعتٌ سببيٌّ للقريةِ مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه، أي: التي يَظلِمُ أهلُها. <b>أهلُها</b>: «أهلُ» فاعلٌ لاسمِ الفاعلِ «الظالمِ» الذي عمِلَ عملَ الفعلِ، مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>والهاءُ</b> في «أهلِها»: ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <p>ومن الأمثلةِ الدالّةِ على النعتِ السببيِّ أيضًا لو قلتُ: <span class="mark">«حضرَ محمدٌ الفاضلُ أبوه»</span> أو <span class="mark">«الفاضلةُ أمُّه»</span>، و<span class="mark">«رأيتُ محمدًا الفاضلَ أبوه»</span> و<span class="mark">«رأيتُ محمدًا الفاضلةَ أمَّه»</span>.</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«رأيتُ محمدًا الفاضلَ أبوه»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>رأيتُ</b>: فعلٌ ماضٍ مبنيٌّ على السكونِ (أو مبنيٌّ على الفتحِ المقدَّرِ) لاتصالِه بتاءِ الفاعلِ، وتاءُ الفاعلِ ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>محمدًا</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>الفاضلَ</b>: نعتٌ سببيٌّ لمحمدٍ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>أبوه</b>: هو الذي يتوجَّهُ إليه النعتُ في المعنى؛ لأنَّ الفضلَ هنا صفةٌ للأبِ، وهو بسببٍ من محمدٍ لأنه <b>أبوه</b>. فـ«أبو» هنا فاعلٌ لاسمِ الفاعلِ «الفاضلِ» مرفوعٌ وعلامةُ رفعِه <b>الواوُ لأنه من الأسماءِ الخمسةِ</b>، والهاءُ في «أبوه» ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«رأيتُ محمدًا الفاضلةَ أمَّه»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الفاضلةَ</b>: نعتٌ لمحمدٍ كذلك، وهي <b>نعتٌ سببيٌّ</b> لأنها متوجِّهةٌ لما بعدَها <b>بدليلِ تأنيثِها</b>؛ يعني أنها نعتٌ سببيٌّ متوجِّهٌ للأمِّ، والأمُّ مؤنثةٌ فكانت هي مؤنثةً. وكما قلنا: النعتُ السببيُّ يتوجَّهُ في المعنى لما بعدَه، وما بعدَه متصلٌ بما قبلَه بسببٍ منه، فلذلك سُمِّيَ بالنعتِ السببيِّ؛ وقلنا إنه يوافقُ ما بعدَه في التذكيرِ والتأنيثِ، إنما يوافقُ ما قبلَه الذي هو المنعوتُ <b>في اللفظِ</b> — يعني في الإعرابِ وفي التعريفِ والتنكيرِ.<br>
+    <b>أمُّه</b>: «أمُّ» هنا فاعلٌ لاسمِ الفاعلِ «الفاضلةِ» مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، والهاءُ فيه ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: تطبيقاتُه بإعرابٍ كاملٍ -->
+<aside class="tq-wrap" data-tq-anchor="s5b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تطبيقاتُه بإعرابٍ كاملٍ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أعرِبْ كلمةَ «أبوه» في قولِكَ: «رأيتُ محمدًا الفاضلَ أبوه».</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">فاعلٌ لاسمِ الفاعلِ «الفاضلِ» مرفوعٌ وعلامةُ رفعِه الواوُ لأنه من الأسماءِ الخمسةِ، والهاءُ ضميرٌ متصلٌ في محلِّ جرٍّ مضافٌ إليه</span>
+            <span class="tq-why">هكذا أعرَبَه الشيخُ؛ فاسمُ الفاعلِ «الفاضلِ» عمِلَ عملَ الفعلِ فارتفعَ فاعلُه بعدَه، و«أبو» من الأسماءِ الخمسةِ تُرفعُ بالواوِ، والهاءُ عائدةٌ على محمدٍ فهو بسببٍ من المنعوتِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">نعتٌ ثانٍ لمحمدٍ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ</span>
+            <span class="tq-why">«أبوه» ليس نعتًا؛ فالنعتُ هو «الفاضلَ» وحده، وأما «أبوه» فمتوجَّهٌ إليه النعتُ في المعنى قائمٌ مقامَ فاعلِ اسمِ الفاعلِ، ثم إن علامةَ رفعِه الواوُ لا الضمةُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">فاعلٌ لاسمِ الفاعلِ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ</span>
+            <span class="tq-why">محلُّه صحيحٌ لكن علامتَه خطأٌ؛ فـ«أبو» من الأسماءِ الخمسةِ التي تُرفعُ بالواوِ وتُنصبُ بالألفِ وتُجرُّ بالياءِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلٌ من «محمدًا» منصوبٌ</span>
+            <span class="tq-why">«أبوه» مرفوعٌ بالواوِ في اللفظِ فلا يكونُ بدلًا من منصوبٍ؛ ثم إن المعنى لا يساعدُ، إذ الفضلُ صفةٌ للأبِ وهو بسببٍ من محمدٍ لأنه أبوه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٦: تطبيقات قرآنية ونحوية ==================== -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">٦</span><h2>تطبيقاتٌ قرآنيّةٌ ونحويّةٌ على النعتِ</h2></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَلَهَدَيْنَاهُمْ صِرَاطًا مُسْتَقِيمًا﴾</span> [النساء: ٦٨] — كيف نُعرِبُ الآيةَ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الواوُ</b>: بحسبِ ما قبلَها، حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>اللامُ</b> بعدَها: <b>لامُ التوكيدِ</b>، حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>لهديناهم</b>: «هدينا» فعلٌ ماضٍ <b>مبنيٌّ على السكونِ لاتصالِه بضميرِ رفعٍ متحركٍ</b> — وهذا هو الإعرابُ الشائعُ — أو نقولُ: مبنيٌّ على الفتحِ المقدَّرِ للسكونِ العارضِ <b>لكراهةِ توالي أربعةِ متحركاتٍ</b>. و<b>(نا)</b>: ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ رفعٍ فاعلٌ. <b>هم</b>: ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به أولُ؛ لأنَّ «هدى» من الأفعالِ التي <b>تنصبُ مفعولينِ لأنَّ فيه معنى العطاءِ</b>. <b>صراطًا</b>: مفعولٌ به ثانٍ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>مستقيمًا</b>: نعتٌ للصراطِ، نعتٌ منصوبٌ؛ لأنَّ «صراطًا» المنعوتَ قبلَها منصوبٌ، وهي <b>نعتٌ حقيقيٌّ</b> لأنها متوجِّهةٌ كليًّا في الدلالةِ إلى ما قبلَها، فنعتٌ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>ونلاحظُ أنه تبِعَ منعوتَه في الأمورِ الأربعةِ</b> التي ذكرناها لأنه نعتٌ حقيقيٌّ: تبعَه في الإعرابِ (النصبِ)، وتابعَه في التنكيرِ — لمّا كان المنعوتُ نكرةً كان هو نكرةً — وتابعَه في الإفرادِ — لمّا كان المنعوتُ مفردًا كان هو أيضًا مفردًا — وتابعَه في النوعِ في التذكيرِ والتأنيثِ: لمّا كان الصراطُ مذكَّرًا كانت «مستقيمًا» النعتُ أيضًا مذكَّرًا.</div>
+  </div>
+
+  <div class="box note"><span class="tag">تنبيهٌ — (نا) الفاعلينَ و(نا) المفعولينَ</span><p style="margin:0">«نا» هذه قد تكونُ <b>(نا الفاعلينَ)</b> فتقعُ في محلِّ رفعٍ فاعلًا، وقد تكونُ <b>(نا المفعولينَ)</b> إذا وقعَ عليها الفعلُ فتكونُ في محلِّ نصبٍ مفعولًا به: لو قلتُ <span class="mark">«ضربْنا محمدًا»</span> فهي هنا (نا المفعولينَ). والفعلُ الماضي قبلَ (نا الفاعلينَ) <b>يُبنى على السكونِ</b> بخلافِ (نا المفعولينَ) فلا يُبنى الفعلُ قبلَها على السكونِ. وفي ﴿ولَهديناهم﴾ هي (نا الفاعلينَ).</p></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿يَهْدِي مَنْ يَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ﴾</span> [البقرة: ١٤٢] — نلاحظُ أنَّ النعتَ أتى مجرورًا؛ فأعرِبِ الجملةَ كاملةً.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>يهدي</b>: فعلٌ مضارعٌ مرفوعٌ وعلامةُ رفعِه الضمةُ المقدَّرةُ على الياءِ للثقلِ، والفاعلُ ضميرٌ مستترٌ تقديرُه «هو» يعودُ على اللهِ عزَّ وجلَّ لأنَّ اللهَ هو الذي يهدي من يشاءُ. <b>مَنْ</b>: اسمٌ موصولٌ للعاقلِ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به. <b>يشاءُ</b>: فعلٌ مضارعٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، وفاعلُه ضميرٌ مستترٌ تقديرُه «هو» يعودُ أيضًا على لفظِ الجلالةِ، والجملةُ — جملةُ «يشاءُ» من الفعلِ والفاعلِ — <b>جملةُ صلةِ الموصولِ لا محلَّ لها من الإعرابِ</b>. <b>إلى</b>: حرفُ جرٍّ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>صراطٍ</b>: اسمٌ مجرورٌ بـ«إلى» وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه. <b>مستقيمٍ</b>: نعتٌ لكلمةِ «صراطٍ»، وقد وافقتْ منعوتَها في الإعرابِ فكانت مجرورةً — بالكسرةِ الظاهرةِ — لأنَّ «صراطًا» قبلَها مجرورةٌ، كذلك وافقتها في التنكيرِ وفي الإفرادِ وفي التذكيرِ أيضًا. فالخلاصةُ أنَّ كلمةَ «مستقيمٍ» هنا نعتٌ مجرورٌ لكلمةِ «صراطٍ» قبلَها.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«محمدٌ طالبٌ مجتهدٌ»</span> — أين النعتُ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>نعربُ الجملةَ لكي نفهمَ أين النعتُ: <b>محمدٌ</b> مبتدأٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>طالبٌ</b>: هي الخبرُ — هي التي تمَّ بها المعنى — خبرٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>مجتهدٌ</b>: هذه هي نعتٌ لـ«طالبٍ»: أضافتْ وصفًا لكلمةِ «طالبٍ»، نعتٌ مرفوعٌ طبعًا لأنها نعتٌ لـ«طالبٍ» و«طالبٌ» خبرٌ مرفوعٌ فتكونُ مرفوعةً مثلَها، فهي نعتٌ مرفوعٌ لـ«طالبٍ» وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>ونلاحظُ أيضًا أنها وافقتِ المنعوتَ</b> في الأمورِ التي نذكرُها دائمًا: المنعوتُ مفردٌ والنعتُ مفردٌ، والمنعوتُ مرفوعٌ والنعتُ مرفوعٌ، والمنعوتُ مذكَّرٌ والنعتُ مذكَّرٌ، والمنعوتُ نكرةٌ والنعتُ نكرةٌ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تطبيقاتٌ قرآنيّةٌ ونحويّةٌ على النعتِ -->
+<aside class="tq-wrap" data-tq-anchor="s6">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تطبيقاتٌ قرآنيّةٌ ونحويّةٌ على النعتِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِنا: «محمدٌ طالبٌ مجتهدٌ»: أين النعتُ وما إعرابُه؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">«مجتهدٌ» نعتٌ لـ«طالبٍ» مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه</span>
+            <span class="tq-why">«محمدٌ» مبتدأٌ و«طالبٌ» الخبرُ الذي تمَّ به المعنى، وجاء «مجتهدٌ» وصفًا لـ«طالبٍ» فتبعَه في الرفعِ، ووافقَه في التنكيرِ والإفرادِ والتذكيرِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«مجتهدٌ» نعتٌ لـ«محمدٍ» مرفوعٌ</span>
+            <span class="tq-why">النعتُ يقعُ بعدَ منعوتِه مباشرةً، و«مجتهدٌ» جاء بعدَ «طالبٍ» فكان نعتًا له لا للمبتدأِ الذي قبله.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«مجتهدٌ» خبرٌ ثانٍ مرفوعٌ</span>
+            <span class="tq-why">الخبرُ هو «طالبٌ» وقد تمَّ به المعنى؛ و«مجتهدٌ» إنما أضافتْ وصفًا لكلمةِ «طالبٍ» فكانتْ نعتًا لها لا خبرًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«مجتهدٌ» توكيدٌ لـ«طالبٍ» مرفوعٌ</span>
+            <span class="tq-why">التوكيدُ تُعادُ فيه لفظةُ المؤكَّدِ أو معناه لتقويتِه، و«مجتهدٌ» معنًى زائدٌ أضيف وصفًا لـ«طالبٍ» فكان نعتًا لا توكيدًا.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٧: أسئلة المطابقة ==================== -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">٧</span><h2>مطابقةُ النعتِ للمنعوتِ — أسئلةٌ وأجوبةُ</h2></div>
+
+  <p>سأذكرُ مثالًا ونكمِّلُه معًا؛ أقولُ: <span class="mark">«هذا طالبٌ …»</span> — <b>المجتهدُ أمِ المجتهدَ أم مجتهدٌ؟</b> قطعًا سأقولُ: <b>«هذا طالبٌ مجتهدٌ»</b>. فلماذا؟</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لماذا لا يصحُّ أن أقولَ: <span class="mark">«هذا طالبٌ المجتهدُ»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>لعدمِ المطابقةِ بين النعتِ والمنعوتِ <b>في التعريفِ والتنكيرِ</b>. صحيحٌ أنَّ هناك مطابقةً في الإعرابِ (مرفوعٌ ومرفوعٌ)، وفي التذكيرِ (مذكَّرٌ ومذكَّرٌ)، وفي الإفرادِ (مفردٌ ومفردٌ)، لكنَّ الإشكالَ في عدمِ المطابقةِ من حيثُ التعريفُ والتنكيرُ: فـ«طالبٌ» نكرةٌ وهي المنعوتُ، فلا بدَّ أن يكونَ النعتُ كذلك نكرةً، فلا يصحُّ «المجتهدُ».</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>ولماذا لا يصحُّ قولي: <span class="mark">«هذا طالبٌ المجتهدَ»</span> (منصوبةً أو مجرورةً)؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>لا يصحُّ لعدمِ المطابقةِ في <b>شيئينِ</b>: عدمِ المطابقةِ في التعريفِ والتنكيرِ كما ذكرتُ، ولعدمِ المطابقةِ أيضًا <b>في الإعرابِ</b>؛ لأنَّ «طالبًا» مرفوعةٌ و«المجتهدَ» منصوبةٌ أو مجرورةٌ. فلما كان النعتُ حقيقيًّا كان لا بدَّ أن يطابقَ المنعوتَ في هذه الأمورِ الأربعةِ التي ذكرناها.</div>
+  </div>
+
+  <p>كذلك في قولِنا: <span class="mark">«جاءَ الرجلُ …»</span> — <b>عالمٌ أمِ العالمِ أمِ العالمُ؟</b> طبعًا أقولُ: <b>«جاءَ الرجلُ العالمُ»</b>؛ لأنها وافقتِ المنعوتَ وطابقته في الإعرابِ، وفي التعريفِ والتنكيرِ، وفي التذكيرِ والتأنيثِ، وفي الإفرادِ والتثنيةِ والجمعِ — وطبعًا هو مفردٌ ومفردٌ.</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لماذا لا يصحُّ قولي: <span class="mark">«جاءَ الرجلُ عالمٌ»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>لا يصحُّ لعدمِ المطابقةِ من حيثُ <b>التعريفُ والتنكيرُ</b>: «عالمٌ» نكرةٌ و«الرجلُ» معرفةٌ بـ«ال».</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>ولماذا لم يصحَّ: <span class="mark">«جاءَ الرجلُ العالمِ»</span> (مجرورةً)؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>لعدمِ المطابقةِ <b>في الإعرابِ</b>. صحيحٌ أنها طابقتِ المنعوتَ ووافقته في التعريفِ والتنكيرِ وفي الإفرادِ وفي التذكيرِ، ولكنها لم توافقْها في الإعرابِ؛ فقولُنا «جاءَ الرجلُ العالمِ» خطأٌ لا يصحُ، وإنما صحَّتِ <b>«العالمُ»</b> للمطابقةِ من هذه الوجوهِ الأربعةِ بين النعتِ والمنعوتِ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: مطابقةُ النعتِ للمنعوتِ — أسئلةٌ وأجوبةُ -->
+<aside class="tq-wrap" data-tq-anchor="s7">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">مطابقةُ النعتِ للمنعوتِ — أسئلةٌ وأجوبةُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>لماذا لا يصحُّ أن نقولَ: «جاءَ الرجلُ عالمٌ»؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لعدمِ المطابقةِ في التعريفِ والتنكيرِ؛ فـ«الرجلُ» معرفةٌ و«عالمٌ» نكرةٌ</span>
+            <span class="tq-why">«الرجلُ» معرفةٌ بـ«ال» فلا بدَّ أن يكونَ النعتُ كذلك معرفةً؛ ولهذا صحَّ «جاءَ الرجلُ العالمُ» للمطابقةِ من الوجوهِ الأربعةِ كلِّها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لعدمِ المطابقةِ في الإعرابِ؛ إذ «عالمٌ» منصوبةٌ</span>
+            <span class="tq-why">«عالمٌ» مرفوعةٌ بالضمةِ الظاهرةِ مثل «الرجلُ» فالإعرابُ متفقٌ؛ وإنما الإشكالُ في التعريفِ والتنكيرِ وحده.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لعدمِ المطابقةِ في العددِ؛ إذ «الرجلُ» مثنّى</span>
+            <span class="tq-why">«الرجلُ» مفردٌ و«عالمٌ» مفردٌ فالعددُ متفقٌ؛ وليس في التركيبِ تثنيةٌ أصلًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ النعتَ لا يأتي نكرةً أبدًا</span>
+            <span class="tq-why">النعتُ يأتي نكرةً إذا كان المنعوتُ نكرةً، كقولِنا: «هذا طالبٌ مجتهدٌ»؛ فالفيصلُ هو المطابقةُ في التعريفِ والتنكيرِ لا كونُه نكرةً.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٨: النعت الجملة وشبه الجملة ==================== -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">٨</span><h2>النعتُ الجملةُ وشبهُ الجملةِ</h2></div>
+
+  <div class="box quran">
+    <span class="tag">آيةٌ كريمةٌ</span>
+    <p class="ayah">﴿وَقَالَ رَجُلٌ مُؤْمِنٌ مِنْ آلِ فِرْعَوْنَ يَكْتُمُ إِيمَانَهُ﴾<span class="ref">سورةُ غافرٍ: ٢٨</span></p>
+  </div>
+
+  <p>هنا إن أردنا أن نبحثَ عن النعتِ نُعرِبُ الجملةَ لكي نرى أين النعتُ:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أعرِبْ: <span class="mark">﴿وَقَالَ رَجُلٌ مُؤْمِنٌ مِنْ آلِ فِرْعَوْنَ يَكْتُمُ إِيمَانَهُ﴾</span> [غافر: ٢٨]</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الواوُ</b>: حرفُ عطفٍ أو بحسبِ ما قبلَها — ربما تكونُ حرفَ استئنافٍ — وفي النهايةِ مبنيةٌ على الفتحِ لا محلَّ لها من الإعرابِ. <b>قالَ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ. <b>رجُلٌ</b>: هو الفاعلُ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>مؤمنٌ</b>: نعتٌ لرجُلٍ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>مِنْ</b>: حرفُ جرٍّ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>آلِ</b>: اسمٌ مجرورٌ بـ«مِن» وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه. <b>فرعونَ</b>: مضافٌ إليه مجرورٌ وعلامةُ جرِّه <b>الفتحةُ لأنه ممنوعٌ من الصرفِ للعلميّةِ والعجمةِ</b>. <b>ونلاحظُ</b> أنَّ شبهَ الجملةِ «مِن آلِ فرعونَ» أيضًا <b>في محلِّ رفعٍ نعتٌ لرجُلٍ</b>. <b>يكتمُ إيمانَهُ</b>: هذا الرجلُ يكتمُ إيمانَه؛ فـ<b>يكتمُ</b> فعلٌ مضارعٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، والفاعلُ ضميرٌ مستترٌ تقديرُه «هو»، و<b>إيمانَ</b> مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، والهاءُ فيه ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه. <b>والجملةُ الفعليّةُ «يكتمُ إيمانَه» في محلِّ رفعٍ نعتٌ لكلمةِ «رجُلٍ»</b>.</div>
+  </div>
+
+  <div class="box note"><span class="tag">قاعدةٌ</span><p style="margin:0"><b>الجملُ وأشباهُ الجملِ بعدَ النكراتِ صفاتٌ، وبعدَ المعارفِ أحوالٌ.</b> فإذا كان عندي كلمةٌ نكرةٌ وبعدَها جملةٌ متصلةٌ بها — يعني تؤدي وصفًا لها — تكونُ نعتًا، أو في محلِّ نعتٍ: في محلِّ نصبٍ أو رفعٍ أو جرٍّ بحسبِ المنعوتِ.</p></div>
+
+  <p>وهذا يعني أنَّ النعتَ <b>قد يكونُ مفردًا، وقد يكونُ جملةً، وقد يكونُ شبهَ جملةٍ</b>. والضابطُ لكي تكونَ الجملةُ أو شبهُ الجملةِ نعتًا: <b>أن تقعَ بعدَ نكرةٍ</b>؛ لماذا؟ لأنَّ النحاةَ قالوا إنَّ <b>الجملَ في حكمِ النكراتِ</b> — اعتبرَ النحاةُ أنَّ الجملَ نكراتٌ — وأُلحقتْ بها أشباهُ الجملِ. فهذا شيءٌ مهمٌّ يجبُ أن نعلمَه: أنَّ الجملَ وأشباهَ الجملِ إذا وقعتْ بعدَ نكراتٍ وكانت متصلةً بهذه النكراتِ — يعني تصفُها ومرتبطةً بها برابطٍ معيَّنٍ — تكونُ نعتًا لها.</p>
+
+  <figure class="diagram">
+    <div class="tree-root gold">صورُ النعتِ في الآيةِ</div>
+    <div class="tree-stem"></div>
+    <div class="tree-row cols-3">
+      <div class="node green"><div class="n-title">نعتٌ مفردٌ</div><div class="n-sub">«مؤمنٌ»<br>نعتٌ لرجُلٍ مرفوعٌ</div></div>
+      <div class="node blue"><div class="n-title">نعتٌ شبهُ جملةٍ</div><div class="n-sub">«مِن آلِ فرعونَ»<br>شبهُ الجملةِ في محلِّ رفعٍ نعتٌ</div></div>
+      <div class="node maroon"><div class="n-title">نعتٌ جملةٌ</div><div class="n-sub">«يكتمُ إيمانَه»<br>جملةٌ فعليّةٌ في محلِّ رفعٍ نعتٌ</div></div>
+    </div>
+    <figcaption>شكل (٤): عندَنا هنا النعتُ بجميعِ صورِه؛ لأنها وقعتْ بعدَ نكراتٍ</figcaption>
+  </figure>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: النعتُ الجملةُ وشبهُ الجملةِ -->
+<aside class="tq-wrap" data-tq-anchor="s8">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">النعتُ الجملةُ وشبهُ الجملةِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِه تعالى: ﴿وَقَالَ رَجُلٌ مُؤْمِنٌ مِنْ آلِ فِرْعَوْنَ يَكْتُمُ إِيمَانَهُ﴾ [غافر: ٢٨]: علامَ استندَ النحاةُ في جعلِ الجملةِ الفعليّةِ «يكتمُ إيمانَه» نعتًا لـ«رجُلٍ»؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنها جملةٌ وقعتْ بعدَ نكرةٍ متصلةٍ بها تؤدي وصفًا لها؛ والجملُ في حكمِ النكراتِ</span>
+            <span class="tq-why">هذا هو الضابطُ الذي قرَّره الدرسُ: الجملُ وأشباهُ الجملِ بعدَ النكراتِ صفاتٌ وبعدَ المعارفِ أحوالٌ؛ و«رجُلٌ» نكرةٌ متصلةٌ بالجملةِ فكانتِ الجملةُ في محلِّ رفعٍ نعتًا له.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ كلَّ جملةٍ تقعُ بعد اسمٍ فهي نعتٌ له مطلقًا</span>
+            <span class="tq-why">ليس كلُّ اسمٍ؛ فلو وقعتِ الجملةُ بعدَ معرفةٍ كانت حالًا لا نعتًا، فالضابطُ يفرِّقُ بين النكراتِ والمعارفِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ الجملةَ الفعليّةَ لا محلَّ لها من الإعرابِ فأُلحقت بالنعتِ</span>
+            <span class="tq-why">خلوُها من المحلِّ الأصليِّ مسلَّمٌ، لكنها مع ذلك اعتُبرتْ في محلِّ رفعٍ نعتًا لوقوعِها بعدَ النكرةِ؛ فالعمدةُ على ضابطِ النكرةِ لا على مجردِ خلوِّها من المحلِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها وقعتْ بعدَ «مؤمنٍ» فكانت نعتًا له</span>
+            <span class="tq-why">النعتُ الجملةُ في الآيةِ لـ«رجُلٍ» نفسِه كما بيَّنَ الشيخُ؛ و«مؤمنٌ» نعتٌ مفردٌ لرجُلٍ، وشبهُ الجملةِ «مِن آلِ فرعونَ» نعتٌ لرجُلٍ كذلك.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٩: الخلاصة ==================== -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">٩</span><h2>خلاصةُ الدرس</h2></div>
+
+  <ul class="summary-points">
+    <li><b>التوابعُ أربعةُ أنواعٍ</b>: النعتُ، والعطفُ، والتوكيدُ، والبدلُ؛ وسُمّيت توابعَ لأنها تتبعُ ما قبلَها في أمورٍ أهمُّها <b>الإعرابُ</b>.</li>
+    <li>النعتُ هو <b>الصفةُ</b>، ويشترطُ فيه أن يكونَ <b>وصفًا مشتقًّا</b> (اسمَ فاعلٍ أو اسمَ مفعولٍ أو صيغةَ مبالغةٍ أو صفةً مشبهةً أو أفعلَ تفضيلٍ)؛ لأنَّ المشتقَّ هو الذي يؤدي معنى الوصفِ.</li>
+    <li><b>النعتُ الحقيقيُّ</b> — وهو الأصلُ — يتبعُ منعوتَه في أمورٍ أربعةٍ: <b>الإعرابِ</b>، و<b>التعريفِ والتنكيرِ</b>، و<b>العددِ</b> (الإفرادِ والتثنيةِ والجمعِ)، و<b>التذكيرِ والتأنيثِ</b>.</li>
+    <li><b>النعتُ السببيُّ</b> ليس نعتًا للاسمِ السابقِ عليه وإنما هو وصفٌ للاحقِ له الذي هو بسببٍ (بصلةٍ) من المنعوتِ: يوافقُ المنعوتَ في الإعرابِ والتعريفِ والتنكيرِ (في اللفظِ)، ويوافقُ ما بعدَه في التذكيرِ والتأنيثِ؛ وعلامتُه الشكليّةُ أن يكونَ مشتقًّا له مرفوعٌ بعدَه (فاعلٌ أو نائبُ فاعلٍ).</li>
+    <li>قد تختلفُ <b>علامةُ</b> الجرِّ أو النصبِ بين النعتِ والمنعوتِ مع اتِّحادِ الحالةِ: كمنعوتٍ ممنوعٍ من الصرفِ مجرورٍ بالفتحةِ ونعتٍ مجرورٍ بالكسرةِ الظاهرةِ.</li>
+    <li><b>النعتُ ثلاثُ صورٍ</b>: مفردٌ، وجملةٌ، وشبهُ جملةٍ؛ و<b>الجملُ وأشباهُ الجملِ بعدَ النكراتِ صفاتٌ وبعدَ المعارفِ أحوالٌ</b>، والجملُ في حكمِ النكراتِ.</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>الوجهُ</th><th>النعتُ الحقيقيُّ</th><th>النعتُ السببيُّ</th></tr></thead>
+      <tbody>
+        <tr><td>الإعرابُ</td><td>يتبعُ المنعوتَ</td><td>يتبعُ المنعوتَ (شيءٌ أساسيٌّ)</td></tr>
+        <tr><td>التعريفُ والتنكيرُ</td><td>يتبعُ المنعوتَ</td><td>يتبعُ المنعوتَ (في اللفظِ)</td></tr>
+        <tr><td>العددُ (إفرادٌ وتثنيةٌ وجمعٌ)</td><td>يتبعُ المنعوتَ</td><td>—</td></tr>
+        <tr><td>التذكيرُ والتأنيثُ</td><td>يتبعُ المنعوتَ</td><td><b>يتبعُ ما بعدَه</b> (المتوجَّهَ إليه: فاعلَ النعتِ أو نائبَه)</td></tr>
+        <tr><td>مثالُه</td><td>«قامَ زيدٌ العاقلُ»، ﴿صراطًا مستقيمًا﴾</td><td>﴿الظالمِ أهلُها﴾، «رأيتُ محمدًا الفاضلَ أبوه»</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box note"><span class="tag">تمَّ الدرسُ</span><p style="margin:0">بهذا نكونُ قد أنهينا الحديثَ عن <b>النعتِ</b> بتفصيلاتِه. وسنتعرَّضُ في الدرسِ القادمِ — وهو تابعٌ لهذا الدرسِ — للدرسِ الخاصِّ <b>بالتعريفِ والتنكيرِ</b> قبل أن نشرعَ في <b>ثاني التوابعِ وهو العطفِ</b> إن شاء اللهُ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: خلاصةُ الدرس -->
+<aside class="tq-wrap" data-tq-anchor="s9">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">خلاصةُ الدرس · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>بحسبِ جدولِ المقارنةِ في خلاصةِ الدرسِ: أيُّ وجهٍ من وجوهِ المطابقةِ يفترقُ فيه النعتُ الحقيقيُّ عن النعتِ السببيِّ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">التذكيرُ والتأنيثُ؛ فالحقيقيُّ يتبعُ المنعوتَ، والسببيُّ يتبعُ ما بعدَه</span>
+            <span class="tq-why">أما الإعرابُ والتعريفُ والتنكيرُ فكلا النوعينِ يتبعُ فيه المنعوتَ قبلَه؛ وإنما ينفردُ السببيُّ بأنه في التذكيرِ والتأنيثِ يوافقُ المتوجَّهَ إليه بعدَه من فاعلٍ أو نائبِ فاعلٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الإعرابُ؛ فالحقيقيُّ يتبعُ المنعوتَ والسببيُّ يتبعُ الفعلَ</span>
+            <span class="tq-why">النعتُ السببيُّ يتبعُ المنعوتَ في الإعرابِ وهذا شيءٌ أساسيٌّ لا يسقطُ؛ فمتابعتُه للمنعوتِ في الإعرابِ ثابتةٌ كالحقيقيِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">التعريفُ والتنكيرُ؛ فالحقيقيُّ يتبعُ والسببيُّ لا يتبعُ</span>
+            <span class="tq-why">السببيُّ يوافقُ منعوتَه في التعريفِ والتنكيرِ في اللفظِ، فليس هذا وجهَ الافتراقِ؛ وإنما الافتراقُ في التذكيرِ والتأنيثِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">العددُ من إفرادٍ وتثنيةٍ وجمعٍ</span>
+            <span class="tq-why">العددُ ليس وجهَ الافتراقِ المذكورَ في الجدولِ؛ فالجدولُ جعل العددَ للحقيقيِّ ولم يجعل للسببيِّ فيه حكمًا مستقلًّا، وإنما الافتراقُ الحقيقيُّ في التذكيرِ والتأنيثِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<footer style="text-align:center;color:var(--muted);font-size:15px;margin-top:50px;border-top:1px solid var(--line);padding-top:18px">
+  صِيغَ هذا الملفُ كتابيًّا من التفريغِ الصوتيِّ للدرسِ ١٨ من سلسلةِ «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بإلقاءِ فضيلةِ الشيخِ الدكتورِ بشير الدماطي حفظه الله —
+  <a href="https://www.youtube.com/watch?v=cd6lKjs3wDU" target="_blank" rel="noopener" style="color:var(--green-700)">رابطُ الدرسِ الأصليِّ</a>
+</footer>
+
+</main>
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+
+</body>
+</html>

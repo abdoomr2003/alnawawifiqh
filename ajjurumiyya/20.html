@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بابُ العَطْفِ — الدرس ٢٠ من حقيبة المشجرات والتمرينات على الآجرومية ونظمها — فضيلة الشيخ الدكتور بشير الدماطي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#faf7ef;
+  --card:#ffffff;
+  --ink:#26241d;
+  --muted:#6b6455;
+  --green-900:#0d3b2a;
+  --green-700:#175139;
+  --green-600:#1e6a4f;
+  --green-100:#e6f0e9;
+  --gold-900:#8a6414;
+  --gold-700:#b08a2e;
+  --gold-500:#c9a227;
+  --gold-200:#ead9a8;
+  --gold-050:#faf3df;
+  --blue-700:#31567d;
+  --maroon-700:#7a3040;
+  --line:#e3dbc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Amiri','Traditional Arabic','Sakkal Majalla',serif;
+  font-size:19px;
+  line-height:2.05;
+  direction:rtl;
+}
+.page{max-width:920px;margin:0 auto;padding:0 20px 70px}
+
+/* ============ الغلاف ============ */
+.cover{
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201,162,39,.20), transparent 62%),
+    linear-gradient(168deg,#10402c 0%, #175139 48%, #0a2c1f 100%);
+  color:#f3ecd8;
+  padding:64px 22px;
+  min-height:96vh;
+  display:flex;align-items:center;justify-content:center;
+}
+.cover-frame{
+  position:relative;
+  width:100%;max-width:660px;
+  text-align:center;
+  padding:60px 40px 46px;
+  border:1.5px solid rgba(201,162,39,.8);
+  border-radius:4px;
+  box-shadow:0 0 0 7px rgba(201,162,39,.12), inset 0 0 0 1px rgba(201,162,39,.35), inset 0 0 70px rgba(0,0,0,.28);
+}
+.cover-frame::before{
+  content:'';position:absolute;inset:11px;
+  border:3px double rgba(201,162,39,.55);
+  border-radius:3px;pointer-events:none;
+}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-500)}
+.corner.c1{top:20px;right:20px;border-top-width:3px;border-right-width:3px}
+.corner.c2{top:20px;left:20px;border-top-width:3px;border-left-width:3px}
+.corner.c3{bottom:20px;right:20px;border-bottom-width:3px;border-right-width:3px}
+.corner.c4{bottom:20px;left:20px;border-bottom-width:3px;border-left-width:3px}
+.cover-basmala{font-size:22px;color:var(--gold-200);margin-bottom:6px}
+.cover-series{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:15px;letter-spacing:.5px;
+  color:var(--gold-200);
+  margin:18px 0 4px;
+}
+.cover-title{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:58px;font-weight:700;
+  color:#f7ead0;
+  margin:10px 0 2px;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover-sub{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#d9e8dd;margin:6px 0 4px;
+}
+.cover-speaker{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#f7ead0;
+  margin:16px 0 2px;
+}
+.cover-speaker .by{color:var(--gold-200);font-size:14.5px;letter-spacing:.4px}
+.cover-author{font-size:18px;color:#e9dfc2;margin-top:22px;line-height:1.9}
+.cover-author b{color:#f7ead0}
+.cover-link{
+  display:inline-block;
+  margin-top:26px;
+  padding:10px 30px;
+  border:1.5px solid var(--gold-500);
+  border-radius:99px;
+  color:#f7ead0;
+  text-decoration:none;
+  font-family:'Reem Kufi',sans-serif;
+  font-size:16px;
+  background:rgba(201,162,39,.10);
+  transition:background .2s;
+}
+.cover-link:hover{background:rgba(201,162,39,.24)}
+.cover-note{margin-top:26px;font-size:14.5px;color:#c8d4c6}
+.orn{display:block;margin:14px auto}
+
+/* ============ الفهرس ============ */
+.toc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:30px 34px 24px;
+  margin:40px 0 10px;
+  box-shadow:0 1px 2px rgba(60,50,20,.05);
+}
+.toc h2{
+  font-family:'Reem Kufi',sans-serif;
+  color:var(--green-900);
+  text-align:center;
+  margin:0 0 6px;
+  font-size:29px;
+}
+.toc ol{list-style:none;padding:0;margin:14px 0 0}
+.toc li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.toc .t-num{
+  background:var(--green-700);color:#fff;
+  min-width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:none;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc a:hover{color:var(--green-700)}
+.toc .dots{flex:1;border-bottom:2px dotted var(--gold-500);opacity:.55;transform:translateY(2px)}
+.toc ul.sub{list-style:none;margin:2px 0 6px;padding-right:44px}
+.toc ul.sub li{padding:2px 0}
+.toc ul.sub a{font-weight:400;color:var(--muted);font-size:17px}
+.toc ul.sub li::before{content:'—';color:var(--gold-700);margin-left:8px}
+
+/* ============ العناوين والأقسام ============ */
+section{margin:52px 0}
+.sec-head{
+  display:flex;align-items:center;gap:15px;
+  border-bottom:3px double var(--gold-500);
+  padding-bottom:10px;margin-bottom:20px;
+}
+.sec-num{
+  width:46px;height:46px;flex:none;border-radius:13px;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-size:23px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+h2{font-family:'Reem Kufi',sans-serif;color:var(--green-900);font-size:30px;margin:0}
+h3{
+  font-family:'Reem Kufi',sans-serif;color:var(--green-700);
+  font-size:23px;margin:34px 0 10px;
+}
+h3::before{
+  content:'';display:inline-block;width:11px;height:11px;
+  background:var(--gold-500);transform:rotate(45deg);
+  margin-left:10px;vertical-align:middle;
+}
+p{margin:0 0 14px}
+b,strong{color:var(--green-900)}
+.term{color:var(--gold-900);font-weight:700}
+.mark{color:var(--gold-900);font-weight:700}
+.ayq{color:var(--green-900);font-weight:700}
+.back-top{
+  display:block;text-align:left;
+  font-size:14.5px;color:var(--muted);
+  text-decoration:none;margin-top:18px;
+}
+.back-top:hover{color:var(--green-700)}
+
+/* ============ الصناديق ============ */
+.box{border-radius:12px;padding:18px 22px 15px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.tag{
+  display:inline-block;font-size:14px;font-weight:600;
+  padding:1px 15px;border-radius:99px;margin-bottom:9px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.matn{
+  background:linear-gradient(180deg,#fdf9ee,#f9f1da);
+  border:1.5px solid var(--gold-500);border-right-width:6px;
+}
+.matn .tag{background:var(--gold-700);color:#fff}
+.matn p{font-size:22px;font-weight:700;margin:0;color:#4a3b12;line-height:2.15}
+.matn p .src{display:block;font-size:15px;font-weight:400;color:var(--gold-900);margin-top:6px}
+.poem{margin:2px 0 0;text-align:center}
+.poem .ln{font-size:21px;font-weight:700;color:#4a3b12;line-height:2.35}
+.quran{background:linear-gradient(180deg,#eff6f1,#e8f1eb);border:1px solid #bcd8c6;border-right:5px solid var(--green-700)}
+.quran .tag{background:var(--green-700);color:#fff}
+.quran .ayah{font-size:23px;font-weight:700;color:var(--green-900);margin:0;line-height:2.1}
+.quran .ref{display:block;font-size:15px;color:var(--gold-900);margin-top:7px;font-weight:700}
+.note{background:#fff8e6;border:1.5px dashed var(--gold-500)}
+.note .tag{background:#fff;color:var(--gold-900);border:1px solid var(--gold-500)}
+.example{background:#fff;border:1px dashed #cbbf9d}
+.example .tag{background:#efe5c5;color:#6b5518}
+
+/* ============ أسئلة وأجوبة ============ */
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 20px 13px;margin:20px 0}
+.q{font-weight:700;color:var(--green-900)}
+.q .q-badge{background:var(--green-700)}
+.a{margin-top:9px;border-top:1px dashed var(--line);padding-top:10px}
+.a .q-badge{background:var(--gold-700)}
+.q-badge{
+  display:inline-block;color:#fff;font-size:13.5px;font-weight:600;
+  padding:1px 13px;border-radius:99px;margin-left:9px;
+  font-family:'Reem Kufi',sans-serif;vertical-align:middle;
+}
+
+/* ============ المخططات ============ */
+.diagram{
+  background:linear-gradient(180deg,#fffdf7,#faf7ef);
+  border:1px solid var(--line);border-radius:14px;
+  padding:22px 20px 16px;margin:26px 0;
+}
+.diagram figcaption,.diagram .dcap{
+  text-align:center;font-size:15.5px;color:var(--gold-900);
+  margin-top:14px;font-weight:700;
+}
+.tree-root{
+  max-width:420px;margin:0 auto;text-align:center;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;
+  padding:11px 20px;border-radius:12px;font-size:19px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.tree-root.gold{background:var(--gold-700)}
+.tree-stem{width:3px;height:26px;background:var(--gold-500);margin:0 auto}
+.tree-row{display:flex;gap:14px;position:relative;padding-top:26px}
+.tree-row.cols-2::before{right:25%;left:25%}
+.tree-row.cols-3::before{right:16.66%;left:16.66%}
+.tree-row.cols-4::before{right:12.5%;left:12.5%}
+.tree-row.cols-5::before{right:10%;left:10%}
+.tree-row::before{
+  content:'';position:absolute;top:0;height:3px;
+  background:var(--gold-500);
+}
+.node{
+  position:relative;flex:1;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;
+  padding:13px 13px 11px;text-align:center;
+}
+.node::before{
+  content:'';position:absolute;top:-26px;right:50%;
+  transform:translateX(50%);width:3px;height:26px;
+  background:var(--gold-500);
+}
+.node .n-title{font-family:'Reem Kufi',sans-serif;font-size:18.5px;color:var(--green-900);font-weight:600;margin-bottom:5px}
+.node .n-sub{font-size:16px;color:#54503f;line-height:1.95}
+.node .n-sub ul{margin:4px 0 0;padding-right:18px;text-align:right}
+.node.green{border-color:var(--green-600);background:#f3f9f5}
+.node.blue{border-color:var(--blue-700);background:#eff5fa}
+.node.maroon{border-color:var(--maroon-700);background:#faf1f3}
+.node.goldb{border-color:var(--gold-700);background:#fdf8e9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{
+  display:inline-block;background:var(--green-700);color:#fff;
+  border-radius:99px;padding:3px 18px;font-weight:700;font-size:17px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.chip.blue{background:var(--blue-700)}
+.chip.gold{background:var(--gold-700)}
+.chip.plain{background:#fff;color:var(--green-900);border:1.5px solid var(--green-600)}
+.flow-lane{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;margin-top:14px;
+}
+.flow-lane .fa{color:var(--gold-700);font-weight:700;font-size:20px}
+.flow-lane .lane-note{flex-basis:100%;font-size:16px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+@media (max-width:720px){
+  .tree-row{flex-direction:column;gap:26px}
+  .tree-row::before,.node::before{display:none}
+}
+
+/* ============ الجداول ============ */
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th{
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-weight:500;
+  padding:9px 12px;border:1px solid #10402c;font-size:16.5px;
+}
+td{border:1px solid var(--line);padding:8px 12px;background:#fff;vertical-align:top;line-height:1.9}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+
+/* ============ الخلاصة ============ */
+.summary-points{margin:0;padding-right:22px}
+.summary-points li{margin-bottom:10px}
+
+/* ============ الطباعة ============ */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{font-size:12.5pt;background:#fff}
+  .no-print{display:none!important}
+  .cover{min-height:auto;padding:90px 20px;page-break-after:always}
+  section{margin:26pt 0}
+  .box,.diagram,.qa,.table-wrap,figure{page-break-inside:avoid}
+  h2,h3{page-break-after:avoid}
+  a{color:inherit;text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ==================== الغلاف ==================== -->
+<header class="cover" id="cover">
+  <div class="cover-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="cover-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-series">سِلْسِلَة: حقيبة المشجرات والتمرينات على الآجرومية ونظمها</div>
+    <h1 class="cover-title">بابُ العَطْفِ</h1>
+    <div class="cover-sub">الدرس ٢٠: ثاني التوابعِ — عطفُ البيانِ وعطفُ النسقِ، وحروفُه العشرةُ ومعانيها وأحكامُها</div>
+    <div class="cover-speaker"><span class="by">إلقاءُ وشرحُ</span> فضيلةِ الشيخِ الدكتورِ بشير الدماطي <span class="by">حفظه الله</span></div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-author">
+      شرحٌ وتدريباتٌ على متنِ <b>المقدّمةِ الآجروميّةِ</b><br>
+      لصاحبِها الإمامِ <b>محمدِ بنِ محمدِ بنِ داودَ الصنهاجيِّ</b> «ابنِ آجروم» النحويِّ <b>(٦٧٢ – ٧٢٣ هـ)</b><br>
+      ومنظومتِها للعلامةِ النحويِّ <b>محمدِ بنِ آبِّه الشنقيطيِّ</b>
+    </div>
+    <a class="cover-link" href="https://www.youtube.com/watch?v=3jYxy187aCo" target="_blank" rel="noopener">⬥ الدرس الأصلي على يوتيوب ⬥</a>
+    <div class="cover-note">تحريرٌ كتابيٌّ مُعادُ صياغتِه من التفريغ الصوتي للدرس — للمراجعة والاستعمال الدراسي</div>
+  </div>
+</header>
+
+<main class="page">
+
+<!-- ==================== الفهرس ==================== -->
+<nav class="toc" id="toc">
+  <h2>فهرسُ المحتويات</h2>
+  <svg class="orn" width="200" height="16" viewBox="0 0 200 16" aria-hidden="true">
+    <line x1="4" y1="8" x2="76" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+    <path d="M100 1 L107 8 L100 15 L93 8 Z" fill="none" stroke="#b08a2e" stroke-width="1.4"/>
+    <line x1="124" y1="8" x2="196" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+  </svg>
+  <ol>
+    <li><span class="t-num">١</span><a href="#s1">افتتاحيةُ الدرس</a><span class="dots"></span></li>
+    <li><span class="t-num">٢</span><a href="#s2">نصُّ المتنِ ونظمُ الشنقيطيِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٣</span><a href="#s3">العطفُ لغةً واصطلاحًا — قسمانِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٤</span><a href="#s4">عطفُ البيانِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٥</span><a href="#s5">عطفُ النسقِ: حروفُه ومعانيها</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s5a">الواوُ والفاءُ وثمَّ</a></li>
+        <li><a href="#s5b">أوْ وأمْ وإمَّا</a></li>
+        <li><a href="#s5c">بلْ ولا ولكِنْ</a></li>
+        <li><a href="#s5d">حتَّى</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٦</span><a href="#s6">الحكمُ الإعرابيُّ: التشريكُ</a><span class="dots"></span></li>
+    <li><span class="t-num">٧</span><a href="#s7">إعرابُ أمثلةِ الناظمِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٨</span><a href="#s8">تطبيقاتٌ نحويّةٌ على الحروفِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٩</span><a href="#s9">شواهدُ قرآنيّةٌ</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s9a">أوْ وأمْ</a></li>
+        <li><a href="#s9b">الواوُ — عطفُ المفرداتِ والأفعالِ</a></li>
+        <li><a href="#s9c">الفاءُ وثمَّ وحتَّى</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">١٠</span><a href="#s10">خلاصةُ الدرس</a><span class="dots"></span></li>
+  </ol>
+</nav>
+
+<!-- ==================== ١: افتتاحية ==================== -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">١</span><h2>افتتاحيةُ الدرس</h2></div>
+
+  <p>الحمدُ للهِ حمدًا كما ينبغي لجلالِه وكمالِه، وصلاتُه وسلامُه على النبيِّ المصطفى وآلِه، وبعدُ: فحيّاكم اللهُ أيها الكرامُ والكريماتُ. ودرسُنا في هذه الحلقةِ إن شاءَ اللهُ عن <b>العطفِ</b>؛ والعطفُ هو <b>ثاني التوابعِ والنوعُ الثاني من التوابعِ</b> طبقًا للترتيبِ الذي ذكرَه ابنُ آجرومٍ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٢: المتن والنظم ==================== -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">٢</span><h2>نصُّ المتنِ ونظمُ الشنقيطيِّ</h2></div>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«وحروفُ العطفِ عشرةٌ، وهي: الواوُ، والفاءُ، وثُمَّ، وأوْ، وأمْ، وإمَّا، وبلْ، ولا، ولكِنْ، وحتَّى في بعضِ المواضعِ. فإن عطفتَ بها على مرفوعٍ رفعتَ، أو على منصوبٍ نصبتَ، أو على مخفوضٍ خفضتَ، أو على مجزومٍ جزمتَ. تقولُ: قامَ زيدٌ وعَمرٌو، ورأيتُ زيدًا وعَمرًا، ومررتُ بزيدٍ وعَمرٍو، وزيدٌ لم يقمْ ولم يقعدْ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>وقال الناظمُ محمدُ بنُ آبِّه الشنقيطيُّ في بابِ العطفِ:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">هَذَا وَإِنَّ العَطْفَ أَيْضًا تَابِعُ … حُرُوفُهُ عَشَرَةٌ يَا سَامِعُ</div>
+      <div class="ln">الْوَاوُ وَالْفَا ثُمَّ أَوْ إِمَّا وَبَلْ … لكِنْ وَحَتَّى لَا وَأَمْ فَاجْهَدْ تَنَلْ</div>
+      <div class="ln">كَجَاءَ زَيْدٌ وَمُحَمَّدٌ وَقَدْ … سَقَيْتُ عَمْرًا وَسَعِيدًا مِنْ ثَمَدْ</div>
+      <div class="ln">وَقَوْلُ خَالِدٍ وَعَامِرٍ سَدَّدْ … وَمَنْ يَتَّبِعْ وَيَسْتَقِمْ يَلْقَ الرَّشَدْ</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <div class="box note"><span class="tag">تنبيهٌ</span><p style="margin:0">نلاحظُ هنا أنَّ ابنَ آجرومٍ رحمه الله <b>لم يذكرْ للعطفِ تعريفًا</b>، وإنما دخلَ مباشرةً على <b>حروفِ العطفِ</b> التي بها يكونُ العطفُ؛ وكذلك الناظمُ — طبعًا هو فقط أضافَ أنَّه نبَّهَ على أنَّ العطفَ من التوابعِ، لكنه أيضًا لم يذكرْ تعريفًا للعطفِ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٣: العطف لغة واصطلاحًا ==================== -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">٣</span><h2>العطفُ لغةً واصطلاحًا — قسمانِ</h2></div>
+
+  <p><b>العطفُ في اللغةِ</b> معناه <b>الميلُ والإشفاقُ</b>؛ تقولُ: «عطفتُ على فلانٍ» يعني: مِلتُ إليه وأشفقْتُ عليه.</p>
+
+  <p><b>وفي الاصطلاحِ</b>: العطفُ عندنا <b>قسمانِ: عطفُ بيانٍ وعطفُ نسقٍ</b>؛ وما ذكرَه ابنُ آجرومٍ وما ذكرَه الناظمُ يدخلُ تحتَ <b>عطفِ النسقِ</b> فقط، ولم يُشيرا إلى عطفِ البيانِ.</p>
+
+  <figure class="diagram">
+    <div class="tree-root gold">العطفُ في الاصطلاحِ — قسمانِ</div>
+    <div class="tree-stem"></div>
+    <div class="tree-row cols-2">
+      <div class="node green"><div class="n-title">عطفُ البيانِ</div><div class="n-sub">تابعٌ جامدٌ <b>لا يكونُ بحرفِ عطفٍ</b><br>يأتي مباشرةً بعدَ المتبوعِ<br><b>يوضِّحُ</b> متبوعَه إن كان معرفةً<br><b>ويخصِّصُه</b> إن كان نكرةً</div></div>
+      <div class="node blue"><div class="n-title">عطفُ النسقِ</div><div class="n-sub">الذي يكونُ منسوقًا <b>بالحروفِ العشرةِ</b><br>يتوسَّطُ بينَه وبينَ متبوعِه حرفٌ<br><b>وهو مقصودُ ابنِ آجرومٍ والناظمِ</b><br>الأشهرُ والأكثرُ شيوعًا في الاستعمالِ</div></div>
+    </div>
+    <figcaption>شكل (١): عطفُ النسقِ ينسَقُ بالحروفِ؛ أما عطفُ البيانِ فلا يكونُ بالحرفِ</figcaption>
+  </figure>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: العطفُ لغةً واصطلاحًا — قسمانِ -->
+<aside class="tq-wrap" data-tq-anchor="s3">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">العطفُ لغةً واصطلاحًا — قسمانِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>العطفُ في الاصطلاحِ قسمانِ عندَ الشارحِ. أيُّ الآتي يذكرُ القسمَينِ ويبيِّنُ موضعَ كلامِ ابنِ آجرومٍ والناظمِ منهما؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">قسمانِ: عطفُ بيانٍ وعطفُ نسقٍ، وما ذكرَه ابنُ آجرومٍ والناظمُ يدخلُ تحتَ عطفِ النسقِ وحدَه</span>
+            <span class="tq-why">هذا تقريرُ الشارحِ؛ فابنُ آجرومٍ لم يذكرْ للعطفِ تعريفًا وإنما دخلَ مباشرةً على حروفِ العطفِ التي بها يكونُ عطفُ النسقِ، ولم يُشِرْ إلى عطفِ البيانِ، وكذلك الناظمُ لم يزدْ على التنبيهِ على أنَّ العطفَ من التوابعِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">قسمانِ: عطفُ بيانٍ وعطفُ نسقٍ، وقد تكلَّمَ ابنُ آجرومٍ والناظمُ فيهما معًا</span>
+            <span class="tq-why">خطأٌ؛ فالشارحُ نصَّ على أنَّ ما ذكرَه ابنُ آجرومٍ وما ذكرَه الناظمُ يدخلُ تحتَ عطفِ النسقِ فقط، ولم يُشيرا إلى عطفِ البيانِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ثلاثةُ أقسامٍ: البدلُ وعطفُ البيانِ وعطفُ النسقِ</span>
+            <span class="tq-why">البدلُ تابعٌ مستقلٌّ قُدِّمَ الكلامُ عليه في بابِه قبلَ العطفِ، وليس قسمًا من قسمَي العطفِ في الاصطلاحِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">قسمٌ واحدٌ هو عطفُ النسقِ؛ لأنَّ عطفَ البيانِ لا وجودَ له عندَ النحاةِ</span>
+            <span class="tq-why">عطفُ البيانِ معروفٌ عندَ النحاةِ، وقد فصَّلَ الشارحُ أحكامَه: تابعٌ جامدٌ لا يكونُ بحرفِ عطفٍ، يوضِّحُ متبوعَه إن كان معرفةً ويخصِّصُه إن كان نكرةً.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٤: عطف البيان ==================== -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">٤</span><h2>عطفُ البيانِ</h2></div>
+
+  <p><b>عطفُ البيانِ</b> لا يكونُ بالحرفِ، ويكونُ <b>تابعًا جامدًا</b>، <b>ويوضِّحُ متبوعَه إذا كان متبوعُه معرفةً</b> — يعني هو يكونُ معرفةً ومتبوعُه معرفةٌ، فيكونُ عطفُ البيانِ بعدَه معرفةً؛ فساعةَ إذٍ إذا كان كلاهما معرفةً فتكونُ الفائدةُ التي يفيدها عطفُ البيانِ هي <b>التوضيحَ</b>:</p>
+
+  <div class="box example"><span class="tag">مثالٌ</span><p style="margin:0">لو قلتُ: <span class="mark">«جاءَ محمدٌ أبوك»</span>؛ فـ«أبوك» هي <b>عطفُ بيانٍ على محمدٍ</b>، وهي موضِّحةٌ لمحمدٍ؛ لأنَّ «محمدًا» معرفةٌ وهي (أبوك) معرفةٌ.</p></div>
+
+  <p>وإذا كان عطفُ البيانِ نكرةً والمعطوفُ عليه — يعني المتبوعُ — نكرةً، فالفائدةُ تكونُ هي <b>التخصيصَ</b>؛ كما في قولِه تعالى:</p>
+
+  <div class="box quran">
+    <span class="tag">آيةٌ كريمةٌ</span>
+    <p class="ayah">﴿وَيُسْقَى مِنْ مَاءٍ صَدِيدٍ﴾<span class="ref">سورةُ إبراهيمَ: ١٦</span></p>
+  </div>
+
+  <p>فكلمةُ <span class="mark">«صديدٍ»</span> هنا <b>عطفُ بيانٍ لكلمةِ «ماءٍ»</b>؛ لأنها جامدةٌ و«ماءٍ» جامدةٌ أيضًا. طبعًا هي ليست نعتًا لأنها <b>اسمٌ جامدٌ دلَّ على جامدٍ</b>؛ فكلاهما نكرتانِ هنا، فدلَّتْ على معنى <b>التخصيصِ</b>.</p>
+
+  <div class="box note"><span class="tag">شبهُه بالبدلِ</span><p style="margin:0">نلاحظُ أنَّ عطفَ البيانِ <b>شبيهٌ جدًّا بالبدلِ</b>: يعني يمكنُ أن نُعرِبَ مثلًا <span class="mark">«جاءَ محمدٌ أخوك أبوك»</span> — نُعرِبُ «أبوك» <b>بدلًا من محمدٍ</b>.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: عطفُ البيانِ -->
+<aside class="tq-wrap" data-tq-anchor="s4">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">عطفُ البيانِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما الفرقُ بين عطفِ البيانِ وعطفِ النسقِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">عطفُ البيانِ تابعٌ جامدٌ لا يكونُ بحرفِ عطفٍ ويأتي مباشرةً بعدَ متبوعِه، أما عطفُ النسقِ فيتوسَّطُ بينَ المعطوفِ ومتبوعِه حرفٌ من الحروفِ العشرةِ</span>
+            <span class="tq-why">هذا نصُّ تقريرِ الشارحِ؛ ففي «جاءَ محمدٌ أبوك» جاءَ «أبوك» مباشرةً بلا وسيطٍ حرفٍ فهو عطفُ بيانٍ موضِّحٌ ل «محمدٍ» لأنه معرفةٌ، وفي ﴿وَيُسْقَى مِنْ مَاءٍ صَدِيدٍ﴾ [إبراهيم: ١٦] «صديدٍ» عطفُ بيانٍ مخصِّصٌ لأنه نكرةٌ بعدَ نكرةٍ، أما عطفُ النسقِ فيَنسَقُ بالحروفِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلاهما يكونُ بحروفِ العطفِ العشرةِ، وإنما يفترقانِ في علاماتِ الإعرابِ</span>
+            <span class="tq-why">خطأٌ من وجهَينِ: عطفُ البيانِ لا يكونُ بالحرفِ أصلًا، ثم كلاهما تابعٌ يتبعُ متبوعَه في إعرابِه فلا افتراقَ بينهما في العلاماتِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">عطفُ البيانِ مشتقٌّ يعملُ عملَ النعتِ، وعطفُ النسقِ جامدٌ</span>
+            <span class="tq-why">عكسُ المقرَّرِ؛ فالجامدُ هو عطفُ البيانِ، ولذلك لا يصحُّ إعرابُه نعتًا لأنَّ النعتَ مشتقٌّ، كما قالَ الشارحُ في «صديدٍ»: ليستْ نعتًا لأنها اسمٌ جامدٌ دلَّ على جامدٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا فرقَ بينهما في الحقيقةِ، وإنما هو اختلافُ تسميةٍ فقط</span>
+            <span class="tq-why">الفرقُ جوهريٌّ: الحرفُ واسطةٌ في النسقِ معدومٌ في البيانِ، وعطفُ البيانِ يشبهُ البدلَ حتى إنَّ الشارحَ أشارَ إلى إمكانِ إعرابِه بدلًا في بعضِ الصورِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٥: عطف النسق ومعاني الحروف ==================== -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">٥</span><h2>عطفُ النسقِ: حروفُه ومعانيها</h2></div>
+
+  <p>أما النوعُ الثاني من العطفِ — وهو الذي قصدَ إليه ابنُ آجرومٍ والناظمُ الشنقيطيُّ — فهو <b>عطفُ النسقِ</b>؛ وهذا العطفُ <b>يَنسَقُ بالحروفِ</b>: يكونُ الجامعُ بينَ المعطوفِ والمعطوفِ عليه <b>حرفًا من حروفِ العطفِ</b> التي ذكرَها ابنُ آجرومٍ وهي عشرةٌ؛ فهو <b>تابعٌ يتوسَّطُ بينَه وبينَ متبوعِه حرفٌ من الحروفِ العشرةِ</b>: الواوُ، والفاءُ، وثمَّ، وأوْ، وأمْ، وإمَّا، وبلْ، ولا، ولكِنْ، وحتَّى في مواضعَ معيَّنةٍ.</p>
+
+  <p><b>والعطفُ يقتضي التشريكَ في الإعرابِ</b>: يعني لا بدَّ أن يكونَ المعطوفُ مثلَ المعطوفِ عليه في الإعرابِ؛ لأنه تابعٌ في النهايةِ فهو من التوابعِ، ومن أهمِّ سماتِ التوابعِ أنها تتبعُ المتبوعَ وتكونُ كمثلِه في الإعرابِ.</p>
+
+  <div class="box note"><span class="tag">التشريكُ في الإعرابِ والمعنى</span><p style="margin:0">هناك <b>سبعةُ حروفٍ</b> من حروفِ العطفِ تقتضي <b>التشريكَ في الإعرابِ والتشريكَ في المعنى أيضًا</b>، وهي الحروفُ السبعةُ الأولى التي ذكرَها ابنُ آجرومٍ: <span class="mark">الواوُ، والفاءُ، وثمَّ، وأوْ، وأمْ، وإمَّا، وبلْ</span>؛ كلُّها تقتضي التشريكَ في الإعرابِ وفي المعنى — يعني أن يكونَ المعطوفُ مشتركًا مع المعطوفِ عليه في الإعرابِ وفي المعنى: لمّا أقولُ مثلًا <span class="mark">«حضرَ محمدٌ وأحمدُ»</span> فالاثنانِ يشتركانِ في الحضورِ في المعنى.</p></div>
+
+  <p>وكلُّ حرفٍ من هذه الحروفِ العشرةِ <b>له معنًى يؤدِّيه في التركيبِ</b>؛ ذاك من حروفِ العطفِ من <span class="term">حروفِ المعانيِ</span> التي تأتي للدلالةِ على معانٍ معيَّنةٍ في التراكيبِ:</p>
+
+  <h3 id="s5a">الواوُ والفاءُ وثمَّ</h3>
+
+  <figure class="diagram">
+    <div class="cards">
+      <div class="node green"><div class="n-title">الواوُ — أمُّ البابِ</div><div class="n-sub"><b>لمطلقِ الجمعِ</b> والتشريكِ: نجمَعُ بينَ المتعاطفَينِ<br>«جاءَ محمدٌ وعليٌّ»: لا يُشتَرَطُ أن يكونَ محمدٌ هو الذي جاءَ أولًا أو عليٌّ؛ لأنها لا تدلُّ على ترتيبٍ — كلاهما جاءَ، أيُّهما جاءَ أولًا</div></div>
+      <div class="node blue"><div class="n-title">الفاءُ</div><div class="n-sub">تفيدُ التشريكَ في الإعرابِ والمعنى، ومعنيينِ آخريْنِ: <b>الترتيبَ</b> (الثاني أتى بعدَ الأولِ) و<b>التعقيبَ</b> (السرعةُ: دونَ مهلةٍ ولا تراخٍ)<br>«جاءَ محمدُ فأحمدُ»: محمدٌ جاءَ أولًا ثم أحمدُ بعدَه مباشرةً</div></div>
+      <div class="node maroon"><div class="n-title">ثمَّ</div><div class="n-sub">كمثلِ الفاءِ في الدلالةِ على <b>الترتيبِ</b>، لكن عكسُها في مسألةِ السرعةِ والتعقيبِ: تفيدُ <b>الترتيبَ مع التراخي</b> — فاصلٌ زمنيٌّ قد يطولُ وقد يقصُرُ<br>«جاءَ محمدٌ ثم أحمدُ»</div></div>
+    </div>
+    <div class="dcap">شكل (٢): الواوُ لمطلقِ الجمعِ لا تفيدُ ترتيبًا ولا تعقيبًا ولا تراخيًا؛ والفاءُ ترتيبٌ وتعقيبٌ (سرعةٌ)؛ وثمَّ ترتيبٌ وتراخٍ</div>
+  </figure>
+
+  <p>بالنسبةِ <b>للواوِ</b>: قالوا هي <b>لمطلقِ الجمعِ</b> — الجمعُ يعني التشريكَ: نجمعُ بينَ المتعاطفَينِ بالواوِ. فلو قلتُ مثلًا <span class="mark">«جاءَ محمدٌ وعليٌّ»</span>، فهنا لا يُشتَرَطُ أن يكونَ محمدٌ هو الذي جاءَ أولًا أو عليٌّ هو الذي جاءَ أولًا؛ ليس بشرطٍ لأنها لا تدلُّ على ترتيبٍ — هي لمطلقِ الجمعِ: «جاءَ محمدٌ وأحمدُ» كلاهما جاءَ، أيًّا كان محمدٌ جاءَ أولًا أو أحمدُ؛ ليست هذه القضيّةَ، القضيّةُ أنَّ كلاً منهما كان منه مجيءٌ صدرَ منه، فهما مشتركانِ معًا في المعنى — في معنى المجيءِ — وفي الإعرابِ كذلك. <b>والواوُ قبلَ أن أنساها هي أمُّ البابِ</b>: هي أمُّ بابِ حروفِ العطفِ، فهي الحرفُ الأصليُّ والأولُ من حروفِ العطفِ.</p>
+
+  <p>ثم بعدَ ذلك عندنا <b>الفاءُ</b>: الفاءُ أيضًا تفيدُ معنى <b>التشريكِ في المعنى وفي الإعرابِ</b>، وكذلك تفيدُ معنيينِ آخريْنِ هما <b>الترتيبُ والتعقيبُ</b>:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li><b>الترتيبُ</b>: يعني أنَّ الثاني أتى بعدَ الأولِ، أو حدثَ بعدَ الأولِ، أو كان بعدَ الأولِ؛ فلو قلتُ مثلًا <span class="mark">«جاءَ محمدٌ فأحمدُ»</span> فمعنى هذا أنَّ هنا ترتيبًا: محمدٌ جاءَ أولًا ثم جاءَ بعدَه أحمدُ.</li>
+    <li><b>وهي تفيدُ التعقيبَ</b>؛ والتعقيبُ يعني <b>السرعةَ</b>: يعني أنه أتى بعدَه — «جاءَ محمدٌ فأحمدُ» — إنَّ أحمدَ جاءَ بعدَ محمدٍ <b>دونَ مهلةٍ ودونَ تراخٍ</b>، يعني دونَ وقتٍ، مباشرةً أتى بعدَه؛ كما في قولِ النبيِّ صلى اللهُ عليهِ وسلمَ: <span class="mark">«المرءُ على دينِ خليلِه فلينظرْ أحدُكم من يخالِلْ»</span> — بالتعقيبِ والسرعةِ. فهذا معنى التعقيبِ؛ فالفاءُ تفيدُ الترتيبَ والتعقيبَ.</li>
+  </ul>
+
+  <p><b>وعكسُها ثمَّ</b>: «ثمَّ» كمثلِ الفاءِ في الدلالةِ على الترتيبِ، لكن عكسُها في مسألةِ السرعةِ والتعقيبِ؛ هي تفيدُ <b>الترتيبَ مع التراخي</b>: يعني الفاءُ تفيدُ الترتيبَ والتعقيبَ (أو السرعةَ)، لكن «ثمَّ» تفيدُ الترتيبَ مع <b>التراخي</b>. فلو قلتُ: <span class="mark">«جاءَ محمدٌ ثم أحمدُ»</span> فهنا هذا يعني أنَّ أحمدَ أتى بعدَ محمدٍ في الترتيبِ، ولكن كان بينَهما <b>فاصلٌ زمنيٌّ قد يطولُ وقد يقصُرُ</b>، لكن هناك تراخيًا — يعني هناك مهلةً حدثتْ بينَ مجيءِ محمدٍ ومجيءِ أحمدَ.</p>
+
+  
+<!-- ✦ تدريب مدمج: الواوُ والفاءُ وثمَّ -->
+<aside class="tq-wrap" data-tq-anchor="s5a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الواوُ والفاءُ وثمَّ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>الفاءُ و«ثمَّ» تشتركانِ في إفادةِ الترتيبِ، فبِمَ تفترقانِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">الفاءُ تفيدُ مع الترتيبِ التعقيبَ — السرعةَ دونَ مهلةٍ — وثمَّ تفيدُ معه التراخيَ — بفاصلٍ زمنيٍّ قد يطولُ وقد يقصُرُ</span>
+            <span class="tq-why">هذا الفرقُ الذي قرَّرَه الشارحُ؛ فـ«جاءَ محمدٌ فأحمدُ» معناها أنَّ أحمدَ أتى بعدَ محمدٍ مباشرةً بلا مهلةَ ولا تراخٍ، و«جاءَ محمدٌ ثم أحمدُ» معناها الترتيبُ مع مهلةٍ بينَ المجيئَينِ، وقد اجتمعَ الحرفانِ في قولِه تعالى: ﴿ثُمَّ أَمَاتَهُ فَأَقْبَرَهُ﴾ [عبس: ٢١].</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الفاءُ تفيدُ التراخيَ، وثمَّ تفيدُ التعقيبَ والسرعةَ</span>
+            <span class="tq-why">هذا عكسُ المقرَّرِ؛ فقد نصَّ الشارحُ على أنَّ ثمَّ كمثلِ الفاءِ في الدلالةِ على الترتيبِ لكنها عكسُها في مسألةِ السرعةِ والتعقيبِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلتاهما تفيدُ الترتيبَ والتعقيبَ معًا ولا فرقَ بينهما أصلًا</span>
+            <span class="tq-why">لو استوَتا لما كانَ لتعدُّدِ الحرفَينِ معنًى يؤدِّيه؛ والفرقُ أنَّ الفاءَ ترتيبٌ بلا مهلةٍ، وثمَّ ترتيبٌ مع تراخٍ ومهلةٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الفاءُ لمطلقِ الجمعِ بلا ترتيبٍ، وثمَّ للترتيبِ معَ التعقيبِ</span>
+            <span class="tq-why">مطلقُ الجمعِ بلا ترتيبٍ ولا تعقيبٍ ولا تراخٍ معنَى الواوِ أمِّ بابِ حروفِ العطفِ لا الفاءِ؛ فالفاءُ للترتيبِ والتعقيبِ، وثمَّ للترتيبِ والتراخي.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s5b">أوْ وأمْ وإمَّا</h3>
+
+  <p>بعدَ ذلك عندنا <b>«أوْ»</b> من حروفِ العطفِ أيضًا؛ هذه تفيدُ أحدَ معنيينِ: إما <b>التخييرَ</b> وإما <b>الإباحةَ</b>. طيب، ما الفرقُ بينَ التخييرِ والإباحةِ؟</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلتُ: <span class="mark">«تزوَّجْ هندًا أو أختَها»</span> — هل يصحُّ أن أجمعَ بينَ هندٍ وأختِها في الزواجِ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا شرعًا في الإسلامِ لا يصحُّ؛ لأنَّ هناك تحريمًا للجمعِ بينَ الأختَينِ. فنقولُ هنا: «أو» هنا <b>للتخييرِ</b>؛ لأنَّ <b>التخييرَ لا يجوزُ معه الجمعُ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>ولو قلتُ مثلًا: <span class="mark">«ذاكِرِ الفقهَ أو النحوَ»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>هنا على <b>الإباحةِ</b>: يجوزُ لك أن تذاكِرَ الفقهَ وحدَه أو النحوَ وحدَه، <b>ويجوزُ لك الجمعُ بينَهما</b> — الجمعُ بينَ الشيئَينِ. يعني أقولُ: <span class="mark">«اشرَبِ الماءَ أو اللبنَ»</span> ويجوزُ أن تجمعَ بينَهما.<br>
+    <b>فالخلاصةُ</b> أنَّ الفرقَ بينَ التخييرِ والإباحةِ: أنَّ <b>التخييرَ لا يجوزُ معه الجمعُ، أما الإباحةُ فيجوزُ معها الجمعُ</b>.</div>
+  </div>
+
+  <p>ثم بعدَ ذلك عندنا <b>«أمْ»</b> من حروفِ العطفِ التي ذكرَها ابنُ آجرومٍ: «أمْ» <b>تفيدُ طلبَ التعيينِ</b>، وعادةً ما تكونُ بعدَ <b>همزةِ الاستفهامِ</b>؛ لو سألتُكَ مثلًا: <span class="mark">«أحضرتَ اليومَ أمِ البارحةَ؟»</span>، <span class="mark">«أدرستَ النحوَ أمِ البلاغةَ؟»</span> وهكذا؛ فهي هنا كما قلتُ لطلبِ التعيينِ، وذلك لا تكونُ إلا بعدَ همزةِ الاستفهامِ — يرادُ لها التحديدُ.</p>
+
+  <p>بعدَ ذلك عندنا من الحروفِ التي ذكرَها <b>«إمَّا»</b>: هي طبعًا <b>يُشتَرَطُ فيها التكرارُ</b> — يعني لا بدَّ أن تُسبَقَ بمثلِها — وتفيدُ المعنى الذي تفيدهِ «أوْ»: يعني تفيدُ معنى <b>التخييرِ أو الإباحةِ</b> أيضًا؛ في قولِه تعالى: <span class="ayq">﴿فَشُدُّوا الْوَثَاقَ فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً﴾</span> [محمد: ٤]، وفي قولِنا: <span class="mark">«تزوَّجْ إمَّا هندًا وإمَّا أختَها»</span> — يعني هنا كما قلنا تفيدُ معنى <b>التخييرِ</b> لا الإباحةَ.</p>
+
+  
+<!-- ✦ تدريب مدمج: أوْ وأمْ وإمَّا -->
+<aside class="tq-wrap" data-tq-anchor="s5b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">أوْ وأمْ وإمَّا · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ حروفِ العطفِ يفيدُ طلبَ التعيينِ، ولا يكونُ إلّا بعدَ همزةِ الاستفهامِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أمْ</span>
+            <span class="tq-why">«أمْ» تفيدُ طلبَ التعيينِ وعادةً ما تكونُ بعدَ همزةِ الاستفهامِ ليرادَ بها التحديدُ، كقولِك: «أدرستَ النحوَ أمِ البلاغةَ؟» و«أحضرتَ اليومَ أمِ البارحةَ؟»، ووردتْ في قولِه تعالى: ﴿أَأَنْتُمْ أَشَدُّ خَلْقًا أَمِ السَّمَاءُ بَنَاهَا﴾ [النازعات: ٢٧].</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أوْ</span>
+            <span class="tq-why">«أوْ» تفيدُ التخييرَ أو الإباحةَ لا طلبَ التعيينِ؛ فالتخييرُ لا يجوزُ معه الجمعُ، والإباحةُ يجوزُ معها الجمعُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">إمَّا</span>
+            <span class="tq-why">«إمَّا» تفيدُ المعنى الذي تفيدهُ «أوْ» من تخييرٍ أو إباحةٍ، ويُشتَرَطُ فيها التكرارُ — أن تُسبَقَ بمثلِها — كقوله تعالى: ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً﴾ [محمد: ٤].</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الواوُ</span>
+            <span class="tq-why">الواوُ أمُّ بابِ حروفِ العطفِ تفيدُ مطلقَ الجمعِ والتشريكِ بلا ترتيبٍ، وليستْ لطلبِ التعيينِ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>ما معنى التخييرِ والإباحةِ اللذَينِ تفيدُهما «أوْ»، وما الفرقُ بينهما؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">التخييرُ لا يجوزُ معه الجمعُ بينَ المتعاطفَينِ، والإباحةُ يجوزُ معها الجمعُ؛ فقولُنا «تزوَّجْ هندًا أو أختَها» تخييرٌ، و«ذاكِرِ الفقهَ أو النحوَ» إباحةٌ</span>
+            <span class="tq-why">هذا الفرقُ الذي نصَّ عليه الشارحُ؛ فشرعًا لا يصحُّ الجمعُ بينَ الأختَينِ فكانَتِ «أو» للتخييرِ، ويجوزُ للمذاكِرِ أن يذاكِرَ أحدَهما أو يجمعَ بينَهما فكانَتْ للإباحةِ، ومثلُه قولُنا «اشرَبِ الماءَ أو اللبنَ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">التخييرُ يجوزُ معه الجمعُ، والإباحةُ لا يجوزُ معها الجمعُ</span>
+            <span class="tq-why">هذا عكسُ القاعدةِ؛ فميزانُ الفرقِ أنَّ التخييرَ يمنعُ الجمعَ والإباحةَ تُبيحُه، ولو جازَ الجمعُ معَ التخييرِ لمَا صحَّ الاحترازُ في «تزوَّجْ هندًا أو أختَها».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">معناهما واحدٌ لا فرقَ بينهما، وكلاهما يمتنعُ معه الجمعُ</span>
+            <span class="tq-why">التسويةُ بينهما تُفسِدُ الضابطةَ التي قرَّرَها الشارحُ؛ فقد فرَّقَ بينَ المثالَينِ صراحةً وجعلَ جوازَ الجمعِ وعدمَه هو الفارقَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">التخييرُ طلبُ التحديدِ بعدَ همزةِ الاستفهامِ، والإباحةُ مطلقُ الجمعِ</span>
+            <span class="tq-why">خلطٌ بينَ الحروفِ: طلبُ التعيينِ بعدَ الهمزةِ معنَى «أمْ»، ومطلقُ الجمعِ معنَى الواوِ؛ أما «أوْ» فموضعُها التخييرُ أو الإباحةُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s5c">بلْ ولا ولكِنْ</h3>
+
+  <p>بعدَ ذلك عندنا <b>«بلْ»</b>: تقتضي — أو تفيدُ — <b>التشريكَ بينَ المعطوفِ والمعطوفِ عليه في الإعرابِ فقط، لكن المعنى لا</b>؛ هي <b>للإضرابِ</b>؛ والإضرابُ معناه أن نجعلَ ما قبلَ «بلْ» <b>مسكوتًا عنه</b> — في حكمِ المسكوتِ عنه، كأنه لم يُقَلْ؛ لو قلتُ: <span class="mark">«ما جاءَ محمدٌ بل بكرٌ»</span> — يعني بكرٌ هو الذي جاءَ. ولكن هناك <b>شرطانِ</b> تحديدًا لكي نعطفَ بها:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li><b>أولًا</b>: هي <b>لا تعطفُ الجملَ</b>؛ يعني «بلْ» تعطفُ <b>المفرداتِ</b> لا الجملَ — يعني أن يكونَ المعطوفُ بها مفردًا لا جملةً.</li>
+    <li><b>ثانيًا</b>: لا بدَّ ألّا تكونَ مسبوقةً <b>باستفهامٍ</b> — يعني لا تُسبَقُ باستفهامٍ — لكي تكونَ معطِفةً وتفيدَ معنى الإضرابِ. والإضرابُ كما قلتُ: أن تجعلَ ما قبلَ «بلْ» في حكمِ المسكوتِ عنه وأن تُثبِتَ ما بعدَ «بلْ».</li>
+  </ul>
+
+  <p>أيضًا من حروفِ العطفِ التي ذكرَها ابنُ آجرومٍ <b>«لا»</b>: طبعًا هي تفيدُ معنى <b>النفيِ</b>. طيب، ماذا لو أتتْ عطفًا؟ <b>تنفي عمّا بعدَها نفسَ الحكمِ الذي ثبتَ لما قبلَها</b>، كأنها عكسُ الواوِ — الواوُ تفيدُ معنى الجمعِ والتشريكِ، لكن «لا» عكسُ هذا: حين أقولُ <span class="mark">«جاءَ بكرٌ لا خالدُ»</span> فأنا أريدُ أن أنفيَ مجيءَ خالدٍ — أو أنفيَ اشتراكَ خالدٍ مع بكرٍ في المجيءِ؛ بعكسِ الواوِ: «جاءَ بكرٌ وخالدُ» كلاهما، وإنما «جاءَ بكرٌ لا خالدُ» يعني أنفي هنا هذا التشريكَ أو هذا الجمعَ بينَ خالدٍ وبكرٍ في المجيءِ.</p>
+
+  <p>عندنا بعدَ ذلك حرفُ <b>«لكِنْ»</b> — <b>بالتخفيفِ</b> وليست «لكنَّ» المشددةَ التي هي من أخواتِ إنَّ؛ «لكنْ» المخففةُ هي التي من حروفِ العطفِ. قالوا: هي تدلُّ على <b>تقريرِ حكمِ ما قبلَها أو إثباتِه، وإثباتِ ضدِّه لما بعدَها</b> — يعني تُثبِتُ ضدَّ هذا الحكمِ السابقِ عليها لما بعدَها؛ مثلًا حين أقولُ: <span class="mark">«لا أُحبُّ الراسبينَ لكنِ المتفوقينَ»</span>. وكما نلاحظُ هي <b>مسبوقةٌ بنفيٍ</b> — يعني الجملةُ السابقةُ عليها مسبوقةٌ بنفيٍ — فأنا هنا أُقرِّرُ حكمًا سابقًا (مقرَّرًا قبلَها): «لا أُحبُّ الراسبينَ» أو المتخاذلينَ — هذا تقريرٌ أقررْتُه وأثبتُّه، ثم أُثبِتُ <b>ضدَّ</b> هذا الحكمِ لما بعدَ: يعني عكسَ «لا أُحبُّ» — <b>أُحبُّ</b> — «لكنِ المتفوقينَ» يعني أنا أُحبُّ المتفوقينَ. <b>ولا بدَّ أن تُسبَقَ بنفيٍ أو نهيٍ</b> (طبعًا النهيُ في حكمِ النفيِ)، <b>وأيضًا لا بدَّ أن يكونَ المعطوفُ بها مفردًا</b>، <b>ولا تُسبَقُ بواوٍ</b>؛ لأنها لو سُبِقتْ بواوٍ فالواوُ هي التي ستكونُ العاطفةَ، وهي («لا» حينئذٍ) تفيدُ مجرَّدَ معنى النفيِ. فهي إذن فيها <b>شروطٌ ثلاثةٌ</b>: الأولُ أن تُسبَقَ بنفيٍ أو نهيٍ، والثاني أنها تعطفُ المفرداتِ — يعني يكونُ المعطوفُ بها مفردًا — والثالثُ ألّا تُسبَقَ بواوٍ؛ لأنه إذا وُجدتِ الواوُ فالواوُ هي العاطفةُ.</p>
+
+  
+<!-- ✦ تدريب مدمج: بلْ ولا ولكِنْ -->
+<aside class="tq-wrap" data-tq-anchor="s5c">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">بلْ ولا ولكِنْ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما شروطُ العطفِ بـ«لكِنْ» المخففةِ كما قرَّرَها الشارحُ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">ثلاثةٌ: أن تُسبَقَ بنفيٍ أو نهيٍ، وأن يكونَ المعطوفُ بها مفردًا، وألّا تُسبَقَ بواوٍ</span>
+            <span class="tq-why">هذه شروطُها الثلاثةُ عندَ الشارحِ؛ والنهيُ في حكمِ النفيِّ، وإنما امتنعَ سبقُ الواوِ لأنها لو سُبِقتْ بواوٍ فالواوُ هي التي تكونُ العاطفةَ وتفيدُ «لكنْ» حينئذٍ مجرَّدَ معنى النفيِ، ومثالُها: «لا أُحبُّ الراسبينَ لكِنِ المتفوقينَ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اثنانِ فقط: أن تعطفَ المفرداتَ لا الجملَ، وألّا تُسبَقَ باستفهامٍ</span>
+            <span class="tq-why">هذانِ شرطا «بلْ» لا «لكنْ»؛ فبلْ للإضرابِ لا تعطفُ الجملَ ولا تُسبَقُ باستفهامٍ، أما «لكنْ» فشروطُها ثلاثةٌ كما حصرَها الشارحُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ثلاثةٌ: أن تُسبَقَ باستفهامٍ، وأن يكونَ المعطوفُ جملةً، وأن تُسبَقَ بواوٍ</span>
+            <span class="tq-why">هذا عكسُ المقرَّرِ؛ فالاستفهامُ يمنعُ عطفَ «بلْ»، وسبقُ الواوِ يجعلُ الواوَ هي العاطفةَ، والمعطوفُ بـ«لكنْ» لا يكونُ إلّا مفردًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا شروطَ لها؛ فهي تعطفُ المفرداتِ والجملَ متى شاءَ المتكلِّمُ</span>
+            <span class="tq-why">تعلُّقٌ بغيرِ مستندٍ من الدرسِ؛ فقد نصَّ الشارحُ على أنَّ فيها شروطًا ثلاثةً، وهي أيضًا مخففةٌ لا مشددةٌ؛ فالمشددةُ «لكنَّ» من أخواتِ إنَّ لا من حروفِ العطفِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s5d">حتَّى</h3>
+
+  <p>الحرفُ العاشرُ والأخيرُ الذي ذكرَه ابنُ آجرومٍ هو <b>«حتَّى» في بعضِ المواضعِ</b>؛ لأنَّ «حتَّى» لها استعمالاتٌ متعددةٌ في العربيةِ: قد تكونُ <b>حرفَ جرٍّ</b> كما في قولِه تعالى: <span class="ayq">﴿سَلَامٌ هِيَ حَتَّى مَطْلَعِ الْفَجْرِ﴾</span> [القدر: ٥] — فلا تكونُ حرفَ عطفٍ وتكونُ حرفَ جرٍّ؛ ولذلك قيَّدَ ابنُ آجرومٍ «حتَّى» بقيدٍ مهمٍّ فقال: <span class="mark">«وحتى في بعض المواضع»</span>؛ لأنَّ لها استعمالاتٍ أُخرى في العربيةِ.</p>
+
+  <p>وعندما تكونُ «حتَّى» حرفَ عطفٍ فهي <b>مفيدةٌ لمعنى التدريجِ والغايةِ</b>؛ والتدريجُ معناه أن ينقضيَ الحكمُ <b>شيئًا فشيئًا يتتابعُ</b>؛ يعني المثالُ على هذا مثلًا لو قلتُ: <span class="mark">«ماتَ الناسُ حتى الأنبياءُ»</span> — «حتى الأنبياءُ»: يعني ماتوا؛ فهي هنا <b>تُشرِكُ ما بعدَها مع ما قبلَها في حكمِ الموتِ</b> (الغايةِ)، مع معنى التدريجِ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: حتَّى -->
+<aside class="tq-wrap" data-tq-anchor="s5d">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">حتَّى · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>علِّلْ تقييدَ ابنِ آجرومٍ «حتَّى» بقولِه: «في بعضِ المواضعِ».</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ لها استعمالاتٍ متعددةً في العربيةِ، فقد تكونُ حرفَ جرٍّ كما في قولِه تعالى: ﴿سَلَامٌ هِيَ حَتَّى مَطْلَعِ الْفَجْرِ﴾ [القدر: ٥]، فلا تكونُ حرفَ عطفٍ إلّا في بعضِ المواضعِ، وحينَئذٍ تفيدُ التدريجَ والغايةَ</span>
+            <span class="tq-why">هذا وجهُ التقييدِ عندَ الشارحِ؛ فمتى كانتْ عاطفةً أفادَتِ التدريجَ والغايةَ: أن ينقضيَ الحكمُ شيئًا فشيئًا يتتابعُ، كقولِنا: «ماتَ الناسُ حتى الأنبياءُ» و«جاءَ الحُجّاجُ حتى المَشاةُ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «حتَّى» لا تعطفُ إلّا الجملَ، فلا تكادُ تُستعمَلُ معَ المفرداتِ</span>
+            <span class="tq-why">توهُّمٌ يُبطِلُه الدرسُ؛ فأمثلةُ الشارحِ عليها عطفُ مفرداتٍ: «الأنبياءُ» اسمٌ معطوفٌ على «الناسِ» مرفوعٌ، و«المَشاةُ» معطوفٌ على «الحُجّاجِ» مرفوعٌ كذلك.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «حتَّى» تفيدُ الإضرابَ فشُرِطَ لها ألّا تُسبَقَ باستفهامٍ ولا تعطفَ الجملَ</span>
+            <span class="tq-why">خلطٌ بحرفِ «بلْ»؛ فالإضرابُ معنَى «بلْ» — أن يجعلَ ما قبلَها في حكمِ المسكوتِ عنه — وشرطاها المذكورانِ، أما «حتَّى» فمعناها التدريجُ والغايةُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «حتَّى» من أخواتِ «إنَّ» تُبنى على الفتحِ، فلا تصلُحُ للعطفِ إلّا نادرًا</span>
+            <span class="tq-why">«لكنَّ» المشددةُ هي من أخواتِ إنَّ، والعاطفةُ إنما هي «لكنْ» المخففةُ؛ أما «حتَّى» فليستْ من أخواتِ إنَّ، وإنما تتعددُ استعمالاتُها بينَ العطفِ والجرِّ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٦: الحكم الإعرابي ==================== -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">٦</span><h2>الحكمُ الإعرابيُّ: التشريكُ</h2></div>
+
+  <p>طبعًا بعدَ ذلك تكلمَ ابنُ آجرومٍ على <b>حكمِ العطفِ</b>؛ كما قلنا: العطفُ — أو المعطوفُ — <b>تابعٌ للمعطوفِ عليه فيكونُ كمثلِه في الإعرابِ</b>، وقد أشارَ إلى هذا فقال: <span class="mark">«فإن عطفتَ بها على مرفوعٍ رفعتَ، أو على منصوبٍ نصبتَ، أو على مخفوضٍ خفضتَ، أو على مجزومٍ جزمتَ»</span>.</p>
+
+  <figure class="diagram">
+    <div class="flow-lane">
+      <span class="chip plain">معطوفٌ عليه مرفوعٌ</span><span class="fa">←</span>
+      <span class="chip">المعطوفُ مرفوعٌ</span>
+      <span class="fa" style="visibility:hidden">←</span>
+      <span class="chip plain">معطوفٌ عليه منصوبٌ/مخفوضٌ/مجزومٌ</span><span class="fa">←</span>
+      <span class="chip gold">المعطوفُ كذلك</span>
+      <div class="lane-note">وأمثلةُ ابنِ آجرومٍ: «قامَ زيدٌ وعَمرٌو» (رفعٌ)، «ورأيتُ زيدًا وعَمرًا» (نصبٌ)، «ومررتُ بزيدٍ وعَمرٍو» (خفضٌ)، «وزيدٌ لم يقمْ ولم يقعدْ» (جزمٌ).</div>
+    </div>
+    <div class="dcap">شكل (٣): المعطوفُ تابعٌ للمعطوفِ عليه في إعرابِه في الحالاتِ الأربعِ كلِّها</div>
+  </figure>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: الحكمُ الإعرابيُّ: التشريكُ -->
+<aside class="tq-wrap" data-tq-anchor="s6">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الحكمُ الإعرابيُّ: التشريكُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>لماذا جُزِمَ الفعلُ «يقعدْ» في قولِ ابنِ آجرومَ: «زيدٌ لم يقمْ ولم يقعدْ»؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنه معطوفٌ بالواوِ على «لم يقمْ» وهو مجزومٌ، والعطفُ يقتضي التشريكَ في الإعرابِ: فإن عطفتَ على مجزومٍ جزمتَ</span>
+            <span class="tq-why">هذا نصُّ قاعدةِ المتنِ؛ فالجزمُ حالةٌ مختصةٌ بالفعلِ المضارعِ، والمعطوفُ تابعٌ للمعطوفِ عليه فيكونُ كمثلِه في الإعرابِ، وعلامةُ جزمِ «يقعدْ» السكونُ كما في «لم يقمْ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنه جوابُ شرطٍ جازمٍ مقدَّرٍ قبلَه</span>
+            <span class="tq-why">لا شرطَ في المثالِ أصلًا؛ فالجملةُ خاليةٌ من أدواتِ الشرطِ، وإنما العلَّةُ عطفُ الفعلِ المضارعِ على مجزومٍ فتبِعَه في جزمِه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنه مبنيٌّ على السكونِ لاتصالِه بحرفِ النفيِ «لم»</span>
+            <span class="tq-why">الفعلُ بعدها مجزومٌ معربٌ لا مبنيٌّ؛ والسكونُ الواقعُ في آخرِ «يقعدْ» علامةُ جزمٍ ورثَها بالعطفِ من «لم يقمْ»، لا علامةُ بناءٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ الواوَ تجرُّ الفعلَ المعطوفَ إلى الجزمِ ولو كانَ المعطوفُ عليه مرفوعًا</span>
+            <span class="tq-why">الواوُ لا تُحدِثُ إعرابًا من عندِها؛ وإنما المعطوفُ يتبعُ المعطوفَ عليه، فلو عُطِفَ بها على مرفوعٍ لكانَ مرفوعًا كما في «قامَ زيدٌ وعَمرٌو».</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٧: إعراب أمثلة الناظم ==================== -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">٧</span><h2>إعرابُ أمثلةِ الناظمِ</h2></div>
+
+  <p>نريدُ أن نقفَ مع الأمثلةِ التي ذكرَها الناظمُ الشنقيطيُّ ونُعرِبَ بالتفصيلِ دليلًا على هذه الأحكامِ الإعرابيةِ — والتي تندرجُ تحتَ <b>التبعيّةِ</b>: أن يكونَ المعطوفُ تابعًا للمعطوفِ عليه في الإعرابِ:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«جاءَ زيدٌ ومحمدٌ»</span> — مثالُ الناظمِ على العطفِ في الرفعِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>جاءَ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ. <b>زيدٌ</b>: فاعلٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>الواوُ</b>: حرفُ عطفٍ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>محمدٌ</b>: اسمٌ معطوفٌ على زيدٍ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه؛ كان منهما قيامٌ — من زيدٍ ومن محمدٍ — فدلَّتِ الواوُ على مطلقِ الجمعِ والتشريكِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«وقَدْ سقيتُ عمرًا وسعيدًا مِنْ ثَمَدْ»</span> — مثالُ الناظمِ على العطفِ في النصبِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>سقيتُ</b>: فعلٌ ماضٍ مبنيٌّ على السكونِ لاتصالِه بتاءِ الفاعلِ (أو مبنيٌّ على الفتحِ المقدَّرِ كما نعلمُ)، والتاءُ تاءُ الفاعلِ: ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>عمرًا</b>: مفعولٌ به لـ«سقيتُ» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>الواوُ</b>: حرفُ عطفٍ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>سعيدًا</b>: اسمٌ معطوفٌ على «عمرًا» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>مِنْ</b>: حرفُ جرٍّ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>ثَمَدْ</b> (ثَمَدٍ): اسمٌ مجرورٌ بـ«مِن» وعلامةُ جرِّه <b>الكسرةُ المقدَّرةُ للقافيةِ</b>؛ لأنَّ آخرَه سُكِّنَ للقافيةِ.<br>
+    <b>وتنبيهٌ</b>: هذا نوعٌ من أنواعِ <b>الإعرابِ التقديريِّ</b> — أن تكونَ العلامةُ مقدَّرةً <b>للقافيةِ</b>؛ فالقافيةُ سببٌ من أسبابِ تقديرِ العلامةِ: أُسكِنَتِ القافيةُ لأنها هنا مقيَّدةٌ ساكنةٌ، فتُقدَّرُ عليها العلامةُ في حالةِ الجرِّ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«وقولُ خالدٍ وعامرٍ سَدَّدْ»</span> — مثالُ الناظمِ على العطفِ في الجرِّ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>قولُ</b>: مبتدأٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>خالدٍ</b>: مضافٌ إليه مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه. <b>الواوُ</b>: حرفُ عطفٍ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>عامرٍ</b>: اسمٌ معطوفٌ على «خالدٍ» مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه؛ لأنَّ المعطوفَ عليه مجرورٌ والمعطوفُ تابعٌ في الإعرابِ للمعطوفِ عليه. <b>سددْ</b> (سَدَّدٌ): خبرٌ لـ«قولُ» مرفوعٌ وعلامةُ رفعِه <b>الضمةُ المقدَّرةُ للقافيةِ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«ومنْ يتَّبِعْ ويستقِمْ يَلْقَ الرَّشَدْ»</span> — مثالُ الناظمِ على العطفِ في الجزمِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا الجزمُ حالةٌ مختصةٌ <b>بالفعلِ المضارعِ</b>؛ فإذا كان الفعلُ المضارعُ مجزومًا وعطفتَ عليه فعلًا مضارعًا آخرَ فيكونُ مجزومًا كمثلِه. وهذا أسلوبُ شرطٍ: <b>مَنْ</b> أداةُ شرطٍ — اسمٌ مبنيٌّ على السكونِ في محلِّ رفعٍ مبتدأٌ. <b>يتَّبِعْ</b>: فعلُ الشرطِ، فعلٌ مضارعٌ مجزومٌ بأداةِ الشرطِ «مَنْ» وعلامةُ جزمِه السكونُ. <b>الواوُ</b>: حرفُ عطفٍ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>يستقِمْ</b>: فعلٌ مضارعٌ معطوفٌ على «يتَّبِعْ»، مجزومٌ — مجزومٌ لعطفِه على الفعلِ قبلَه «يتَّبِعْ» — وعلامةُ جزمِه السكونُ. <b>والفاعلُ</b> طبعًا في «يتَّبِعْ» و«يستقِمْ»: ضميرٌ مستترٌ تقديرُه «هو». <b>يَلْقَ</b>: فعلٌ مضارعٌ <b>مجزومٌ في جوابِ الشرطِ</b> وعلامةُ جزمِه <b>حذفُ حرفِ العلةِ</b> — أصلُه «يَلْقى» — وفاعلُه ضميرٌ مستترٌ تقديرُه «هو». <b>الرشدَ</b> (الرَّشَدْ): مفعولٌ به منصوبٌ وعلامةُ نصبِه <b>الفتحةُ المقدَّرةُ للقافيةِ</b> أيضًا؛ لأنَّ الدالَ هنا ساكنةٌ بسببِ القافيةِ.<br>
+    <b>وخبرُ المبتدأِ «مَنْ»</b>: إمّا جملةُ الشرطِ وإمّا جملةُ جوابِ الشرطِ وإمّا الجملتانِ معًا، وأنا أرى أنَّ الخبرَ <b>هو الجملتانِ معًا</b>؛ لأنَّ المعنى يتمُّ بهما معًا. <b>فالشاهدُ</b> هنا في «ومن يتَّبِعْ ويستقِمْ يَلْقَ الرشدَ» أنه عطفَ «يستقِمْ» على «يتَّبِعْ» بالواوِ، ومن ثَمَّ اشتركَ الفعلُ المضارعُ «يستقِمْ» مع الفعلِ «يتَّبِعْ» في الحالةِ الإعرابيةِ: كما كان «يتَّبِعْ» مجزومًا يكونُ «يستقِمْ» مجزومًا أيضًا وعلامةُ جزمِه السكونُ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: إعرابُ أمثلةِ الناظمِ -->
+<aside class="tq-wrap" data-tq-anchor="s7">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">إعرابُ أمثلةِ الناظمِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أعرِبْ الفعلَ «يستقِمْ» من قولِ الناظمِ: «ومنْ يتَّبِعْ ويستقِمْ يَلْقَ الرَّشَدْ».</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">فعلٌ مضارعٌ معطوفٌ على «يتَّبِعْ» فعلِ الشرطِ، مجزومٌ لعطفِه عليه، وعلامةُ جزمِه السكونُ، والفاعلُ ضميرٌ مستترٌ تقديرُه «هو»</span>
+            <span class="tq-why">هذا إعرابُ الشارحِ؛ فـ«مَنْ» أداةُ شرطٍ جزمَتْ «يتَّبِعْ» وعلامةُ جزمِه السكونُ، فورثَه المعطوفُ «يستقِمْ» في الجزمِ وعلامتِه، وهذا هو مقتضى التشريكِ في الإعرابِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">فعلٌ مضارعٌ مجزومٌ في جوابِ الشرطِ وعلامةُ جزمِه السكونُ</span>
+            <span class="tq-why">جوابُ الشرطِ في البيتِ هو «يَلقَ»، وهو مجزومٌ بحذفِ حرفِ العلةِ لأنَّ أصلَه «يلقى»؛ أما «يستقِمْ» فمعطوفٌ على فعلِ الشرطِ «يتَّبِعْ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">فعلٌ مضارعٌ مرفوعٌ لأنه معطوفٌ على «يلقَ»</span>
+            <span class="tq-why">«يلقَ» مجزومٌ في جوابِ الشرطِ لا مرفوعٌ، ثم إنَّ الواوَ في البيتِ للعطفِ على «يتَّبِعْ» المتقدِّمِ لا على «يلقَ»؛ فلو عُطِفَ على مجزومٍ لجُزِمَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">فعلٌ مضارعٌ مجزومٌ وعلامةُ جزمِه حذفُ النونِ لأنه من الأفعالِ الخمسةِ</span>
+            <span class="tq-why">لم يتصلْ بـ«يستقِمْ» ضميرُ رفعٍ فليس من الأفعالِ الخمسةِ؛ وحذفُ النونِ علامةُ جزمِ ما اتصلَ بواوِ الجماعةِ كقوله تعالى: ﴿وَإِنْ تُؤْمِنُوا وَتَتَّقُوا﴾ [محمد: ٣٦].</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٨: تطبيقات نحوية ==================== -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">٨</span><h2>تطبيقاتٌ نحويّةٌ على الحروفِ</h2></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«جاءَ زيدٌ وعمرو»</span> — لماذا رفعتَ كلمةَ «عمرو»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>رفعتُها لأنها اسمٌ معطوفٌ على «زيدٍ» — وهو فاعلٌ — والفاعلُ مرفوعٌ فتكونُ هي مرفوعةً كذلك.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«رأيتُ زيدًا فعمروًا»</span> — ما الذي أفادَه حرفُ العطفِ الفاءُ؟ وما إعرابُ «عمروًا»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>الذي أفادتْه الفاءُ: العطفُ والتشريكُ <b>مع الترتيبِ والتعقيبِ</b> — يعني أنا رأيتُ زيدًا ورأيتُ عمروًا في الوقتِ ذاتِه لكن بترتيبٍ: رأيتُ زيدًا أولًا ثم رأيتُ عمروًا، فالفاءُ تفيدُ معنى الترتيبِ وكذلك تفيدُ معنى التعقيبِ — يعني رأيتُهما بترتيبٍ <b>دونَ مهلةٍ ولا تراخٍ: مباشرةً</b> بعدَ أن رأيتُ زيدًا رأيتُ عمروًا دونَ فاصلٍ. و<b>عمروًا</b>: اسمٌ معطوفٌ على «زيدًا» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«جاءَ محمدٌ بل بكرٌ»</span> — ما معنى «بلْ» وإعرابُ «بكرٍ»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«بلْ» كما قلنا تفيدُ معنى <b>الإضرابِ</b>: تَضرِبُ عمّا سبقَ — تسكُتُ عنه — ثم تُثبِتُ ما بعدَها؛ يعني «جاءَ محمدٌ بل بكرٌ»: بكرٌ هو الذي جاءَ. <b>وبكرٌ</b>: اسمٌ معطوفٌ على «محمدٍ» مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«لا أُحبُّ الكسالى لكِنِ المجتهدينَ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>لا</b>: حرفُ نفيٍ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>أُحبُّ</b>: فعلٌ مضارعٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، والفاعلُ ضميرٌ مستترٌ تقديرُه «أنا». <b>الكسالى</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ المقدَّرةُ على الألفِ للتعذُّرِ. <b>لكِنْ</b>: حرفُ عطفٍ — عاطفةٌ — حرفٌ مبنيٌّ على <b>السكونِ المحرَّكِ بالكسرِ تخلُّصًا من التقاءِ الساكنَينِ</b> لأنَّ بعدَه ساكنٌ (الميمَ من «المجتهدينَ»)، فهي حرفٌ لا محلَّ له من الإعرابِ. <b>المجتهدينَ</b>: اسمٌ معطوفٌ بـ«لكنْ» على «الكسالى»، و«الكسالى» منصوبةٌ فتكونُ «المجتهدينَ» منصوبةً كذلك، منصوبةٌ وعلامةُ نصبِها <b>الياءُ لأنها جمعُ مذكرٍ سالمٌ</b>. <b>ونلاحظُ</b> هنا المعنى الذي أدَّتْه «لكنْ»: أنها قرَّرتْ ما قبلَها — أثبتَتْه — ثم أثبتَتْ <b>ضدَّه</b> لما بعدَها: «لا أُحبُّ الكسالى» قرَّرَتْ هذا: نفيَ الحبِّ عن الكسالى، ثم «لكنِ المجتهدينَ» يعني: لكن أُحبُّ المجتهدينَ؛ فهنا تُثبِتُ عكسَ ما سبقَها لما بعدَها.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«يموتُ الناسُ حتى الأنبياءُ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>يموتُ</b>: فعلٌ مضارعٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>الناسُ</b>: فاعلٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>حتَّى</b>: هنا حرفُ عطفٍ — وقد نبَّهتُ إلى أنها قد تكونُ حرفَ جرٍّ كما في الآيةِ الكريمةِ ﴿سلامٌ هي حتى مطلعِ الفجرِ﴾، لكن «حتَّى» هنا تفيدُ معنى العطفِ — وهي حرفٌ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>الأنبياءُ</b>: اسمٌ معطوفٌ على «الناسِ» مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«نجحَ الطلابُ كلُّهم حتى غيرُ المجتهدينَ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>مثالٌ آخرَ لـ«حتَّى»: <b>غيرُ</b> هنا اسمٌ معطوفٌ على «الطلابِ» مرفوعٌ طبعًا وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، و«المجتهدينَ» مضافٌ إليهٍ مجرورٌ وعلامةُ جرِّه الياءُ لأنه جمعُ مذكرٍ سالمٌ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«صاحِ المجتهدينَ لا الفاشلينَ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>صاحِ</b>: فعلُ أمرٍ مبنيٌّ على السكونِ المحرَّكِ بالكسرِ تخلُّصًا من التقاءِ الساكنَينِ لأنَّ بعدَه ساكنًا (الميمَ)، والفاعلُ ضميرٌ مستترٌ وجوبًا تقديرُه «أنتَ». <b>المجتهدينَ</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الياءُ لأنه جمعُ مذكرٍ سالمٌ. <b>لا</b>: حرفُ عطفٍ مبنيٌّ على السكونِ، طبعًا يفيدُ النفيَ أيضًا، لا محلَّ له من الإعرابِ. <b>الفاشلينَ</b>: اسمٌ معطوفٌ بـ«لا» على «المجتهدينَ» — معطوفٌ منصوبٌ وعلامةُ نصبِه الياءُ لأنه جمعُ مذكرٍ سالمٍ؛ طبعًا لأنَّ المتبوعَ هنا — وهو المعطوفَ عليه «المجتهدينَ» — منصوبٌ، فيكونُ المعطوفُ «الفاشلينَ» منصوبًا كذلك، وعلامةُ النصبِ كما ذكرنا علامةٌ فرعيّةٌ لأنه جمعُ مذكرٍ سالمٍ فتكونُ علامةُ نصبِه الياءَ.</div>
+  </div>
+
+  <div class="box note"><span class="tag">مثالٌ لعطفِ «حتَّى» بلا شاهدٍ قرآنيٍّ</span><p style="margin:0">لو قلتُ — كما هو الحالُ لو قلتُ <span class="mark">«جاءَ الحُجّاجُ حتى المَشاةُ»</span> (المشاةُ: الراجلونَ) — فهذا ليس شاهدًا قرآنيًّا؛ لم أتحصَّلْ على مثالٍ لـ«حتَّى» العاطفةِ في القرآنِ فأتيتُ بهذا المثالِ: <b>جاءَ</b> فعلٌ ماضٍ، و<b>الحجاجُ</b> فاعلٌ للفعلِ «جاءَ»، و<b>حتَّى</b> هنا حرفُ عطفٍ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ، و<b>المشاةُ</b> اسمٌ معطوفٌ على «الحجاجِ» مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تطبيقاتٌ نحويّةٌ على الحروفِ -->
+<aside class="tq-wrap" data-tq-anchor="s8">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تطبيقاتٌ نحويّةٌ على الحروفِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِنا: «لا أُحبُّ الكسالى لكِنِ المجتهدينَ» — ما إعرابُ «المجتهدينَ»؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">اسمٌ معطوفٌ بـ«لكِنْ» على «الكسالى» منصوبٌ وعلامةُ نصبِه الياءُ لأنه جمعُ مذكرٍ سالمٌ</span>
+            <span class="tq-why">هكذا أعرَبَه الشارحُ؛ فـ«الكسالى» مفعولٌ به منصوبٌ والمعطوفُ تابعٌ لمعطوفِه في النصبِ، والعلامةُ فرعيّةٌ لجمعِ المذكرِ السالمِ، و«لكنْ» قرَّرَتِ الحكمَ قبلَها وأثبتَتْ ضدَّه لما بعدَها: أي أُحبُّ المجتهدينَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اسمٌ مجرورٌ وعلامةُ جرِّه الياءُ لأنه معطوفٌ على مجرورٍ</span>
+            <span class="tq-why">لا مجرورَ في الجملةِ يُعطَفُ عليه؛ فـ«الكسالى» مفعولٌ به منصوبٌ، والياءُ في «المجتهدينَ» علامةُ نصبٍ لا جرٍّ لأنها علامةُ جمعِ المذكرِ السالمِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">خبرٌ مرفوعٌ وعلامةُ رفعِه الواوُ لأنه جمعُ مذكرٍ سالمٍ</span>
+            <span class="tq-why">«المجتهدينَ» معطوفٌ لا خبرٌ؛ فالفعلُ «أُحبُّ» استوفى فاعلَه المستترَ «أنا» ومفعولَه «الكسالى»، والعطفُ بـ«لكنْ» على المنصوبِ نصبٌ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">توكيدٌ لـ«الكسالى» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه</span>
+            <span class="tq-why">لا توكيدَ هنا البتَّةَ؛ وإنما هو معطوفٌ بحرفِ العطفِ «لكنْ»، وعلامةُ نصبِه الياءُ لا الفتحةُ الظاهرةُ لأنه جمعُ مذكرٍ سالمٍ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٩: شواهد قرآنية ==================== -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">٩</span><h2>شواهدُ قرآنيّةٌ</h2></div>
+
+  <p>نريدُ أن نطبِّقَ الآن على العطفِ من خلالِ بعضِ الآياتِ القرآنيةِ التي نتفكَّرُ فيها في حروفِ العطفِ ودلالاتِها والحكمِ الإعرابيِّ للمعطوفِ والمعطوفِ عليه، وهل هي عاطفةٌ للجملِ أم للمفرداتِ — كلُّ ذلك نتناولُه معًا من خلالِ هذه الشواهدِ:</p>
+
+  <h3 id="s9a">أوْ وأمْ</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَقَالُوا كُونُوا هُودًا أَوْ نَصَارَى تَهْتَدُوا﴾</span> [البقرة: ١٣٥] — كيف نُعرِبُ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>كونوا</b>: فعلُ أمرٍ مبنيٌّ على <b>حذفِ النونِ</b> لأنَّ مضارعَه من الأفعالِ الخمسةِ، والواوُ فيه واوُ الجماعةِ: ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ رفعٍ فاعلٌ — ولوَكونِ «كونوا» من أخواتِ «كانَ» فهي (الواوُ) في محلِّ رفعٍ <b>اسمُ «كانَ»</b> — أو اسمُ «كونٍ»، يعني اسمُ «كونوا». <b>هودًا</b>: هي خبرُها منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. ثم كلمةُ <b>«أوْ»</b> هي حرفُ عطفٍ يدلُّ هنا طبعًا على <b>التخييرِ</b> ولا يدلُّ على الإباحةِ؛ لأنَّ التخييرَ يعني أنه يفعلُ أحدَ الشيئَينِ <b>ولا يجوزُ الجمعُ بينَهما</b> — فلا يجوزُ الجمعُ بينَ «هودًا» و«نصارى» معًا؛ لا يجوزُ الجمعُ بينَ الديانتَينِ. وهي حرفُ عطفٍ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. وكلمةُ <b>نصارى</b>: اسمٌ معطوفٌ على «هودًا» منصوبٌ وعلامةُ نصبِه الفتحةُ المقدَّرةُ على الألفِ للتعذُّرِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿أَأَنْتُمْ أَشَدُّ خَلْقًا أَمِ السَّمَاءُ بَنَاهَا﴾</span> [النازعات: ٢٧] — كيف نُعرِبُ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الهمزةُ</b> في الأولِ همزةُ استفهامٍ: حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>أنتم</b>: ضميرٌ منفصلٌ مبنيٌّ على السكونِ في محلِّ رفعٍ مبتدأٌ. <b>أشدُّ</b>: هي الخبرُ، خبرٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>خلقًا</b>: تمييزٌ لـ«أشدَّ» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>أمْ</b>: حرفُ عطفٍ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ، وهي طبعًا هنا <b>لطلبِ التعيينِ</b> — يعني وتكونُ بعدَ الاستفهامِ كما هو واضحٌ. <b>السماءُ</b>: اسمٌ معطوفٌ على «أنتم» مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَإِنْ أَدْرِي أَقَرِيبٌ أَمْ بَعِيدٌ مَا تُوعَدُونَ﴾</span> [الأنبياء: ١٠٩] — أعرِبْ مع بيانِ الشاهدِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الواوُ</b>: بحسبِ ما قبلَها، حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>إنْ</b>: هنا نافيةٌ بمعنى «ما» — يعني: ما أدري أقريبٌ أم بعيدٌ ما توعدونَ — حرفٌ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>أدري</b>: فعلٌ مضارعٌ مرفوعٌ وعلامةُ رفعِه الضمةُ المقدَّرةُ على الياءِ للثقلِ. <b>الهمزةُ</b> للاستفهامِ: حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>قريبٌ</b>: مبتدأٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>ما توعدونَ</b>: «ما» هنا اسمٌ موصولٌ بمعنى «الذي» مبنيٌّ على السكونِ <b>في محلِّ رفعٍ فاعلٌ لـ«قريبٍ» لصيغةِ المبالغةِ</b>؛ يعني «قريبٌ» تعملُ عملَ الفعلِ — وهي هنا تحلُّ محلَّ الخبرِ أو تسدُّ مسدَّه — يعني لا تحتاجُ «قريبٌ» وهي مبتدأٌ إلى خبرٍ؛ لأنه هنا يوجدُ مرفوعٌ لها أغنى عن الخبرِ وهو الفاعلُ لـ«قريبٍ» (ما توعدونَ). <b>توعدونَ</b>: فعلٌ مضارعٌ مبنيٌّ للمجهولِ مرفوعٌ وعلامةُ رفعِه <b>ثبوتُ النونِ</b> لأنه من الأفعالِ الخمسةِ، والنونُ هي علامةُ الإعرابِ (ثبوتُ النونِ)، وواوُ الجماعةِ فيه ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ رفعٍ نائبُ فاعلٍ، وجملةُ «توعدونَ» صلةُ الموصولِ لا محلَّ لها من الإعرابِ. <b>الشاهدُ</b> عندي في قولِه ﴿أَمْ بَعِيدٌ﴾: <b>أمْ</b> حرفُ عطفٍ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ، و<b>بعيدٌ</b> اسمٌ معطوفٌ على «قريبٍ»، وقد أتتْ كما رأينا في سياقِ استفهامٍ.</div>
+  </div>
+
+  <h3 id="s9b">الواوُ — عطفُ المفرداتِ والأفعالِ</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَمَنْ يَكْسِبْ خَطِيئَةً أَوْ إِثْمًا﴾</span> [النساء: ١١٢] — ما دلالةُ «أوْ» هنا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>أوْ</b>: حرفُ عطفٍ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>خطيئةً</b> قبلَها طبعًا مفعولٌ به لـ«يكسبْ» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ. <b>إثمًا</b>: اسمٌ معطوفٌ على «خطيئةً» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. وطبعًا إذا كان هناك فرقٌ في المعنى بينَ «الخطيئةِ» و«الإثمِ» من حيثُ المعنى المعجميُّ، فهنا تكونُ «أوْ» — من عذرٍ — تفيدُ معنى <b>الإباحةِ</b>؛ لأنه يمكنُ أن يُجمَعَ بينَ الخطيئةِ والإثمِ إذا كانا ليسا بمعنًى واحدٍ، وهذا هو <b>المذهبُ الصحيحُ في اللغةِ</b>: أنَّ كلَّ كلمةٍ لها دلالةٌ مستقلةٌ حتى وإن كان هناك تقاربٌ في الدلالةِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَمَنْ يُطِعِ اللهَ وَرَسُولَهُ﴾</span> [النساء: ١٣] — أعرِبْ مع بيانِ موضعِ العطفِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا هذا أسلوبُ شرطٍ أيضًا مثلُ ﴿ومن يكسبْ﴾: <b>مَنْ</b> أداةُ شرطٍ جازمةٌ، و<b>يطعْ</b> فعلُ الشرطِ مجزومٌ بـ«مَنْ» وعلامةُ جزمِه <b>السكونُ المحرَّكُ بالكسرِ</b> تخلُّصًا من التقاءِ الساكنَينِ — لأنه قال «ومن يُطِعِ اللهَ» فحُرِّكَ بالكسرِ — والفاعلُ ضميرٌ مستترٌ تقديرُه «هو». <b>اللهَ</b>: لفظُ الجلالةِ مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>ورسولَه</b>: الواوُ حرفُ عطفٍ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ، <b>رسولَ</b> اسمٌ معطوفٌ على لفظِ الجلالةِ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، والهاءُ ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَصَدَقَ اللهُ وَرَسُولُهُ﴾</span> [الأحزاب: ٢٢] — قارِنْ بينَه وبينَ الآيةِ السابقةِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>هنا عطفٌ بينَ لفظِ الجلالةِ أيضًا وكلمةِ «رسولٍ»، لكنَّ <b>الحالةَ الإعرابيةَ مختلفةُ</b>؛ لأنَّ اللهَ — لفظَ الجلالةِ — المعطوفَ عليه هو <b>فاعلٌ للفعلِ «صدَقَ»</b> مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، و<b>رسولُه</b> هنا طبعًا: <b>رسولُ</b> اسمٌ معطوفٌ على لفظِ الجلالةِ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه — فعطفُ اللفظَينِ نفسيهما مرَّ مرةً والمعطوفُ عليه منصوبٌ (في ﴿ومن يُطِعِ اللهَ ورسولَه﴾) ومرةً مرفوعٌ (هنا) بحسبِ موقعِه من الإعرابِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿كَمَا أَوْحَيْنَا إِلَى نُوحٍ وَالنَّبِيِّينَ مِنْ بَعْدِهِ﴾</span> [النساء: ١٦٣] — أين العطفُ هنا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«إلى نوحٍ والنبيينَ من بعدِه»: <b>النبيينَ</b> — الواوُ حرفُ عطفٍ، و<b>النبيينَ</b> اسمٌ معطوفٌ على «نوحٍ». <b>نوحٍ</b> هنا اسمٌ مجرورٌ بـ«إلى» وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه. <b>النبيينَ</b>: اسمٌ معطوفٌ على «نوحٍ» مجرورٌ أيضًا وعلامةُ جرِّه <b>الياءُ لأنه جمعُ مذكرٍ سالمٍ</b>؛ طبعًا <b>العلامةُ الإعرابيةُ هنا اختلفتْ</b> لأنَّ الكلمةَ — طبعًا — جمعُ مذكرٍ سالمٍ فتُعرَبُ بعلامةٍ فرعيّةٍ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَإِنْ تُؤْمِنُوا وَتَتَّقُوا يُؤْتِكُمْ أُجُورَكُمْ﴾</span> [محمد: ٣٦] — بيِّن العطفَ وأعرِبْ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>هذا أسلوبُ شرطٍ أو جزاءٍ، والعطفُ فيه هنا <b>عطفُ فعلٍ على فعلٍ</b>: عطفُ «تتقوا» على الفعلِ «تؤمنوا». <b>إنْ</b> الشرطيةُ: حرفٌ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>تؤمنوا</b>: فعلُ الشرطِ مجزومٌ بـ«إنْ» وعلامةُ جزمِه <b>حذفُ النونِ</b> لأنه من الأفعالِ الخمسةِ، وواوُ الجماعةِ فيه ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ رفعٍ فاعلٌ. <b>وتتقوا</b>: الواوُ حرفُ عطفٍ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ، <b>تتقوا</b> معطوفٌ على «تؤمنوا» — فعلٌ مضارعٌ <b>مجزومٌ</b> وعلامةُ جزمِه حذفُ النونِ لأنه من أفعالِ الخمسةِ أيضًا؛ إذ هو معطوفٌ على الفعلِ «تؤمنوا» في قولِه تعالى ﴿وإن تؤمنوا وتتقوا يؤتكم أجورَكم﴾. <b>يؤتكم</b>: طبعًا جوابُ الشرطِ هنا الفعلُ «يؤتِكم» وهو مجزومٌ وعلامةُ جزمِه <b>حذفُ حرفِ العلةِ</b> — أصلُه «يؤتيكم» — و<b>الكافُ</b> فيه ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به، والفاعلُ ضميرٌ مستترٌ تقديرُه «هو» يعودُ على اللهِ سبحانَه وتعالى، و<b>أجورَكم</b> هي المفعولُ به الثاني: «أجورَ» منصوبةٌ وعلامةُ نصبِها الفتحةُ الظاهرةُ، و<b>كم</b> فيها ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿لِتُبَشِّرَ بِهِ الْمُتَّقِينَ وَتُنْذِرَ بِهِ قَوْمًا لُدًّا﴾</span> [مريم: ٩٧] — هنا عطفُ فعلٍ لاسمِ فعلٍ لكن في حالةِ النصبِ؛ أعرِبْ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا ذكرنا مثالًا على عطفِ الفعلِ لكن كان في حالةِ الجزمِ؛ يمكن أيضًا في حالةِ النصبِ لأنَّ الفعلَ المضارعَ في ذاتِه معربٌ — بعيدًا حتى عن جملتِه — لكن هو في ذاتِه معربٌ: قد يكونُ مرفوعًا وقد يكونُ منصوبًا وقد يكونُ مجزومًا؛ هو هنا <b>منصوبٌ</b>: <b>اللامُ</b> لامُ التعليلِ: حرفٌ مبنيٌّ على الكسرِ لا محلَّ له من الإعرابِ، ونحن ذكرنا في نواصبِ الفعلِ المضارعِ أنَّ الفعلَ المضارعَ بعدَها يُنصَبُ <b>بأنْ المضمرةِ وجوبًا</b>. <b>لتُبشِّرَ</b>: فعلٌ مضارعٌ <b>منصوبٌ بأنْ المضمرةِ بعدَ لامِ التعليلِ وجوبًا</b> وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، والفاعلُ ضميرٌ مستترٌ تقديرُه «أنتَ» — يعني لتُبشِّرَ أنتَ. <b>به</b>: الباءُ حرفُ جرٍّ مبنيٌّ على الكسرِ لا محلَّ له من الإعرابِ، والهاءُ ضميرٌ متصلٌ مبنيٌّ على الكسرِ في محلِّ جرٍّ اسمٌ مجرورٌ، وشبهُ الجملةِ هنا من الجارِّ والمجرورِ متعلِّقٌ بالفعلِ «تُبشِّرَ». <b>المتقينَ</b>: مفعولٌ به لـ«تُبشِّرَ» — هو هنا مفعولٌ به منصوبٌ وعلامةُ نصبِه الياءُ لأنه جمعُ مذكرٍ سالمٍ. <b>وتُنذِرَ به قومًا لدًّا</b>: الواوُ هنا طبعًا حرفُ عطفٍ وهي هنا <b>عاطفةٌ بين فعلَينِ — أو بين جملتَينِ نستطيعُ أن نقولَ</b>. <b>تُنذِرَ</b>: فعلٌ مضارعٌ معطوفٌ على «تُبشِّرَ» — طبعًا «تُبشِّرَ» منصوبٌ فيكونُ «تُنذِرَ» أيضًا منصوبًا؛ إذ هو فعلٌ مضارعٌ <b>منصوبٌ لعطفِه على «تُبشِّرَ»</b> وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، وفاعلُه ضميرٌ مستترٌ تقديرُه «أنتَ»، و«به» نفسُ الإعرابِ الذي ذكرناه في «تبشِّرْ به». <b>قومًا</b>: مفعولٌ به لـ«تُنذِرَ» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>لُدًّا</b>: نعتٌ لـ«قومٍ» — والنعتُ كما ذكرنا تابعٌ للمنعوتِ فيكونُ كمثلِه — فلُدًّا نعتٌ منصوبٌ لقومٍ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>والشاهدُ</b> عندي في هذه الآيةِ الكريمةِ هو <b>عطفُ الفعلِ «تُنذِرَ» على الفعلِ «تُبشِّرَ»</b>: ﴿لتُبشِّرَ به المتقينَ وتُنذِرَ به قومًا لدًّا﴾.</div>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: الواوُ — عطفُ المفرداتِ والأفعالِ -->
+<aside class="tq-wrap" data-tq-anchor="s9b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الواوُ — عطفُ المفرداتِ والأفعالِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>عُطِفَ «رسولُ» على لفظِ الجلالةِ في آيتَينِ، فنُصِبَ في قولِه تعالى: ﴿وَمَنْ يُطِعِ اللهَ وَرَسُولَهُ﴾ [النساء: ١٣]، ورُفِعَ في قولِه: ﴿وَصَدَقَ اللهُ وَرَسُولُهُ﴾ [الأحزاب: ٢٢]. ما الذي تستنبطُه من اختلافِ الحالتَينِ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أنَّ المعطوفَ يتبعُ المعطوفَ عليه في إعرابِه بحسَبِ موقعِه من الجملةِ؛ فحيثُ كانَ لفظُ الجلالةِ مفعولًا به نُصِبَ «رسولَ»، وحيثُ كانَ فاعلًا رُفِعَ «رسولُ»</span>
+            <span class="tq-why">هذا عينُ ما قرَّرَه الشارحُ في المقارنةِ بينَ الآيتَينِ: عطفُ اللفظَينِ نفسيهما مرَّ مرةً والمعطوفُ عليه منصوبٌ ومرةً مرفوعٌ بحسَبِ الموقعِ، وهو مقتضى قولِه: فإن عطفتَ على مرفوعٍ رفعتَ أو على منصوبٍ نصبتَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ الواوَ تُغيِّرُ إعرابَ المعطوفِ عليه بتغيُّرِ المعنى في الآيتَينِ</span>
+            <span class="tq-why">الواوُ لمطلقِ الجمعِ لا تُحدِثُ إعرابًا ولا تُغيِّرُه؛ وإنما المعطوفُ عليه باقٍ على موقعِه فاعلًا أو مفعولًا، والمعطوفُ هو الذي يتبعُه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ «رسولَ» في الأولى معطوفٌ على الفعلِ «يُطِعْ»، وفي الثانيةِ على جملةِ «صدَقَ»</span>
+            <span class="tq-why">لو عُطِفَ على «يُطِعْ» المجزومِ لكانَ المعطوفُ فعلًا مجزومًا لا اسمًا منصوبًا؛ والوجهُ الذي ذكرَه الشارحُ أنَّ العطفَ في الآيتَينِ على لفظِ الجلالةِ نفسِه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ «رسولَه» بدلٌ من لفظِ الجلالةِ لا معطوفٌ، ولهذا اختلفَ الإعرابُ</span>
+            <span class="tq-why">لم يُعربه الشارحُ هنا بدلًا، بل نصَّ على أنه اسمٌ معطوفٌ بحرفِ العطفِ على لفظِ الجلالةِ في الآيتَينِ، والاختلافُ إنما هو لاختلافِ موقعِ المعطوفِ عليه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s9c">الفاءُ وثمَّ وحتَّى</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿لَآكِلُونَ مِنْ شَجَرٍ مِنْ زَقُّومٍ * فَمَالِئُونَ مِنْهَا الْبُطُونَ﴾</span> [الواقعة: ٥٢–٥٣] — كيف نُوجِّهُ العطفَ بالفاءِ هنا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>لآكلونَ</b> هي خبرٌ لمبتدأٍ محذوفٍ تقديرُه «أنتم»: أنتم لآكلونَ، مرفوعةٌ — خبرٌ مرفوعٌ علامةُ رفعِه الواوُ لأنه جمعُ مذكرٍ سالمٍ. <b>مِن شجرٍ</b>: طبعًا جارٌّ ومجرورٌ متعلِّقٌ بـ«لآكلينَ». <b>مِن زقومٍ</b>: طبعًا أيضًا متعلِّقٌ بها. ثم قال ﴿فمالئونَ منها البطونَ﴾: هنا <b>عطفٌ بالفاءِ</b>؛ إمّا أن نجعلَ «مالئينَ» <b>معطوفةً على «آكلينَ» مباشرةً</b> — وهي مرفوعةٌ وعلامةُ رفعِها الواوُ — ويمكنُ أن نجعلَها هي خبرًا لمبتدأٍ محذوفٍ (فأنتم مالئونَ) فتكونُ الفاءُ <b>عاطفةً للجملِ</b> لا للمفرداتِ؛ لكن <b>الأولى</b> طبعًا أن نجعلَها <b>عاطفةً للمفرداتِ مباشرةً</b> حتى لا يكونَ هناك تأويلٌ في التوجيهِ الإعرابيِّ: فـ<b>مالئونَ</b> هنا اسمٌ معطوفٌ على «لآكلينَ» مرفوعٌ وعلامةُ رفعِه الواوُ لأنه جمعُ مذكرٍ سالمٍ. <b>ومنها</b>: جارٌّ ومجرورٌ متعلِّقٌ بـ«مالئينَ». <b>والبطونَ</b>: مفعولٌ به لاسمِ الفاعلِ «مالئينَ» — «مالئونَ» تعملُ عملَ الفعلِ كأنَّه قال: تملؤونَ البطونَ — فـ«البطونَ» مفعولٌ به لاسمِ الفاعلِ «مالئينَ» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿أَنْ تَأْكُلُوا مِنْ بُيُوتِكُمْ أَوْ بُيُوتِ آبَائِكُمْ﴾</span> [النور: ٦١] — ما دلالةُ «أوْ» هنا وإعرابُ المعطوفِ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا هنا «أوْ» <b>للإباحةِ</b> — دلالةُ «أوْ» يعني للإباحةِ: أنه يجوزُ الجمعُ بينَ الأكلِ من بيوتِكم وبيوتِ آبائِكم. فـ<b>بيوتُ</b> هنا معطوفةٌ — اسمٌ معطوفٌ على «بيوتِكم» — مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه، و«آبائِكم» مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿ثُمَّ أَمَاتَهُ فَأَقْبَرَهُ﴾</span> [عبس: ٢١] — بيِّن معنى الحرفَينِ ونوعَ العطفِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>ثمَّ</b> أيضًا هي حرفُ عطفٍ يفيدُ <b>الترتيبَ مع التراخي</b>: «ثمَّ أماتَهُ». وهي هنا <b>عاطفةُ جملٍ</b>؛ لأنَّ بعدَها فعلًا ماضيًا: <b>أماتَ</b> فعلٌ ماضٍ مبنيٌّ على الفتحِ، والفاعلُ ضميرٌ مستترٌ تقديرُه «هو» يعودُ على اللهِ، والهاءُ في «أماتَهُ»: ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به لأنها اتصلتْ بالفعلِ. <b>فأقبرَهُ</b>: الفاءُ هنا تفيدُ <b>الترتيبَ والتعقيبَ</b> (السرعةَ)، و<b>أقبرَ</b> فعلٌ ماضٍ مبنيٌّ على الفتحِ، والفاعلُ ضميرٌ مستترٌ تقديرُه «هو» يعودُ على اللهِ سبحانَه وتعالى، والهاءُ فيه: ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به. وطبعًا جملةُ <b>«فأقبرَهُ» معطوفةٌ على جملةِ «أماتَهُ»</b> — مع اختلافِ الدلالةِ طبعًا إذا قلنا إنَّ الفاءَ هنا تفيدُ الترتيبَ والتعقيبَ أو السرعةَ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ١٠: الخلاصة ==================== -->
+<section id="s10">
+  <div class="sec-head"><span class="sec-num">١٠</span><h2>خلاصةُ الدرس</h2></div>
+
+  <ul class="summary-points">
+    <li><b>العطفُ في اللغةِ</b> الميلُ والإشفاقُ، <b>وفي الاصطلاحِ قسمانِ: عطفُ بيانٍ وعطفُ نسقٍ</b>؛ وما ذكرَه ابنُ آجرومٍ والناظمُ يدخلُ تحتَ عطفِ النسقِ وحدَه.</li>
+    <li><b>عطفُ البيانِ</b>: تابعٌ <b>جامدٌ</b> لا يكونُ بحرفِ عطفٍ، يأتي مباشرةً بعدَ المتبوعِ؛ <b>يوضِّحُ متبوعَه إذا كان معرفةً</b> («جاءَ محمدٌ أبوك») <b>ويخصِّصُه إذا كان نكرةً</b> (﴿ويسقى من ماءٍ صديدٍ﴾)؛ ولأنه جامدٌ لا يصحُّ أن يكونَ نعتًا (فالنعتُ مشتقٌّ)، ويمكنُ أن يكونَ بدلًا في بعضِ الحالاتِ.</li>
+    <li><b>عطفُ النسقِ</b> يكونُ بالحروفِ العشرةِ: <b>الواوُ، والفاءُ، وثمَّ، وأوْ، وأمْ، وإمَّا، وبلْ، ولا، ولكِنْ، وحتَّى في بعضِ المواضعِ</b> — وكلُّها من حروفِ المعاني، وكلُّ حرفٍ منها له معنًى يؤدِّيه في التركيبِ.</li>
+    <li><b>الواوُ</b> أمُّ البابِ لمطلقِ الجمعِ (لا ترتيبَ ولا تعقيبَ ولا تراخي)، <b>والفاءُ</b> للترتيبِ مع التعقيبِ (السرعةِ)، <b>وثمَّ</b> للترتيبِ مع التراخي، <b>وأوْ</b> للتخييرِ (لا يجوزُ معه الجمعُ) أو الإباحةِ (يجوزُ معها الجمعُ)، <b>وأمْ</b> لطلبِ التعيينِ بعدَ همزةِ الاستفهامِ، <b>وإمَّا</b> يُشتَرَطُ فيها التكرارُ وتفيدُ معنى «أوْ».</li>
+    <li><b>بلْ</b> للإضرابِ (تجعلُ ما قبلَها في حكمِ المسكوتِ عنه وتُثبِتُ ما بعدَها) وشرطُها أن تعطفَ المفرداتِ وألّا تُسبَقَ باستفهامٍ؛ <b>ولا</b> تفيدُ النفيَ (كأنها عكسُ الواوِ)؛ <b>ولكِنْ</b> المخففةُ تُقرِّرُ حكمَ ما قبلَها وتُثبِتُ ضدَّه لما بعدَها، وشرطُها ثلاثةٌ: أن تُسبَقَ بنفيٍ أو نهيٍ، وأن يكونَ المعطوفُ بها مفردًا، وألّا تُسبَقَ بواوٍ؛ <b>وحتَّى</b> العاطفةُ تفيدُ التدريجَ والغايةَ، ولها استعمالاتٌ أُخرى فقد تكونُ حرفَ جرٍّ (﴿سلامٌ هي حتى مطلعِ الفجرِ﴾).</li>
+    <li><b>الحكمُ الإعرابيُّ</b>: المعطوفُ تابعٌ للمعطوفِ عليه فيكونُ كمثلَه: <span class="mark">«فإن عطفتَ بها على مرفوعٍ رفعتَ، أو على منصوبٍ نصبتَ، أو على مخفوضٍ خفضتَ، أو على مجزومٍ جزمتَ»</span>؛ والسبعةُ الأولى تقتضي التشريكَ في الإعرابِ والمعنى معًا.</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>الحرفُ</th><th>معناه</th><th>شروطُه وملاحظاتُه</th><th>مثالُه</th></tr></thead>
+      <tbody>
+        <tr><td><b>الواوُ</b></td><td>مطلقُ الجمعِ والتشريكِ</td><td>أمُّ بابِ حروفِ العطفِ؛ لا تدلُّ على ترتيبٍ</td><td>«قامَ زيدٌ وعَمرٌو»، ﴿وصدَقَ اللهُ ورسولُه﴾</td></tr>
+        <tr><td><b>الفاءُ</b></td><td>الترتيبُ والتعقيبُ (السرعةُ)</td><td>تشريكٌ في الإعرابِ والمعنى</td><td>«رأيتُ زيدًا فعمروًا»، ﴿ثم أماتَه فأقبرَه﴾ (في الجملةِ الثانيةِ)</td></tr>
+        <tr><td><b>ثمَّ</b></td><td>الترتيبُ مع التراخي</td><td>عكسُ الفاءِ في مسألةِ السرعةِ</td><td>«جاءَ محمدٌ ثم أحمدُ»، ﴿ثم أماتَه﴾</td></tr>
+        <tr><td><b>أوْ</b></td><td>التخييرُ أو الإباحةُ</td><td>التخييرُ لا يجوزُ معه الجمعُ، والإباحةُ يجوزُ</td><td>«تزوَّجْ هندًا أو أختَها»، ﴿كونوا هودًا أو نصارى﴾، ﴿أو بيوتَ آبائكم﴾</td></tr>
+        <tr><td><b>أمْ</b></td><td>طلبُ التعيينِ</td><td>لا تكونُ إلا بعدَ همزةِ الاستفهامِ</td><td>﴿أأنتم أشدُّ خلقًا أمِ السماءُ﴾</td></tr>
+        <tr><td><b>إمَّا</b></td><td>معنى «أوْ»: تخييرٌ أو إباحةٌ</td><td>يُشتَرَطُ فيها التكرارُ (تُسبَقُ بمثلِها)</td><td>﴿فإمّا منًّا بعدُ وإمّا فداءً﴾</td></tr>
+        <tr><td><b>بلْ</b></td><td>الإضرابُ</td><td>تعطفُ المفرداتِ لا الجملَ، ولا تُسبَقُ باستفهامٍ</td><td>«ما جاءَ محمدٌ بل بكرٌ»</td></tr>
+        <tr><td><b>لا</b></td><td>النفيُ (عكسُ الواوِ)</td><td>تنفي عمّا بعدَها نفسَ حكمِ ما قبلَها</td><td>«جاءَ بكرٌ لا خالدُ»، «صاحِ المجتهدينَ لا الفاشلينَ»</td></tr>
+        <tr><td><b>لكِنْ</b></td><td>تقريرُ حكمِ ما قبلَها وإثباتُ ضدِّه لما بعدَها</td><td>ثلاثةٌ: بعدَ نفيٍ أو نهيٍ، ومعطوفٌ مفردٌ، ولا تُسبَقُ بواوٍ</td><td>«لا أُحبُّ الكسالى لكنِ المجتهدينَ»</td></tr>
+        <tr><td><b>حتَّى</b></td><td>التدريجُ والغايةُ</td><td>«في بعضِ المواضعِ»؛ فقد تكونُ حرفَ جرٍّ</td><td>«ماتَ الناسُ حتى الأنبياءُ»، «جاءَ الحجّاجُ حتى المشاةُ»</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box note"><span class="tag">تمَّ الدرسُ</span><p style="margin:0">بهذا نكونُ قد أنهينا الحديثَ عن <b>العطفِ</b> تفصيلًا — والتركيزُ كان على <b>عطفِ النسقِ</b> لأنه أشملُ وأكثرُ شيوعًا وانتشارًا في الاستعمالِ العربيِّ — وإن شاءَ اللهُ تعالى نلقاكُم في الدرسِ القادمِ مع <b>الدرسِ الثالثِ من دروسِ التوابعِ وهو التوكيدُ</b> إن شاءَ اللهُ تعالى، وإلى لقاءٍ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<footer style="text-align:center;color:var(--muted);font-size:15px;margin-top:50px;border-top:1px solid var(--line);padding-top:18px">
+  صِيغَ هذا الملفُ كتابيًّا من التفريغِ الصوتيِّ للدرسِ ٢٠ من سلسلةِ «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بإلقاءِ فضيلةِ الشيخِ الدكتورِ بشير الدماطي حفظه الله —
+  <a href="https://www.youtube.com/watch?v=3jYxy187aCo" target="_blank" rel="noopener" style="color:var(--green-700)">رابطُ الدرسِ الأصليِّ</a>
+</footer>
+
+</main>
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>النَّكِرَةُ والمعرِفَة — الدرس ١٩ من حقيبة المشجرات والتمرينات على الآجرومية ونظمها — فضيلة الشيخ الدكتور بشير الدماطي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#faf7ef;
+  --card:#ffffff;
+  --ink:#26241d;
+  --muted:#6b6455;
+  --green-900:#0d3b2a;
+  --green-700:#175139;
+  --green-600:#1e6a4f;
+  --green-100:#e6f0e9;
+  --gold-900:#8a6414;
+  --gold-700:#b08a2e;
+  --gold-500:#c9a227;
+  --gold-200:#ead9a8;
+  --gold-050:#faf3df;
+  --blue-700:#31567d;
+  --maroon-700:#7a3040;
+  --line:#e3dbc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Amiri','Traditional Arabic','Sakkal Majalla',serif;
+  font-size:19px;
+  line-height:2.05;
+  direction:rtl;
+}
+.page{max-width:920px;margin:0 auto;padding:0 20px 70px}
+
+/* ============ الغلاف ============ */
+.cover{
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201,162,39,.20), transparent 62%),
+    linear-gradient(168deg,#10402c 0%, #175139 48%, #0a2c1f 100%);
+  color:#f3ecd8;
+  padding:64px 22px;
+  min-height:96vh;
+  display:flex;align-items:center;justify-content:center;
+}
+.cover-frame{
+  position:relative;
+  width:100%;max-width:660px;
+  text-align:center;
+  padding:60px 40px 46px;
+  border:1.5px solid rgba(201,162,39,.8);
+  border-radius:4px;
+  box-shadow:0 0 0 7px rgba(201,162,39,.12), inset 0 0 0 1px rgba(201,162,39,.35), inset 0 0 70px rgba(0,0,0,.28);
+}
+.cover-frame::before{
+  content:'';position:absolute;inset:11px;
+  border:3px double rgba(201,162,39,.55);
+  border-radius:3px;pointer-events:none;
+}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-500)}
+.corner.c1{top:20px;right:20px;border-top-width:3px;border-right-width:3px}
+.corner.c2{top:20px;left:20px;border-top-width:3px;border-left-width:3px}
+.corner.c3{bottom:20px;right:20px;border-bottom-width:3px;border-right-width:3px}
+.corner.c4{bottom:20px;left:20px;border-bottom-width:3px;border-left-width:3px}
+.cover-basmala{font-size:22px;color:var(--gold-200);margin-bottom:6px}
+.cover-series{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:15px;letter-spacing:.5px;
+  color:var(--gold-200);
+  margin:18px 0 4px;
+}
+.cover-title{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:58px;font-weight:700;
+  color:#f7ead0;
+  margin:10px 0 2px;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover-sub{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#d9e8dd;margin:6px 0 4px;
+}
+.cover-speaker{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#f7ead0;
+  margin:16px 0 2px;
+}
+.cover-speaker .by{color:var(--gold-200);font-size:14.5px;letter-spacing:.4px}
+.cover-author{font-size:18px;color:#e9dfc2;margin-top:22px;line-height:1.9}
+.cover-author b{color:#f7ead0}
+.cover-link{
+  display:inline-block;
+  margin-top:26px;
+  padding:10px 30px;
+  border:1.5px solid var(--gold-500);
+  border-radius:99px;
+  color:#f7ead0;
+  text-decoration:none;
+  font-family:'Reem Kufi',sans-serif;
+  font-size:16px;
+  background:rgba(201,162,39,.10);
+  transition:background .2s;
+}
+.cover-link:hover{background:rgba(201,162,39,.24)}
+.cover-note{margin-top:26px;font-size:14.5px;color:#c8d4c6}
+.orn{display:block;margin:14px auto}
+
+/* ============ الفهرس ============ */
+.toc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:30px 34px 24px;
+  margin:40px 0 10px;
+  box-shadow:0 1px 2px rgba(60,50,20,.05);
+}
+.toc h2{
+  font-family:'Reem Kufi',sans-serif;
+  color:var(--green-900);
+  text-align:center;
+  margin:0 0 6px;
+  font-size:29px;
+}
+.toc ol{list-style:none;padding:0;margin:14px 0 0}
+.toc li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.toc .t-num{
+  background:var(--green-700);color:#fff;
+  min-width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:none;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc a:hover{color:var(--green-700)}
+.toc .dots{flex:1;border-bottom:2px dotted var(--gold-500);opacity:.55;transform:translateY(2px)}
+.toc ul.sub{list-style:none;margin:2px 0 6px;padding-right:44px}
+.toc ul.sub li{padding:2px 0}
+.toc ul.sub a{font-weight:400;color:var(--muted);font-size:17px}
+.toc ul.sub li::before{content:'—';color:var(--gold-700);margin-left:8px}
+
+/* ============ العناوين والأقسام ============ */
+section{margin:52px 0}
+.sec-head{
+  display:flex;align-items:center;gap:15px;
+  border-bottom:3px double var(--gold-500);
+  padding-bottom:10px;margin-bottom:20px;
+}
+.sec-num{
+  width:46px;height:46px;flex:none;border-radius:13px;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-size:23px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+h2{font-family:'Reem Kufi',sans-serif;color:var(--green-900);font-size:30px;margin:0}
+h3{
+  font-family:'Reem Kufi',sans-serif;color:var(--green-700);
+  font-size:23px;margin:34px 0 10px;
+}
+h3::before{
+  content:'';display:inline-block;width:11px;height:11px;
+  background:var(--gold-500);transform:rotate(45deg);
+  margin-left:10px;vertical-align:middle;
+}
+p{margin:0 0 14px}
+b,strong{color:var(--green-900)}
+.term{color:var(--gold-900);font-weight:700}
+.mark{color:var(--gold-900);font-weight:700}
+.ayq{color:var(--green-900);font-weight:700}
+.back-top{
+  display:block;text-align:left;
+  font-size:14.5px;color:var(--muted);
+  text-decoration:none;margin-top:18px;
+}
+.back-top:hover{color:var(--green-700)}
+
+/* ============ الصناديق ============ */
+.box{border-radius:12px;padding:18px 22px 15px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.tag{
+  display:inline-block;font-size:14px;font-weight:600;
+  padding:1px 15px;border-radius:99px;margin-bottom:9px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.matn{
+  background:linear-gradient(180deg,#fdf9ee,#f9f1da);
+  border:1.5px solid var(--gold-500);border-right-width:6px;
+}
+.matn .tag{background:var(--gold-700);color:#fff}
+.matn p{font-size:22px;font-weight:700;margin:0;color:#4a3b12;line-height:2.15}
+.matn p .src{display:block;font-size:15px;font-weight:400;color:var(--gold-900);margin-top:6px}
+.poem{margin:2px 0 0;text-align:center}
+.poem .ln{font-size:21px;font-weight:700;color:#4a3b12;line-height:2.35}
+.quran{background:linear-gradient(180deg,#eff6f1,#e8f1eb);border:1px solid #bcd8c6;border-right:5px solid var(--green-700)}
+.quran .tag{background:var(--green-700);color:#fff}
+.quran .ayah{font-size:23px;font-weight:700;color:var(--green-900);margin:0;line-height:2.1}
+.quran .ref{display:block;font-size:15px;color:var(--gold-900);margin-top:7px;font-weight:700}
+.note{background:#fff8e6;border:1.5px dashed var(--gold-500)}
+.note .tag{background:#fff;color:var(--gold-900);border:1px solid var(--gold-500)}
+.example{background:#fff;border:1px dashed #cbbf9d}
+.example .tag{background:#efe5c5;color:#6b5518}
+
+/* ============ أسئلة وأجوبة ============ */
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 20px 13px;margin:20px 0}
+.q{font-weight:700;color:var(--green-900)}
+.q .q-badge{background:var(--green-700)}
+.a{margin-top:9px;border-top:1px dashed var(--line);padding-top:10px}
+.a .q-badge{background:var(--gold-700)}
+.q-badge{
+  display:inline-block;color:#fff;font-size:13.5px;font-weight:600;
+  padding:1px 13px;border-radius:99px;margin-left:9px;
+  font-family:'Reem Kufi',sans-serif;vertical-align:middle;
+}
+
+/* ============ المخططات ============ */
+.diagram{
+  background:linear-gradient(180deg,#fffdf7,#faf7ef);
+  border:1px solid var(--line);border-radius:14px;
+  padding:22px 20px 16px;margin:26px 0;
+}
+.diagram figcaption,.diagram .dcap{
+  text-align:center;font-size:15.5px;color:var(--gold-900);
+  margin-top:14px;font-weight:700;
+}
+.tree-root{
+  max-width:420px;margin:0 auto;text-align:center;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;
+  padding:11px 20px;border-radius:12px;font-size:19px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.tree-root.gold{background:var(--gold-700)}
+.tree-stem{width:3px;height:26px;background:var(--gold-500);margin:0 auto}
+.tree-row{display:flex;gap:14px;position:relative;padding-top:26px}
+.tree-row.cols-2::before{right:25%;left:25%}
+.tree-row.cols-3::before{right:16.66%;left:16.66%}
+.tree-row.cols-4::before{right:12.5%;left:12.5%}
+.tree-row.cols-5::before{right:10%;left:10%}
+.tree-row::before{
+  content:'';position:absolute;top:0;height:3px;
+  background:var(--gold-500);
+}
+.node{
+  position:relative;flex:1;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;
+  padding:13px 13px 11px;text-align:center;
+}
+.node::before{
+  content:'';position:absolute;top:-26px;right:50%;
+  transform:translateX(50%);width:3px;height:26px;
+  background:var(--gold-500);
+}
+.node .n-title{font-family:'Reem Kufi',sans-serif;font-size:18.5px;color:var(--green-900);font-weight:600;margin-bottom:5px}
+.node .n-sub{font-size:16px;color:#54503f;line-height:1.95}
+.node .n-sub ul{margin:4px 0 0;padding-right:18px;text-align:right}
+.node.green{border-color:var(--green-600);background:#f3f9f5}
+.node.blue{border-color:var(--blue-700);background:#eff5fa}
+.node.maroon{border-color:var(--maroon-700);background:#faf1f3}
+.node.goldb{border-color:var(--gold-700);background:#fdf8e9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{
+  display:inline-block;background:var(--green-700);color:#fff;
+  border-radius:99px;padding:3px 18px;font-weight:700;font-size:17px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.chip.blue{background:var(--blue-700)}
+.chip.gold{background:var(--gold-700)}
+.chip.plain{background:#fff;color:var(--green-900);border:1.5px solid var(--green-600)}
+.flow-lane{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;margin-top:14px;
+}
+.flow-lane .fa{color:var(--gold-700);font-weight:700;font-size:20px}
+.flow-lane .lane-note{flex-basis:100%;font-size:16px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+@media (max-width:720px){
+  .tree-row{flex-direction:column;gap:26px}
+  .tree-row::before,.node::before{display:none}
+}
+
+/* ============ الجداول ============ */
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th{
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-weight:500;
+  padding:9px 12px;border:1px solid #10402c;font-size:16.5px;
+}
+td{border:1px solid var(--line);padding:8px 12px;background:#fff;vertical-align:top;line-height:1.9}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+
+/* ============ الخلاصة ============ */
+.summary-points{margin:0;padding-right:22px}
+.summary-points li{margin-bottom:10px}
+
+/* ============ الطباعة ============ */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{font-size:12.5pt;background:#fff}
+  .no-print{display:none!important}
+  .cover{min-height:auto;padding:90px 20px;page-break-after:always}
+  section{margin:26pt 0}
+  .box,.diagram,.qa,.table-wrap,figure{page-break-inside:avoid}
+  h2,h3{page-break-after:avoid}
+  a{color:inherit;text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ==================== الغلاف ==================== -->
+<header class="cover" id="cover">
+  <div class="cover-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="cover-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-series">سِلْسِلَة: حقيبة المشجرات والتمرينات على الآجرومية ونظمها</div>
+    <h1 class="cover-title">النَّكِرَةُ والمعرِفَة</h1>
+    <div class="cover-sub">الدرس ١٩: درسٌ متمِّمٌ لبابِ النعتِ — أقسامُ المعارفِ الخمسةُ وعلامةُ النكرةِ وترتيبُ المعارفِ</div>
+    <div class="cover-speaker"><span class="by">إلقاءُ وشرحُ</span> فضيلةِ الشيخِ الدكتورِ بشير الدماطي <span class="by">حفظه الله</span></div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-author">
+      شرحٌ وتدريباتٌ على متنِ <b>المقدّمةِ الآجروميّةِ</b><br>
+      لصاحبِها الإمامِ <b>محمدِ بنِ محمدِ بنِ داودَ الصنهاجيِّ</b> «ابنِ آجروم» النحويِّ <b>(٦٧٢ – ٧٢٣ هـ)</b><br>
+      ومنظومتِها للعلامةِ النحويِّ <b>محمدِ بنِ آبِّه الشنقيطيِّ</b>
+    </div>
+    <a class="cover-link" href="https://www.youtube.com/watch?v=1Co0AcZFRsI" target="_blank" rel="noopener">⬥ الدرس الأصلي على يوتيوب ⬥</a>
+    <div class="cover-note">تحريرٌ كتابيٌّ مُعادُ صياغتِه من التفريغ الصوتي للدرس — للمراجعة والاستعمال الدراسي</div>
+  </div>
+</header>
+
+<main class="page">
+
+<!-- ==================== الفهرس ==================== -->
+<nav class="toc" id="toc">
+  <h2>فهرسُ المحتويات</h2>
+  <svg class="orn" width="200" height="16" viewBox="0 0 200 16" aria-hidden="true">
+    <line x1="4" y1="8" x2="76" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+    <path d="M100 1 L107 8 L100 15 L93 8 Z" fill="none" stroke="#b08a2e" stroke-width="1.4"/>
+    <line x1="124" y1="8" x2="196" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+  </svg>
+  <ol>
+    <li><span class="t-num">١</span><a href="#s1">افتتاحيةُ الدرس</a><span class="dots"></span></li>
+    <li><span class="t-num">٢</span><a href="#s2">نصُّ المتنِ ونظمُ الشنقيطيِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٣</span><a href="#s3">تنبيهٌ: الاسمُ الموصولُ داخلٌ في المبهماتِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٤</span><a href="#s4">القسمُ الأولُ: الضميرُ (الاسمُ المضمرُ)</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s4a">أنواعُه الثلاثةُ</a></li>
+        <li><a href="#s4b">متصلُه: ضمائرُ الرفعِ الساكنةُ والمتحركةُ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٥</span><a href="#s5">القسمُ الثاني: الاسمُ العلمُ</a><span class="dots"></span></li>
+    <li><span class="t-num">٦</span><a href="#s6">القسمُ الثالث: الاسمُ المبهمُ</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s6a">أسماءُ الإشارةِ</a></li>
+        <li><a href="#s6b">أسماءُ الموصولِ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٧</span><a href="#s7">القسمُ الرابعُ: الاسمُ الذي فيه الألفُ واللامُ</a><span class="dots"></span></li>
+    <li><span class="t-num">٨</span><a href="#s8">القسمُ الخامسُ: المضافُ إلى واحدٍ من الأربعةِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٩</span><a href="#s9">ترتيبُ المعارفِ — لفظُ الجلالةِ أعرفُ المعارفِ</a><span class="dots"></span></li>
+    <li><span class="t-num">١٠</span><a href="#s10">النكرةُ</a><span class="dots"></span></li>
+    <li><span class="t-num">١١</span><a href="#s11">تمريناتٌ وتطبيقاتٌ</a><span class="dots"></span></li>
+    <li><span class="t-num">١٢</span><a href="#s12">خلاصةُ الدرس</a><span class="dots"></span></li>
+  </ol>
+</nav>
+
+<!-- ==================== ١: افتتاحية ==================== -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">١</span><h2>افتتاحيةُ الدرس</h2></div>
+
+  <p>الحمدُ للهِ حمدًا كما ينبغي لجلالِه وكمالِه، وصلاتُه وسلامُه على النبيِّ المصطفى وآلِه، وبعدُ: فحيّاكم اللهُ أيها الكرامُ والكريماتُ مع <b>درسٍ متمِّمٍ لما أخذناه في الدرسِ السابقِ</b> — وهو درسُ النعتِ. وهذا الدرسُ لاحقٌ بالنعتِ، وهو <b>الكلامُ على التعريفِ والتنكيرِ</b> — أي المعرفةِ والنكرةِ.</p>
+
+  <p>وقد ذكرتُ في الدرسِ السابقِ نصَّ كلامِ ابنِ آجرومٍ ونصَّ كلامِ الناظمِ الشنقيطيِّ في التعريفِ والتنكيرِ، لكن أحبُّ أن أُعيدَه مرةً أُخرى هنا ثم نشرعُ في بيانِه وشرحِه.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٢: المتن والنظم ==================== -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">٢</span><h2>نصُّ المتنِ ونظمُ الشنقيطيِّ</h2></div>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«والمعرِفةُ خمسةُ أشياءَ: الاسمُ المضمرُ، نحوُ: أنا وأنتَ، والاسمُ العلمُ، نحوُ: زيدٌ ومكةَ، والاسمُ المبهمُ، نحوُ: هذا وهذهِ وهؤلاءِ، والاسمُ الذي فيه الألفُ واللامُ، نحوُ: الرجلُ والغلامُ، وما أُضيفَ إلى واحدٍ من هذه الأربعةِ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>وقال الناظمُ في المعرفةِ:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">وَاعْلَمْ هُدِيتَ الرُّشْدَ إِنَّ المَعْرِفَهْ … خَمْسَةُ أَشْيَا عِنْدَ أَهْلِ المَعْرِفَهْ</div>
+      <div class="ln">وَهْيَ الضَّمِيرُ ثُمَّ الاسمُ العَلَمُ … وَذُو الأَدَاةِ ثُمَّ الاسمُ المُبْهَمُ</div>
+      <div class="ln">وَمَا إِلَى أَحَدِ هَذِي الأَرْبَعَهْ … أُضِيفَ فَافْهَمِ المِثَالَ وَاتْبَعَهْ</div>
+      <div class="ln">نَحْوُ: أَنَا، وَهِنْدٌ، وَالْغُلَامُ وَذَاكْ … وَابْنُ عَمِّنَا الهَمَامْ</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <p>ثم تكلمَ ابنُ آجرومٍ على النكرةِ فقال:</p>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«والنَّكِرةُ: كلُّ اسمٍ شائعٍ في جنسِهِ لا يختصُّ به واحدٌ دونَ آخرَ، وتقريبُهُ: كلُّ ما صحَّ دخولُ الألفِ واللامِ عليه، نحوُ: الرجلُ والفرسُ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>وقال الناظمُ الشنقيطيُّ:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">وَإِنْ تَرَ اسْمًا شَائِعًا فِي جِنْسِهِ … وَلَمْ يُعَيِّنْ وَاحِدًا بِنَفْسِهِ</div>
+      <div class="ln">فَهْوَ المُنَكَّرُ، وَمَهْمَا تُرِدْ … تَقْرِيبَ حَدِّهِ لِفَهْمِ المُبْتَدِ</div>
+      <div class="ln">فَكُلُّ مَا لِلْأَلِفِ وَاللَّامِ يَصْلَحْ … كَالْفَرَسِ وَالْغُلَامِ</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <p>هذا كلامُهما، وإلى التفصيلِ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: نصُّ المتنِ ونظمُ الشنقيطيِّ -->
+<aside class="tq-wrap" data-tq-anchor="s2">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">نصُّ المتنِ ونظمُ الشنقيطيِّ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>عدَّ ابنُ آجرومٍ في متنِهِ المعرفةَ خمسةَ أشياءَ، فأيُّ الآتي يوافقُ نصَّ المتنِ في عدِّها؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">الاسمُ المضمرُ، والاسمُ العلمُ، والاسمُ المبهمُ، والاسمُ الذي فيه الألفُ واللامُ، وما أُضيفَ إلى واحدٍ من هذه الأربعةِ</span>
+            <span class="tq-why">هذا نصُّ المتنِ بعينِهِ: «والمعرِفةُ خمسةُ أشياءَ: الاسمُ المضمرُ نحوُ أنا وأنتَ، والاسمُ العلمُ نحوُ زيدٍ ومكةَ، والاسمُ المبهمُ نحوُ هذا وهذهِ وهؤلاءِ، والاسمُ الذي فيه الألفُ واللامُ نحوُ الرجلِ والغلامِ، وما أُضيفَ إلى واحدٍ من هذه الأربعةِ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الضميرُ، والعلمُ، واسمُ الإشارةِ، واسمُ الموصولِ، وما أُضيفَ إلى نكرةٍ</span>
+            <span class="tq-why">جعلُ اسمِ الإشارةِ واسمِ الموصولِ قسمينِ مستقلينِ مخالفٌ للمتنِ؛ فكلاهما داخلٌ في الاسمِ المبهمِ الذي مثَّلَ له ابنُ آجرومٍ بأسماءِ الإشارةِ، ثم إنَّ المضافَ إلى نكرةٍ لا يصيرُ معرفةً؛ فالتعريفُ إنما يُكسَبُ بالإضافةِ إلى معرفةٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الاسمُ المضمرُ، والاسمُ العلمُ، والاسمُ المبهمُ، والاسمُ الذي فيه الألفُ واللامُ، والنكرةُ الموصوفةُ</span>
+            <span class="tq-why">الأربعةُ الأولى صحيحةٌ والخامسةُ فاسدةٌ؛ فالنكرةُ — موصوفةً أو غيرَ موصوفةٍ — ليست قسمًا من المعارفِ، وإنما الخامسُ هو المضافُ إلى واحدٍ من الأربعةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أربعةُ أشياءَ لا غيرُ: الضميرُ والعلمُ والمبهمُ وذو الألفِ واللامِ</span>
+            <span class="tq-why">حصرُ المعارفِ في أربعةٍ نقصٌ؛ فقد نصَّ المتنُ على أنَّ الخامسَ ما أُضيفَ إلى واحدٍ من هذه الأربعةِ، نحوُ «غلامُهُ» و«طالبُ العلمِ».</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٣: تنبيه الاسم الموصول ==================== -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">٣</span><h2>تنبيهٌ: الاسمُ الموصولُ داخلٌ في المبهماتِ</h2></div>
+
+  <p>بالنسبةِ للمعرفةِ نلاحظُ أنَّ ابنَ آجرومٍ والناظمَ الشنقيطيَّ كذلك ذكرا <b>خمسةَ أشياءَ للمعرفةِ</b>، ولم يذكرا تبعًا لها <b>الاسمَ الموصولَ</b>: فقد ذكر الضميرَ (الاسمَ المضمرَ)، وذكرَ العلمَ، وذكرَ الاسمَ المبهمَ… والحقُّ أنَّ <b>الاسمَ المبهمَ يشملُ أسماءَ الإشارةِ وأسماءَ الموصولِ</b>؛ لكن ابنَ آجرومٍ مثَّلَ له — وكذلك الناظمُ الشنقيطيُّ — بأسماءِ الإشارةِ فقط:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li>قال ابنُ آجرومٍ: <span class="mark">«والاسمُ المبهمُ نحوُ: هذا وهذهِ وهؤلاءِ»</span>.</li>
+    <li>والمثالُ الذي ذكرَه الناظمُ: قال <span class="mark">«ذاكْ»</span> مثلًا على الاسمِ المبهمِ.</li>
+  </ul>
+
+  <div class="box note"><span class="tag">تنبيهٌ</span><p style="margin:0">كما قلتُ: الحقُّ أنَّ <b>الاسمَ الموصولَ أيضًا يدخلُ مع أسماءِ الإشارةِ</b> في كونِه معرفةً من الأسماءِ المبهمةِ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تنبيهٌ: الاسمُ الموصولُ داخلٌ في المبهماتِ -->
+<aside class="tq-wrap" data-tq-anchor="s3">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تنبيهٌ: الاسمُ الموصولُ داخلٌ في المبهماتِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>لماذا لم يُفرِدِ ابنُ آجرومٍ ولا الناظمُ الشنقيطيُّ الاسمَ الموصولَ بالذكرِ في تعدادِ أقسامِ المعرفةِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ الاسمَ الموصولَ داخلٌ في الاسمِ المبهمِ، وقد مثَّلا للمبهمِ بأسماءِ الإشارةِ وحدها</span>
+            <span class="tq-why">نبَّهَ الشيخُ إلى أنَّ الحقَّ أنَّ الاسمَ المبهمَ يشملُ أسماءَ الإشارةِ وأسماءَ الموصولِ، لكنَّ ابنَ آجرومٍ مثَّلَ له بـ«هذا وهذهِ وهؤلاءِ» والناظمُ بـ«ذاك»، فاستغنى بمثالِ أسماءِ الإشارةِ عن ذكرِ الموصولِ لأنه داخلٌ في جُملتِه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ الاسمَ الموصولَ ليس معرفةً بل نكرةٌ لاحتياجِه إلى صلةٍ تبيِّنُه</span>
+            <span class="tq-why">بل هو معرفةٌ؛ إذ يدلُّ على معيَّنٍ بواسطةِ جملةٍ أو شبهِ جملةٍ بعدَه، وقد حكمَ الدرسُ بأنَّه داخلٌ في المبهماتِ التي هي أحدُ أقسامِ المعرفةِ الخمسةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ أسماءَ الموصولِ معارفُ بالألفِ واللامِ فتندرجُ تحتَ القسمِ الرابعِ</span>
+            <span class="tq-why">ما وُجدَ من اللامِ في أوَّلِ «الذي» ليس «ال» العهديةَ التي يُعرَّفُ بها النكرةُ؛ فالموصولُ مبنيٌّ مبهمٌ معرفتُه بصلتِه لا بأداةِ التعريفِ، فلا يدخلُ في القسمِ الرابعِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ الاسمَ الموصولَ يُذكرُ في بابٍ مستقلٍّ من النحوِ غيرِ بابِ المعرفةِ والنكرةِ</span>
+            <span class="tq-why">لم يُعلِّلِ الشيخُ بذلك؛ والتعريفُ والتنكيرُ وصفٌ لأسماءِ الكلامِ أينما وردتْ، وإنما وجهُ الإغفالِ أنَّ الموصولَ مندرجٌ في الاسمِ المبهمِ المذكورِ في المتنِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٤: الضمير ==================== -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">٤</span><h2>القسمُ الأولُ: الضميرُ (الاسمُ المضمرُ)</h2></div>
+
+  <p>الضميرُ من المعارفِ، <b>والمعارفُ تدلُّ على معيَّنٍ</b> — على محدَّدٍ — فكذلك الضميرُ (المضمرُ) له <b>دلالةٌ محدَّدةٌ</b>: قد يدلُّ على المتكلمِ، وقد يدلُّ على المخاطَبِ، وقد يدلُّ على الغائبِ. وهي بالترتيبِ: أولًا <b>ضمائرُ المتكلمِ</b>، ثم <b>ضمائرُ المخاطَبِ</b>، ثم <b>ضمائرُ الغائبِ</b>. ومن هنا نعلمُ أنَّ للضميرِ <b>ثلاثةَ أنواعٍ</b>:</p>
+
+  <h3 id="s4a">أنواعُه الثلاثةُ</h3>
+
+  <figure class="diagram">
+    <div class="tree-root">الضمائرُ المنفصلةُ — ثلاثةُ أنواعٍ</div>
+    <div class="tree-stem"></div>
+    <div class="tree-row cols-3">
+      <div class="node green"><div class="n-title">ضمائرُ المتكلمِ</div><div class="n-sub">لفظانِ: <b>أنا</b> و<b>نحن</b><br>أنا: للمتكلمِ أو المتكلمةِ المفردِ أو المفردةِ<br>نحن: لما زادَ على الواحدِ، وقد تدلُّ على الواحدِ <b>المعظِّمِ نفسَه</b></div></div>
+      <div class="node blue"><div class="n-title">ضمائرُ المخاطَبِ</div><div class="n-sub">خمسةُ ألفاظٍ: <b>أنتَ، أنتِ، أنتما، أنتم، أنتنَّ</b></div></div>
+      <div class="node maroon"><div class="n-title">ضمائرُ الغائبِ</div><div class="n-sub">خمسةٌ كمثلِ ضمائرِ المخاطَبِ: <b>هو، هي، هما، هم، هنَّ</b></div></div>
+    </div>
+    <figcaption>شكل (١): أنواعُ الضمائرِ الثلاثةُ وألفاظُها</figcaption>
+  </figure>
+
+  <p><b>النوعُ الأولُ</b> هو ما وُضِعَ للدلالةِ على <b>المتكلمِ</b>، وعندنا فيه ضميرانِ: الضميرُ <span class="mark">«أنا»</span> وهو دالٌّ على المتكلمِ أو المتكلمةِ، المفردِ أو المفردةِ. ثم الضميرُ <span class="mark">«نحن»</span>: يدلُ بالأساسِ على ما زادَ على الواحدِ — يعني المثنى أو الجمعَ، المذكَّرَ أو المؤنَّثَ — ولكن قد يدلُّ على <b>الواحدِ المعظِّمِ نفسَه</b> من بابِ التعظيمِ؛ كما تقولُ الملوكُ مثلًا: <span class="mark">«أمرْنا نحن بفعلِ كذا وكذا»</span> — ملكٌ يقولُ هذا مثلًا، فهو هنا عظَّمَ نفسَه.</p>
+
+  <p><b>النوعُ الثاني</b> — أو القسمُ الثاني — من أقسامِ الضمائرِ هو ما وُضِعَ للدلالةِ على <b>المخاطَبِ</b>، وهذا المخاطَبُ له <b>خمسةُ ألفاظٍ</b>: أولًا <span class="mark">«أنتَ»</span> ضميرٌ دالٌّ على المخاطَبِ المفردِ المذكَّرِ، و<span class="mark">«أنتِ»</span> دالٌّ على المخاطَبةِ المفردةِ المؤنثةِ. ثم <span class="mark">«أنتما»</span> دالٌّ على المخاطَبِ المثنَّى مذكَّرًا أو مؤنثًا — يعني «أنتما» دالٌّ على المثنَّى بنوعَيهِ المذكَّرِ والمؤنَّثِ. ثم <span class="mark">«أنتم»</span> دالٌّ على المخاطَبينَ — الجمعِ المذكَّرِ — و<span class="mark">«أنتنَّ»</span> دالٌّ على المخاطَباتِ — الجمعِ المؤنَّثِ.</p>
+
+  <p><b>النوعُ الثالثُ</b> من أقسامِ الضمائرِ هو الضمائرُ الدالةُ على <b>الغائبِ</b>، وهي أيضًا <b>خمسةٌ</b> كمثلِ ضمائرِ المخاطَبِ: عندنا <span class="mark">«هو»</span> للغائبِ المفردِ المذكَّرِ، و<span class="mark">«هي»</span> للغائبةِ المفردةِ المؤنثةِ، و<span class="mark">«هما»</span> للمثنَّى الغائبِ بنوعَيهِ — يعني مذكَّرًا كان أو مؤنَّثًا — ثم <span class="mark">«هم»</span> للجمعِ الغائبِ المذكَّرِ، و<span class="mark">«هنَّ»</span> لجمعِ الغائبِ المؤنَّثِ — جمعِ النسوةِ، جمعِ الإناثِ.</p>
+
+  <p>هذا هو القسمُ الأولُ من أنواعِ المعرفةِ: <b>الاسمُ المضمرُ</b> بأنواعِه أو أقسامِه الثلاثةِ التي ذكرناها.</p>
+
+  <h3 id="s4b">متصلُه: ضمائرُ الرفعِ الساكنةُ والمتحركةُ</h3>
+
+  <div class="box note"><span class="tag">تنبيهٌ — الضمائرُ المنفصلةُ والمتصلةُ</span><p style="margin:0">هذه الضمائرُ قسَّمناها هنا القسمةَ على أساسِ أنَّها <b>ضمائرُ منفصلةٌ</b>، ولكن هذه الضمائرَ قد تتصلُ كما هو معلومٌ: فقد تكونُ ضمائرَ رفعٍ أو ضمائرَ نصبٍ وجرٍّ.</p></div>
+
+  <p>وضمائرُ الرفعِ نوعانِ: <b>ضمائرُ رفعٍ ساكنةٌ</b> و<b>ضمائرُ رفعٍ متحركةٌ</b>:</p>
+
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li><b>ضمائرُ الرفعِ الساكنةُ</b> هي: <span class="mark">واوُ الجماعةِ، وألفُ الاثنينِ، وياءُ المخاطبةِ</span>؛ وهي تتصلُ بالأفعالِ <b>وتجعلُها من الأفعالِ الخمسةِ</b> — يعني لها إعرابٌ فرعيٌّ خاصٌّ كما ذكرنا سابقًا — لو قلنا مثلًا: <span class="mark">«يفعلونَ» و«يفعلانِ» و«تفعلينَ»</span>، فهذه كلُّها ضمائرُ رفعٍ ساكنةٌ (واوُ الجماعةِ وياءُ المخاطبةِ وألفُ الاثنينِ)، وهي ضمائرُ رفعٍ — يعني لا تكونُ إلا مرفوعةً أو في محلِّ رفعٍ — أما فاعلًا أو نائبًا عن الفاعلِ.</li>
+    <li>ثم <b>ضمائرُ الرفعِ المتحركةُ</b> المعروفةُ، وهي: <span class="mark">تاءُ الفاعلِ، و(نا) الفاعلينَ، ونونُ النسوةِ</span>؛ هذه هي ضمائرُ الرفعِ المتحركةُ، وتكونُ أيضًا في محلِّ رفعٍ فاعلًا أو نائبَ فاعلٍ إذا سبقتْ بفعلٍ مبنيٍّ للمجهولِ.</li>
+  </ul>
+
+  <p>بهذا نكونُ قد أنهينا الكلامَ على القسمِ الأولِ من أقسامِ المعرفةِ وهو <b>الضميرُ (الاسمُ المضمرُ)</b>.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: متصلُه: ضمائرُ الرفعِ الساكنةُ والمتحركةُ -->
+<aside class="tq-wrap" data-tq-anchor="s4b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">متصلُه: ضمائرُ الرفعِ الساكنةُ والمتحركةُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ الآتي من ضمائرِ الرفعِ الساكنةِ التي تتصلُ بالأفعالِ وتجعلُها من الأفعالِ الخمسةِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">ياءُ المخاطبةِ</span>
+            <span class="tq-why">الساكنةُ ثلاثةٌ: واوُ الجماعةِ وألفُ الاثنينِ وياءُ المخاطبةِ، نحوُ «يفعلونَ» و«يفعلانِ» و«تفعلينَ»؛ فتجعلُ الفعلَ من الأفعالِ الخمسةِ، ولا تكونُ إلا في محلِّ رفعٍ فاعلًا أو نائبًا عن الفاعلِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تاءُ الفاعلِ</span>
+            <span class="tq-why">التاءُ من ضمائرِ الرفعِ المتحركةِ كما نصَّ الدرسُ، وهي مع «نا» الفاعلينَ ونونِ النسوةِ، ولا شأنَ لها بإدخالِ الفعلِ في الأفعالِ الخمسةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">نونُ النسوةِ</span>
+            <span class="tq-why">النونُ من المتحركةِ كالتاءِ، وتكونُ في محلِّ رفعٍ فاعلًا أو نائبًا عن الفاعلِ إذا سبقَها فعلٌ مبنيٌّ للمجهولِ، وليست من الساكنةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">نا الفاعلينَ</span>
+            <span class="tq-why">«نا» الفاعلينَ من المتحركةِ أيضًا؛ وأما الساكنةُ فثلاثةٌ فقط: الواوُ والألفُ والياءُ، وهي التي تجعلُ الفعلَ من الأفعالِ الخمسةِ ذي الإعرابِ الفرعيِّ الخاصِّ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٥: العلم ==================== -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">٥</span><h2>القسمُ الثاني: الاسمُ العلمُ</h2></div>
+
+  <p><b>العلمُ</b> هو اسمٌ <b>يدلُّ على معيَّنٍ دونَ احتياجٍ إلى قرينةٍ</b>؛ يعني: الضميرُ يدلُّ على معيَّنٍ لكن <b>بقرينةِ</b> الخطابِ أو الغيبةِ أو التكلمِ — قرينةٍ معنويّةٍ أو قرينةٍ لفظيّةٍ — والاسمُ المعرفُ بـ«ال» يدلُّ على دلالةٍ محدَّدةٍ بقرينةِ الألفِ واللامِ، <b>أما العلمُ فلا</b>: العلمُ يدلُّ على الشيءِ المعيَّنِ <b>بذاتِه</b> — دلالةً محدَّدةً بذاتِهِ هو:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li>فلو قلتُ <span class="mark">«محمدٌ»</span> أو <span class="mark">«إسماعيلُ»</span> أو <span class="mark">«إبراهيمُ»</span>، فهو اسمٌ له مدلولٌ خاصٌّ <b>بذاتِه</b>، وليست بقرينةٍ لفظيّةٍ أو معنويّةٍ هي التي تحدِّدُ المعنى؛ هو بذاتِه لا يحتاجُ إلى قرينةٍ تبيَّنُ مدلولَه الخاصَّ.</li>
+  </ul>
+
+  <p>وهو طبعًا <b>قد يكونُ مذكَّرًا وقد يكونُ مؤنَّثًا</b>:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li>لو قلتُ مثلًا <span class="mark">«زيدٌ»</span> أو <span class="mark">«إبراهيمُ»</span>، فهذه كلماتٌ تدلُّ على علمٍ مذكَّرٍ.</li>
+    <li>والعلمُ المؤنَّثُ طبعًا لو قلتُ <span class="mark">«فاطمةُ»</span> أو <span class="mark">«زينبُ»</span> أو <span class="mark">«سعادُ»</span> أو أيُّ اسمٍ من أعلامِ الإناثِ.</li>
+  </ul>
+
+  <div class="box note"><span class="tag">أعلامُ الأماكنِ</span><p style="margin:0">ويُضافُ إلى أعلامِ الأشخاصِ عندنا أيضًا <b>أعلامُ الأماكنِ والبلدانِ</b>: فمثلًا لو قلنا <span class="mark">«مكةَ»</span> و<span class="mark">«مصرَ»</span> و<span class="mark">«القاهرةُ»</span>، فهذه كلُّها أعلامٌ تدلُّ على مدنٍ وأماكنَ محدَّدةٍ، فهي أيضًا من الأعلامِ المعروفةِ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: القسمُ الثاني: الاسمُ العلمُ -->
+<aside class="tq-wrap" data-tq-anchor="s5">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">القسمُ الثاني: الاسمُ العلمُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما الفرقُ بين دلالةِ العلمِ ودلالةِ الضميرِ على المعرَّفِ كما بيَّنَه الشيخُ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">العلمُ يدلُّ على معيَّنٍ بذاتِهِ من غيرِ احتياجٍ إلى قرينةٍ، والضميرُ لا يدلُّ على معيَّنٍ إلا بقرينةِ خطابٍ أو غيبةٍ أو تكلمٍ</span>
+            <span class="tq-why">هذا نصُّ التفريقِ في الدرسِ: فـ«محمدٌ» و«إسماعيلُ» لهما مدلولٌ خاصٌّ بذاتِهِ لا تُحدِّدُه قرينةٌ لفظيةٌ ولا معنويةٌ، والضميرُ يحتاجُ إلى قرينةٍ معنويةٍ أو لفظيةٍ تُبيِّنُ مدلولَه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلاهما يدلُّ على معيَّنٍ بذاتِهِ ولا فرقَ بينهما في مرجعِ الدلالةِ</span>
+            <span class="tq-why">الدلالةُ بذاتِهِ وصفٌ اختصَّ به الدرسُ العلمَ؛ فلو استغنى الضميرُ بذاتِهِ لَمَا احتاجَ إلى سياقِ خطابٍ أو غيبةٍ أو تكلمٍ يُعيِّنُ مرجعَه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">العلمُ يحتاجُ إلى قرينةٍ لفظيةٍ تُبيِّنُ مدلولَه، والضميرُ يستغني بذاتِهِ</span>
+            <span class="tq-why">هذا عكسُ المقرَّرِ؛ فالذي احتاجَ إلى القرينةِ هو الضميرُ، والذي دلَّ على معيَّنٍ بذاتِهِ هو العلمُ نحوُ «زيدٍ» و«فاطمةَ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">العلمُ يدلُّ على جنسٍ شائعٍ يشتركُ فيه أفرادٌ كثيرون، والضميرُ على فردٍ واحدٍ معيَّنٍ</span>
+            <span class="tq-why">الوصفُ الأول هو حدُّ النكرةِ لا العلمِ؛ فالعلمُ أخصُّ ما يدلُّ على معيَّنٍ، ومنه أعلامُ الأشخاصِ وأعلامُ البلدانِ نحوُ «مكةَ» و«مصرَ» و«القاهرةُ».</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٦: الاسم المبهم ==================== -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">٦</span><h2>القسمُ الثالث: الاسمُ المبهمُ</h2></div>
+
+  <p>النوعُ الثالثُ من المعارفِ الذي ذكرَه ابنُ آجرومٍ هو <b>الاسمُ المبهمُ</b>؛ وكما قلتُ وأشرتُ: الاسمُ المبهمُ هنا مثَّلَ له باسمِ الإشارةِ، <b>ولكن يندرجُ تحته أيضًا الاسمُ الموصولُ</b>.</p>
+
+  <h3 id="s6a">أسماءُ الإشارةِ</h3>
+
+  <p><b>اسمُ الإشارةِ</b> وُضِعَ في الكلامِ ليدلَّ على <b>معيَّنٍ محدَّدٍ لكن بواسطةِ إشارةٍ</b> — إشارةٍ <b>حسّيّةٍ أو معنويّةٍ</b>؛ يعني حين أقولُ <span class="mark">«هذا»</span> بإشارةٍ حسّيّةٍ، أو «هذا» بإشارةٍ معنويّةٍ — مثلًا إلى كلامٍ سابقٍ أو ما إلى ذلك. وأسماءُ الإشارةِ لها ألفاظٌ معيَّنةٌ معروفةٌ متنوعةً تنوُّعَ الضمائرِ:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>اللفظُ</th><th>دلالتُه</th><th>ملاحظةٌ</th></tr></thead>
+      <tbody>
+        <tr><td><b>هذا</b></td><td>للمذكَّرِ المفردِ</td><td>—</td></tr>
+        <tr><td><b>هذهِ</b></td><td>للمفردةِ المؤنثةِ</td><td>—</td></tr>
+        <tr><td><b>هذانِ / هذينِ</b></td><td>للمثنَّى المذكَّرِ</td><td><b>يُعرَبُ إعرابَ المثنَّى</b> كما ذكرنا سابقًا</td></tr>
+        <tr><td><b>هاتانِ / هاتينِ</b></td><td>للمثنَّى المؤنَّثِ</td><td>كذلك يُعرَبُ إعرابَ المثنَّى</td></tr>
+        <tr><td><b>هؤلاءِ</b></td><td>للجمعِ</td><td>مطلقًا — مذكَّرًا ومؤنَّثًا</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>ويُلاحَظُ أنَّ <b>أصلَ</b> أسماءِ الإشارةِ هو: <span class="mark">«ذا»</span> أو <span class="mark">«ذي»</span>، و<span class="mark">«أولاءَ / أولى»</span>، و<span class="mark">«ذانِ / تانِ»</span> — أو <span class="mark">«ذينِ / تينِ»</span>. إنما <b>الهاءُ</b> الداخلةُ عليها قبلًا هذه الهاءُ تُسمّى <span class="term">هاءَ التنبيهِ</span>: قد توجدُ وقد لا توجدُ. ويمكنُ أن تَلحقَ اسمَ الإشارةِ <b>كافٌ</b> تُسمّى <span class="term">كافَ الخطابِ</span>، فنقولُ: <span class="mark">«ذاكَ»</span> — وهذا هو الذي مثَّلَ به الناظمُ الشنقيطيُّ للأجروميّةِ.</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>كيف نُعرِبُ الكافَ في <span class="mark">«ذاكَ»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«ذاكَ» هنا: <b>ذا</b> اسمُ إشارةٍ، وأُلحِقتْ به <b>كافُ الخطابِ</b>، وهي حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ؛ أو نقولُ: اسمُ الإشارةِ على بعضِه — يعني كاملًا «ذاكَ» — فيكونُ في المحلِّ الإعرابيِّ المطلوبِ.</div>
+  </div>
+
+  <p>وكذلك في <span class="mark">«أولاءَ»</span> يمكنُ أن تسبقَها الهاءُ فنقولُ <span class="mark">«هؤلاءِ»</span>، ويمكنُ أن تلحقَها الكافُ بعدَها فنقولُ <span class="mark">«أولئكَ»</span>. وفي <span class="mark">«ذا</span>» يمكنُ أن تَلحقَ اسمَ الإشارةِ قبلَ الكافِ <b>اللامُ</b> التي تُسمّى <span class="term">لامَ البُعدِ</span>، فنقولُ <span class="mark">«ذلكَ»</span> للدلالةِ على البُعدِ — يعني على البعيدِ.</p>
+
+  
+<!-- ✦ تدريب مدمج: أسماءُ الإشارةِ -->
+<aside class="tq-wrap" data-tq-anchor="s6a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">أسماءُ الإشارةِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أرادَ متكلمٌ أن يُشيرَ إلى شيءٍ بعيدٍ؛ فما الذي يلحقُه بأصلِ اسمِ الإشارةِ «ذا» ليُفيدَ البُعدَ؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لامَ البُعدِ قبلَ كافِ الخطابِ، فيقولُ «ذلكَ»</span>
+            <span class="tq-why">نصَّ الدرسُ: في «ذا» يمكنُ أن تلحقَ اسمَ الإشارةِ قبلَ الكافِ اللامُ المسماةُ لامَ البُعدِ، فنقولُ «ذلكَ» للدلالةِ على البعيدِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">هاءَ التنبيهِ في أوَّلِه، فيقولُ «هذا»</span>
+            <span class="tq-why">هاءُ التنبيهِ قد توجدُ في أوائلِ أسماءِ الإشارةِ وقد لا توجدُ، وليست علامةً للبُعدِ؛ و«هذا» إنما هو للمفردِ المذكرِ من غيرِ دلالةٍ على البعيدِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كافَ الخطابِ وحدها، فيقولُ «ذاكَ»</span>
+            <span class="tq-why">كافُ الخطابِ حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ تلحقُ اسمَ الإشارةِ، وقد مثَّلَ بها الناظمُ في «ذاكَ»؛ لكن الدرسَ جعلَ الدلالةَ على البُعدِ باللامِ الداخلةِ قبلَ الكافِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ألفَ الاثنينِ في آخرِه للدلالةِ على بعيدَينِ اثنينِ</span>
+            <span class="tq-why">ألفُ الاثنينِ ضميرُ رفعٍ ساكنةٌ تلحقُ الأفعالَ نحوُ «يفعلانِ» وتجعلُها من الأفعالِ الخمسةِ، وليست من لواحقِ أسماءِ الإشارةِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s6b">أسماءُ الموصولِ</h3>
+
+  <p>أما <b>أسماءُ الموصولِ</b> فهي التي تدلُّ على معيَّنٍ أيضًا، لكن <b>بواسطةِ جملةٍ بعدَها أو شبهِ جملةٍ</b> — التي تُسمّى بجملةِ <span class="term">صلةِ الموصولِ</span>. فلذلك الاسمُ الموصولُ <b>اسمٌ يفتقرُ دائمًا إلى جملةٍ بعدَه تبيَّنُ معناه أو تحدِّدُ معناه</b>؛ فهو يدلُّ على معيَّنٍ بواسطةِ جملةٍ أو شبهِ جملةٍ بعدَه تُسمّى صلةً لهذا الموصولِ.</p>
+
+  <div class="box note"><span class="tag">شرطُ الصلةِ — الرابطُ (العائدُ)</span><p style="margin:0">هذه الجملةُ (جملةُ الصلةِ) يشترطُ فيها أن يكونَ فيها <b>رابطٌ يعودُ على الاسمِ الموصولِ</b> — يعني رابطٌ يربطُها بالاسمِ الموصولِ لا تكونُ منفكّةً عنه — وهذا الرابطُ يكونُ <b>مطابقًا للاسمِ الموصولِ</b>: إن كان الاسمُ الموصولُ مذكَّرًا فيكونُ مذكَّرًا، وإن كان مثنَّى يكونُ مثنَّى، وهكذا. ويشترطُ في هذه الجملةِ أن يكونَ بها رابطٌ، وهذا الرابطُ <b>غالبًا ما يكونُ ضميرًا يعودُ على الاسمِ الموصولِ ويسمّى عائدًا</b>.</p></div>
+
+  <p>وأسماءُ الموصولِ أيضًا متعددةٌ كأسماءِ الإشارةِ؛ عندنا:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>اللفظُ</th><th>دلالتُه</th><th>ملاحظةٌ</th></tr></thead>
+      <tbody>
+        <tr><td><b>الذي</b></td><td>للمفردِ المذكَّرِ</td><td>—</td></tr>
+        <tr><td><b>التي</b></td><td>للمفردةِ المؤنثةِ</td><td>—</td></tr>
+        <tr><td><b>اللذانِ / اللذينِ</b></td><td>للمثنَّى المذكَّرِ</td><td>«اللذانِ» وقد تكونُ «اللذينِ» بحسبِ الإعرابِ لأنها <b>ملحقةٌ بالمثنَّى</b></td></tr>
+        <tr><td><b>اللتانِ / اللتينِ</b></td><td>للمثنَّى المؤنَّثِ</td><td>كذلك أيضًا بحسبِ إعرابِها</td></tr>
+        <tr><td><b>الذين</b></td><td>لجمعِ المذكَّرِ</td><td>—</td></tr>
+        <tr><td><b>اللائي أو اللاتي</b></td><td>لجمعِ الإناثِ</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box note"><span class="tag">تنبيهٌ</span><p style="margin:0">نلاحظُ أنَّ <b>أسماءَ الإشارةِ وأسماءَ الموصولِ كلَّها مبنيةٌ</b> ما عدا ما دلَّ منها على <b>المثنَّى</b>؛ فإنه <b>يَلحقُ بالمثنَّى</b> — ولا يكونُ مثنَّى أصيلًا، يعني يُلحَقُ به.</p></div>
+
+  <p>فهذه هي <b>الأسماءُ المبهمةُ بقسمَيها</b>: أسماءُ الإشارةِ وأسماءُ الموصولِ على ما ذكرنا.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: أسماءُ الموصولِ -->
+<aside class="tq-wrap" data-tq-anchor="s6b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">أسماءُ الموصولِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما المرادُ بالرابطِ (العائدِ) الذي تشترطُه جملةُ صلةِ الموصولِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لفظٌ في جملةِ الصلةِ — غالبًا ضميرٌ — يعودُ على الاسمِ الموصولِ ويطابقُه</span>
+            <span class="tq-why">بيَّنَ الدرسُ أنَّ الصلةَ يشترطُ فيها رابطٌ يربطُها بالموصولِ لا تنفكُّ عنه، مطابقٌ له في التذكيرِ والتأنيثِ والإفرادِ والتثنيةِ، وغالبًا ما يكونُ ضميرًا يعودُ على الموصولِ ويُسمّى عائدًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اسمُ الإشارةِ الذي يُؤتى به قبلَ الموصولِ تمهيدًا لذكرِه</span>
+            <span class="tq-why">الرابطُ ليس إشارةً سابقةً على الموصولِ؛ إنما هو لفظٌ داخلٌ في الصلةِ نفسِها يعودُ على الموصولِ ويربطُ الجملةَ به.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">جملةُ الصلةِ ذاتُها التي تُبيِّنُ معنى الموصولِ وتُحدِّدُه</span>
+            <span class="tq-why">تلك هي الصلةُ لا الرابطُ؛ فالرابطُ جزءٌ من الصلةِ أو ملازمٌ لها، وغالبُه ضميرٌ عائدٌ، والخلطُ بين الجملةِ ورابطِها يُفوتُ شرطَ الاتصالِ الذي قرَّرَه الدرسُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الألفُ واللامُ الداخلةُ على أوَّلِ لفظِ الموصولِ نحوُ «الذي»</span>
+            <span class="tq-why">«الذي» اسمٌ مبنيٌّ من أسماءِ الموصولِ المبهمةِ، وليست اللامُ فيه عهديةً تربطُ الصلةَ به؛ فالرابطُ ضميرٌ عائدٌ في الجملةِ لا أداةٌ في رأسِ الموصولِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٧: المعرف بـال ==================== -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">٧</span><h2>القسمُ الرابعُ: الاسمُ الذي فيه الألفُ واللامُ</h2></div>
+
+  <p>النوعُ الذي بعدَ ذلك وذكرَه ابنُ آجرومٍ هو <b>الاسمُ الذي فيه الألفُ واللامُ</b> — يعني <span class="term">المحلَّى بـ«ال»</span> أو الذي نقولُ فيه: المعرَّفُ بـ«ال». <b>وليست كلُّ «ال» دخلتْ على كلمةٍ تعرِّفُها</b>؛ لأنَّ «ال» نوعانِ: <span class="term">التعريفيةُ (العهديةُ)</span> و<span class="term">الجنسيةُ</span>:</p>
+
+  <p><b>ال الجنسيةُ</b> هي التي تدخلُ على اسمِ جنسٍ — يعني لا يكونُ محدَّدًا — ككلمةِ <span class="mark">«الليلُ»</span> وكلمةِ <span class="mark">«النهارُ»</span>، كما قال تعالى:</p>
+
+  <div class="box quran">
+    <span class="tag">آيةٌ كريمةٌ</span>
+    <p class="ayah">﴿وَآيَةٌ لَهُمُ اللَّيْلُ نَسْلَخُ مِنْهُ النَّهَارَ﴾<span class="ref">سورةُ يس: ٣٧</span></p>
+  </div>
+
+  <p>فهذا ليس ليلًا معيَّنًا وليس نهارًا معيَّنًا، وإنما هو أيُّ ليلٍ وأيُّ نهارٍ — يعني <b>جنسَ الليلِ وجنسَ النهارِ</b>؛ فلذلك قيل: هذه تُسمّى بالـ<span class="term">الجنسيةِ</span>. <b>وال الجنسيةُ لا تكسِبُ الكلمةَ تعريفًا</b>، وإنما تكونُ الكلمةُ — دلالتُها — نكرةً عاديةً، ولكن في اللفظِ طبعًا فيه «ال»، أما من حيثُ الدلالةُ فهي نكرةٌ.</p>
+
+  <p>أما <b>ال العهديةُ أو التعريفيةُ</b> فتدخلُ لتعرِّفَ النكرةَ: <b>تحوِّلُ الكلمةَ من نكرةٍ إلى معرفةٍ</b>. حتى إنَّ هذه العلامةَ قالوا هي <b>علامةُ النكرةِ</b> — كما قال ابنُ آجرومٍ بعد ذلك — أنها صحةُ دخولِ «ال» عليها: يعني لو قلتُ <span class="mark">«رجلٌ»</span> يصحُّ أن أقولَ «الرجلُ»، فساعةَ إذٍ كلمةُ «رجلٍ» نكرةٌ لأنَّ صحَّ دخولُ الألفِ واللامِ عليها، فتُعرَّفُ: «الرجلُ»، «الغلامُ»، وهكذا. فلو قلتُ <span class="mark">«طالبٌ / الطالبُ»</span> و<span class="mark">«طالبةٌ / الطالبةُ»</span>، فالـ<b>المقصودةُ</b> هنا التي تكسِبُ الكلمةَ تعريفًا هي ال العهديةُ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: القسمُ الرابعُ: الاسمُ الذي فيه الألفُ واللامُ -->
+<aside class="tq-wrap" data-tq-anchor="s7">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">القسمُ الرابعُ: الاسمُ الذي فيه الألفُ واللامُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>قال تعالى: ﴿وَآيَةٌ لَهُمُ اللَّيْلُ نَسْلَخُ مِنْهُ النَّهَارَ﴾ [يس: ٣٧] — لماذا لم تُكسَبْ كلمةُ «الليلِ» هنا التعريفُ مع أنَّ الاسمَ الذي فيه الألفُ واللامُ قسمٌ من المعارفِ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ «ال» هنا جنسيةٌ تدلُّ على جنسِ الليلِ وجنسِ النهارِ، والجنسيةُ لا تكسِبُ الكلمةَ تعريفًا</span>
+            <span class="tq-why">استشهدَ الشيخُ بهذه الآيةِ بعينِها وقال: ليس ليلًا معيَّنًا ولا نهارًا معيَّنًا بل أيُّ ليلٍ وأيُّ نهارٍ؛ فدلالةُ الكلمةِ نكرةٌ عاديةٌ وإن وُجدتِ «ال» في اللفظِ، وإنما العهديةُ التعريفيةُ هي التي تحوِّلُ النكرةَ إلى معرفةٍ نحوُ «رجلٍ / الرجلِ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «الليلَ» مضافٌ إلى ما بعدَه في الآيةِ فسقَطَ تعريفُه</span>
+            <span class="tq-why">لا إضافةَ على «الليلِ» في الآيةِ؛ وعلى تقديرِها فالإضافةُ إلى معرفةٍ تزيدُ التعريفَ ولا تُسقِطُه، وإنما المدارُ على نوعِ «ال» وهي هنا الجنسيةُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «ال» العهديةَ لا تدخلُ إلا على أسماءِ الأعلامِ كـ«مكةَ» و«مصرَ»</span>
+            <span class="tq-why">العهديةُ تدخلُ على النكراتِ فتعرِّفُها نحوُ «طالبٍ / الطالبِ» و«طالبةٍ / الطالبةِ» كما مثَّلَ الدرسُ، ولم تختصَّ بالأعلامِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ موقعَ «الليلِ» الإعرابيَّ في تركيبِ الآيةِ يمنعُ وصفَه بالتعريفِ</span>
+            <span class="tq-why">الإعرابُ أجنبيٌّ عن التعريفِ والتنكيرِ؛ فالمدارُ على نوعِ «ال» الداخلةِ على اللفظِ، وهي هنا جنسيةٌ لا عهديةٌ تعريفيةٌ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٨: المضاف إلى المعرفة ==================== -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">٨</span><h2>القسمُ الخامسُ: المضافُ إلى واحدٍ من الأربعةِ</h2></div>
+
+  <p>ثم القسمُ الذي بعدَ ذلك: قال ابنُ آجرومٍ: <span class="mark">«وما أُضيفَ إلى واحدٍ من هذه الأربعةِ»</span> — يعني الاسمُ الذي أتى <b>مضافًا</b>، هو في ذاتِه نكرةٌ ولكن بعدَه مضافٌ إليه معرفةٌ؛ قد يكونُ معرفةً بـ«ال»:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li>أقولُ <span class="mark">«طالبُ العلمِ»</span>: فـ«طالبٌ» تصبحُ معرفةً أيضًا لأنها أُضيفتْ إلى معرفةٍ. <b>فكلُّ ما أُضيفَ إلى معرفةٍ فهو معرفةٌ</b>.</li>
+    <li>ولو قلتُ مثلًا <span class="mark">«غلامُهُ»</span> أو <span class="mark">«ابنُهُ»</span> أو <span class="mark">«كتابُهُ»</span>: كلمةُ «كتابٍ» وكلمةُ «غلامٍ» وكلمةُ «ابنٍ» معرفةٌ لأنها أُضيفتْ إلى <b>ضميرٍ</b> طبعًا — أو <span class="mark">«كتابُكَ»</span> مثلًا أو <span class="mark">«كتابي»</span> أو <span class="mark">«كتابُنا»</span>: كلُّها كما رأينا في محلِّ جرٍّ مضافٌ إليه وهي ضمائرُ معرفةٌ، فلذلك يكونُ ما قبلَها معرفةً.</li>
+    <li>وأقولُ <span class="mark">«غلامُ هذا الرجلِ»</span> و<span class="mark">«كتابُ هذا الطالبِ»</span>: هنا أضفتُه إلى «هذا» — يعني «هذا» هنا اسمُ إشارةٍ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه وهي معرفةٌ، وقبلَه مضافٌ، فالمضافُ معرفةٌ.</li>
+    <li>وأقولُ مثلًا <span class="mark">«كتابُ الذي معي في المحاضرةِ»</span>: أيضًا «كتابٌ» هنا معرفةٌ لأنها أُضيفتْ إلى معرفةٍ وهو <b>اسمٌ موصولٌ</b> طبعًا.</li>
+  </ul>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: القسمُ الخامسُ: المضافُ إلى واحدٍ من الأربعةِ -->
+<aside class="tq-wrap" data-tq-anchor="s8">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">القسمُ الخامسُ: المضافُ إلى واحدٍ من الأربعةِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِنا: «كتابُ الذي معي في المحاضرةِ» — بمَ صارتْ كلمةُ «كتابُ» معرفةً؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنها أُضيفتْ إلى اسمٍ موصولٍ وهو معرفةٌ، وكلُّ ما أُضيفَ إلى معرفةٍ فهو معرفةٌ</span>
+            <span class="tq-why">هذا مثالُ الدرسِ بعينِه؛ فأصلُ «كتابٍ» نكرةٌ في ذاتِه، فلما أُضيفَ إلى الموصولِ — وهو من المبهماتِ — اكتسبَ التعريفَ من المضافِ إليه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها مُحلاةٌ بألفٍ ولامٍ مقدَّرتينِ في أوَّلِها</span>
+            <span class="tq-why">لا «ال» في «كتابُ» لفظًا ولا تقديرًا؛ وسبيلُ التعريفِ هنا الإضافةُ دونَ الأداةِ، كما في «طالبُ العلمِ» و«غلامُ هذا الرجلِ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ جملةَ «معي في المحاضرةِ» أفادتْها التعريفَ</span>
+            <span class="tq-why">الجملةُ بعدَ «الذي» صلةٌ تُبيِّنُ معنى الموصولِ نفسِه وتُحدِّدُه، وليست سببًا لتعريفِ «كتابٍ»؛ فالتعريفُ ثبتَ للمضافِ بجرِّه إلى معرفةٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «كتابًا» من أسماءِ الموصولِ المبهمةِ في هذا التركيبِ</span>
+            <span class="tq-why">«كتابٌ» اسمُ جنسٍ نكرةٌ في أصلِه ليس من المبهماتِ؛ ولو لم يُضفْ إلى معرفةٍ لبقيَ على تنكيرِه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٩: ترتيب المعارف ==================== -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">٩</span><h2>ترتيبُ المعارفِ — لفظُ الجلالةِ أعرفُ المعارفِ</h2></div>
+
+  <p>طبعًا هناك تنبيهٌ يجبُ أن أنبِّهَ إليه في إطارِ الكلامِ على المعرفةِ: أنَّ <b>النحاةَ جعلوا لفظَ الجلالةِ «اللهَ» أعرفَ المعارفِ</b> — أعلى شيءٍ في درجةِ التعريفِ هو لفظُ الجلالةِ «اللهُ». وطبعًا هذا نابعٌ من الاعتقادِ ومن العقيدةِ: أنَّ اللهَ سبحانَه وتعالى — نحن صحيحٌ لا نراهُ في الدنيا، لكن نحن نؤمنُ بوجودِه أكثرَ من إيمانِنا برؤيتِنا بعضِنا بعضًا.</p>
+
+  <p>وإذا أردنا أن نرتِّبَ هذه المعارفَ من حيثُ درجةُ تعريفِها — كما ذكرَه أهلُ العلمِ:</p>
+
+  <figure class="diagram">
+    <div class="flow-lane">
+      <span class="chip gold">اللهُ (لفظُ الجلالةِ)</span><span class="fa">←</span>
+      <span class="chip">الضميرُ</span><span class="fa">←</span>
+      <span class="chip">العلمُ</span><span class="fa">←</span>
+      <span class="chip">اسمُ الإشارةِ</span><span class="fa">←</span>
+      <span class="chip">الاسمُ الموصولُ</span><span class="fa">←</span>
+      <span class="chip plain">المعرَّفُ بـ«ال»</span><span class="fa">←</span>
+      <span class="chip plain">المضافُ إلى واحدٍ مما سبق</span>
+      <div class="lane-note">هذا ترتيبُها من حيثُ درجاتُ التعريفِ عندَ أهلِ العلمِ — ولفظُ الجلالةِ أعرفُ المعارفِ نابعًا ذلك من اعتقادِ المسلمينَ: فرغمَ أننا لا نرى اللهَ عزَّ وجلَّ إلا أنه في اعتقادِنا — نحن المسلمينَ — أعرفُ المعارفِ.</div>
+    </div>
+    <div class="dcap">شكل (٢): ترتيبُ المعارفِ من أعرفِها إلى أدناها</div>
+  </figure>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: ترتيبُ المعارفِ — لفظُ الجلالةِ أعرفُ المعارفِ -->
+<aside class="tq-wrap" data-tq-anchor="s9">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">ترتيبُ المعارفِ — لفظُ الجلالةِ أعرفُ المعارفِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ الآتي هو الترتيبُ الصحيحُ للمعارفِ من أعرفِها إلى أدناها كما ذكرَه الشيخُ عن أهلِ العلمِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لفظُ الجلالةِ، ثم الضميرُ، ثم العلمُ، ثم اسمُ الإشارةِ، ثم الاسمُ الموصولُ، ثم المعرَّفُ بـ«ال»، ثم المضافُ إلى واحدٍ من ذلك</span>
+            <span class="tq-why">هذا نصُّ ترتيبِ الدرسِ؛ وقد جعلَ النحاةُ لفظَ الجلالةِ «اللهَ» أعرفَ المعارفِ نابعًا ذلك من الاعتقادِ: فنحنُ نؤمنُ بوجودِه أكثرَ من إيمانِنا برؤيتِنا بعضَنا بعضًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">العلمُ، ثم لفظُ الجلالةِ، ثم الضميرُ، ثم المعرَّفُ بـ«ال»، ثم اسمُ الإشارةِ، ثم الموصولُ، ثم المضافُ</span>
+            <span class="tq-why">مخالفٌ في المقدَّمِ والمؤخَّرِ معًا؛ فلفظُ الجلالةِ أولُها، ثم الضميرُ، ثم العلمُ، والمعرَّفُ بـ«ال» في الدرجةِ السادسةِ لا الرابعةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الضميرُ، ثم المعرَّفُ بـ«ال»، ثم المضافُ، ثم العلمُ، ثم اسمُ الإشارةِ، ثم الموصولُ، ثم لفظُ الجلالةِ في آخرِها</span>
+            <span class="tq-why">هذا عكسُ الترتيبِ؛ فالمعرَّفُ بـ«ال» والمضافُ آخرُ المعارفِ درجةً، ولفظُ الجلالةِ في الصدارةِ لا في الخاتمةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اسمُ الإشارةِ، ثم الموصولُ، ثم الضميرُ، ثم العلمُ، ثم المعرَّفُ بـ«ال»، ثم المضافُ، ثم لفظُ الجلالةِ</span>
+            <span class="tq-why">قدَّمَ الدرسُ الضميرَ والعلمَ على اسمَي الإشارةِ والموصولِ، وجعلَ لفظَ الجلالةِ أعرفَها لا أدناها.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ١٠: النكرة ==================== -->
+<section id="s10">
+  <div class="sec-head"><span class="sec-num">١٠</span><h2>النكرةُ</h2></div>
+
+  <p>ثم بعدَ ذلك الكلامُ على <b>النكرةِ</b>؛ كما قال ابنُ آجرومٍ: <span class="mark">«كلُّ اسمٍ شائعٍ في جنسِهِ لا يختصُّ به واحدٌ دونَ آخرَ»</span>. <b>وأهمُّ ما في النكرةِ أنها تدلُّ على العمومِ وعلى الشيوعِ</b>: فحين أقولُ <span class="mark">«رجلٌ»</span> — أيُّ رجلٍ؟ أيُّ رجلٍ! — ليست لها دلالةٌ معيَّنةٌ، لا تدلُّ على رجلٍ محدَّدٍ، وإنما «رجلٌ» تدلُّ على <b>جنسِ الرجالِ</b> يشيعُ في هذا الجنسِ أفرادٌ كثيرونَ يُطلَقُ عليهم مصطلحُ «رجلٍ» — وكذلك <span class="mark">«امرأةٌ»</span> مثلًا.</p>
+
+  <p>وكما قلتُ: أعطانا ابنُ آجرومٍ <b>علامةً شكليّةً</b> نستطيعُ بها أن نميَّزَ النكرةَ من المعرفةِ — أو نميَّزَ النكرةَ تحديدًا — وهي أنَّنا <b>نُدخِلُ عليها «ال»، فإن صحَّ دخولُها عليها وتحوَّلتْ إلى معرفةٍ، فساعةَ إذٍ نقولُ إنَّ هذه الكلمةَ نكرةٌ</b>.</p>
+
+  <div class="box note"><span class="tag">أهمُّ ما يجبُ أن يُعلَمَ</span><p style="margin:0">أهمُّ ما في النكرةِ وما يجبُ أن تعلموه هو أنها <b>دالّةٌ على العمومِ وعلى الشيوعِ</b>.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: النكرةُ -->
+<aside class="tq-wrap" data-tq-anchor="s10">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">النكرةُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>حدُّ النكرةِ عند ابنِ آجرومٍ: كلُّ اسمٍ شائعٍ في جنسِهِ لا يختصُّ به واحدٌ دونَ آخرَ، وجعلَ صحةَ دخولِ «ال» عليها علامةً لها — فما وجهُ دلالةِ هذه العلامةِ على النكرةِ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أنَّ «ال» العهديةَ إذا دخلتْ على اللفظِ حوَّلتْه إلى معرفةٍ، فدلَّ قبولُ اللفظِ لها على أنَّه كان قبلَها نكرةً</span>
+            <span class="tq-why">هذا معنى تقريبِ ابنِ آجرومٍ: كلُّ ما صحَّ دخولُ الألفِ واللامِ عليه نحوُ «رجلٍ / الرجلِ» و«فرسٍ / الفرسِ» فهو نكرةٌ؛ لأنَّ العهديةَ تُخرِجُه من العمومِ والشيوعِ إلى التعيينِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ دخولَ «ال» على النكرةِ يُفسدُ دلالتَها ويزيدُها تنكيرًا</span>
+            <span class="tq-why">العكسُ هو الصوابُ؛ فـ«ال» العهديةُ ترفعُ التنكيرَ لا تزيدُه: «رجلٌ» نكرةٌ فإذا قلتَ «الرجلُ» صار معرفةً.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ النكرةَ لا تقبلُ «ال» بحالٍ فاختبارُ القبولِ يكشفُها</span>
+            <span class="tq-why">قلبٌ للعلامةِ؛ فالنكرةُ هي التي تقبلُ «ال» فتنقلبُ بها معرفةً، ولو لم تقبلْها لَمَا كانت صحةُ الدخولِ علامةً عليها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ المعارفَ كلَّها تقبلُ «ال» كالضميرِ والعلمِ فامتازتِ النكرةُ بعلامةٍ مضادَّةٍ</span>
+            <span class="tq-why">ليس كذلك؛ فالضميرُ والعلمُ معرفتانِ بغيرِ «ال»، والعهديةُ إنما شأنُها تحويلُ النكرةِ إلى معرفةٍ، فكان قبولُها أمارةً على أصلِ التنكيرِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ١١: تمرينات ==================== -->
+<section id="s11">
+  <div class="sec-head"><span class="sec-num">١١</span><h2>تمريناتٌ وتطبيقاتٌ</h2></div>
+
+  <p>يمكنُ أن نذكرَ بعضَ التمريناتِ على المعرفةِ والنكرةِ لكي نفهمَ أو نثبِّتَ ما فهمناه من قواعدَ ومصطلحاتٍ:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«زرتُ عالمًا»</span> — أين المعرفةُ في هذا التركيبِ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا «عالمًا» نكرةٌ، و«زرتُ» الفعلُ <b>لا يوصفُ بتعريفٍ ولا تنكيرٍ بالأساسِ</b>: بالأساسِ وصفُ المعرفةِ والنكرةِ هذا متوجِّهٌ <b>للأسماءِ</b> وليس للأفعالِ أو الحروفِ؛ إنما الأفعالُ لا توصَفُ بهذا ولا الحروفُ توصَفُ بهذا. فأين الاسمُ المعرفةُ هنا في قولِنا «زرتُ عالمًا»؟ طبعًا <b>الضميرُ هنا هو تاءُ الفاعلِ</b> — هو المعرفةُ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«أنتَ طالبٌ مجتهدٌ»</span> — أين المعرفةُ هنا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا «طالبٌ» نكرةٌ و«مجتهدٌ» نكرةٌ؛ إذن المعرفةُ هي <b>الضميرُ «أنتَ»</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلتُ: <span class="mark">«ذهبتُ إلى بلدٍ»</span> ونريدُ أن نضعَ كلمةَ معرفةٍ — أقولُ: ذهبتُ إلى «بلدٍ» أم إلى «مكةَ» أم إلى «مصرَ»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>أقولُ: ذهبتُ <b>إلى مكةَ</b> أو <b>إلى مصرَ</b> أما «بلدٍ» فهذه نكرةٌ وليست معرفةً؛ ولذلك دلتْ على العمومِ وعلى الشيوعِ: «إلى بلدٍ» أيُّ بلدٍ؟ أريدُ أن أحدِّدَ. فـ«بلدٍ» نكرةٌ و«مكةَ» و«مصرَ» علمانِ معرفةٌ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلنا: <span class="mark">«هذا نجاحٌ»</span> — أين المعرفةُ هنا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>المعرفةُ طبعًا هي <b>اسمُ الإشارةِ</b>؛ قلنا إنَّ اسمَ الإشارةِ من الاسمِ المبهمِ، والاسماءُ المبهمةُ — سواءٌ كانت اسمَ إشارةٍ أو اسمَ موصولٍ — هي من المعارفِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>كلمةُ <span class="mark">«هؤلاءِ»</span> من أيِّ أنواعِ المعارفِ؟ هل هي ضميرٌ أم اسمٌ موصولٌ أم اسمٌ مبهمٌ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>هي طبعًا <b>اسمٌ مبهمٌ — اسمُ إشارةٍ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>كلمتا <span class="mark">«غلامي»</span> أو <span class="mark">«كتابي»</span> إلى أيِّ المعارفِ تنتميانِ؟ هل هو المعرَّفُ بـ«ال» أم المعرَّفُ بالإضافةِ (مضافٌ إلى معرفةٍ) أم معرفةٌ بذاتِها هي علمٌ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا هي <b>ليست علمًا</b>، وليست معرفةً بـ«ال»، هي <b>معرفةٌ بالإضافةِ</b> — يعني مضافةٌ إلى معرفةٍ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«درستُ هذا الكتابَ»</span> — كم معرفةً في هذا القولِ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>نلاحظُ أنها <b>ثلاثُ معارفَ</b>: «درستُ» أولًا: <b>التاءُ</b> تاءُ الفاعلِ <b>ضميرٌ</b>، ثم <b>«هذا»</b> اسمُ إشارةٍ، ثم <b>«الكتابُ»</b> (الكتابَ) اسمٌ معرفةٌ <b>بـ«ال»</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«أَتْيا يا أهلَ قريةٍ»</span> — كم عددُ النكراتِ؟ وأين المعرفةُ ها هنا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا «أهلَ» نكرةٌ و«قريةٍ» نكرةٌ؛ وعندي هنا معرفةٌ واحدةٌ وهي <b>الضميرُ: ألفُ الاثنينِ</b> — «أتيا» الألفُ هذه ألفُ الاثنينِ، هذا ضميرٌ وطبعًا هو معرفةٌ لأنه ضميرٌ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلتُ: <span class="mark">«رجلٌ طويلٌ»</span> أم <span class="mark">«رجلٌ الطويلُ»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>أقولُ طبعًا <b>«رجلٌ طويلٌ»</b>؛ لأنَّ «الطويلَ» سيكونُ هنا <b>نعتًا</b> فلا بدَّ من المطابقةِ بينَه وبينَ المنعوتِ في التعريفِ والتنكيرِ؛ فرجلٌ نكرةٌ إذن لا بدَّ أن يكونَ النعتُ بعدَه نكرةً.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولي مثلًا: <span class="mark">«أسدٌ المفترسُ»</span> أم <span class="mark">«الأسدُ المفترسُ»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>أقولُ طبعًا <b>«الأسدُ المفترسُ»</b>؛ لأنَّ «الأسدَ» معرفةٌ بـ«ال» فلا بدَّ أن يكونَ النعتُ بعدَه معرفةً كذلك للمطابقةِ بين النعتِ ومنعوتِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«شجرةٌ مثمرةٌ»</span> أم <span class="mark">«شجرةٌ المثمرةُ»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>أقولُ طبعًا <b>«شجرةٌ مثمرةٌ»</b> للمطابقةِ بين النعتِ ومنعوتِه.</div>
+  </div>
+
+  <p>وكما قلتُ: هذا الذي جرَّ ابنَ آجرومٍ إلى الكلامِ على التعريفِ والتنكيرِ: أنَّه <b>شرطٌ من شروطِ النعتِ أن يكونَ مطابقًا للمنعوتِ في التعريفِ والتنكيرِ</b>.</p>
+
+  <h3>جدولُ التمريناتِ</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>التركيبُ</th><th>المعرفةُ فيه</th><th>نوعُها</th><th>النكرةُ فيه</th></tr></thead>
+      <tbody>
+        <tr><td>«زرتُ عالمًا»</td><td>تاءُ الفاعلِ</td><td>ضميرٌ</td><td>عالمًا</td></tr>
+        <tr><td>«أنتَ طالبٌ مجتهدٌ»</td><td>أنتَ</td><td>ضميرٌ منفصلٌ</td><td>طالبٌ، مجتهدٌ</td></tr>
+        <tr><td>«ذهبتُ إلى بلدٍ / مكةَ / مصرَ»</td><td>التاءُ، ومكةَ / مصرَ</td><td>ضميرٌ + علمُ مكانٍ</td><td>بلدٍ</td></tr>
+        <tr><td>«هذا نجاحٌ»</td><td>هذا</td><td>اسمُ إشارةٍ (مبهمٌ)</td><td>نجاحٌ</td></tr>
+        <tr><td>«هؤلاءِ»</td><td>هؤلاءِ</td><td>اسمُ إشارةٍ (مبهمٌ)</td><td>—</td></tr>
+        <tr><td>«غلامي / كتابي»</td><td>غلامي، كتابي + الياءُ</td><td>مضافٌ إلى معرفةٍ (والضميرُ مضافٌ إليهِ)</td><td>—</td></tr>
+        <tr><td>«درستُ هذا الكتابَ»</td><td>التاءُ + هذا + الكتابَ</td><td>ضميرٌ + اسمُ إشارةٍ + معرَّفٌ بـ«ال» (ثلاثٌ)</td><td>—</td></tr>
+        <tr><td>«أَتْيا يا أهلَ قريةٍ»</td><td>ألفُ الاثنينِ</td><td>ضميرٌ</td><td>أهلَ، قريةٍ</td></tr>
+        <tr><td>«رجلٌ طويلٌ» (لا «رجلٌ الطويلُ»)</td><td>—</td><td>مطابقةُ النعتِ في التنكيرِ</td><td>رجلٌ، طويلٌ</td></tr>
+        <tr><td>«الأسدُ المفترسُ»</td><td>الأسدُ، المفترسُ</td><td>مطابقةُ النعتِ في التعريفِ (بـ«ال»)</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تمريناتٌ وتطبيقاتٌ -->
+<aside class="tq-wrap" data-tq-anchor="s11">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تمريناتٌ وتطبيقاتٌ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِنا: «درستُ هذا الكتابَ» — كم معرفةً في هذا التركيبِ وما هي؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">ثلاثُ معارفَ: تاءُ الفاعلِ في «درستُ»، و«هذا»، و«الكتابَ» المعرَّفُ بـ«ال»</span>
+            <span class="tq-why">جوابُ الشيخِ في تمريناتِ الدرسِ: «درستُ» أولًا التاءُ تاءُ الفاعلِ ضميرٌ، ثم «هذا» اسمُ إشارةٍ، ثم «الكتابُ» اسمٌ معرفةٌ بـ«ال» — فهي ثلاثٌ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">معرفتانِ فقط: «هذا» و«الكتابَ»؛ لأنَّ التاءَ جزءٌ من بنيةِ الفعلِ لا ضميرُ</span>
+            <span class="tq-why">التاءُ تاءُ الفاعلِ ضميرُ رفعٍ متحركٌ في محلِّ رفعٍ، واتصالُها بالفعلِ لا يُخرِجُها عن كونِها معرفةً قائمةً بذاتِها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">معرفةٌ واحدةٌ هي «الكتابَ» لأنه وحدهُ الموضوعُ المدرَسُ</span>
+            <span class="tq-why">التعريفُ وصفٌ لغويٌّ للفظِ لا تبعٌ للمقصودِ المعنويِّ؛ فالتاءُ و«هذا» معرفتانِ وصفًا وإن لم تكونا موضوعَ الدراسةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أربعُ معارفَ بزيادةِ الفعلِ «درستُ» فإنه معرفةٌ لدلالتِه على متكلمٍ</span>
+            <span class="tq-why">الأفعالُ لا توصَفُ بتعريفٍ ولا تنكيرٍ بالأساسِ؛ فهذا الوصفُ متوجِّهٌ للأسماءِ دونَ الأفعالِ والحروفِ كما نبَّهَ الشيخُ في التمرينِ نفسِه.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>لم يُفرِدِ ابنُ آجرومٍ للتعريفِ والتنكيرِ بابًا مستقلًّا بل تكلمَ عليه ضمنَ بابِ النعتِ — فما الذي جرَّه إلى ذلك كما بيَّنَ الشيخُ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أنَّ من شروطِ النعتِ مطابقَةَ المنعوتِ في التعريفِ والتنكيرِ، فاحتاجَ طالبُ العلمِ إلى فهمِهما لإقامةِ هذا الشرطِ</span>
+            <span class="tq-why">نصَّ الدرسُ: هذا الذي جرَّ ابنَ آجرومٍ إلى الكلامِ على التعريفِ والتنكيرِ أنه شرطٌ من شروطِ النعتِ أن يكونَ مطابقًا للمنعوتِ فيهما؛ ولذلك صحَّحَ في التمريناتِ «رجلٌ طويلٌ» و«الأسدُ المفترسُ» ورَدَّ «رجلٌ الطويلُ» و«أسدٌ المفترسُ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ النكرةَ والمعرفةَ من التوابعِ فناسبَ ذكرُهما عقبَ الكلامِ على النعتِ</span>
+            <span class="tq-why">النكرةُ والمعرفةُ وصفانِ لدلالةِ الاسمِ لا توابعَ؛ والتوابعُ النعتُ والعطفُ والتوكيدُ والبدلُ، فليس هذا وجهَ التعليقِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ النعتَ آخرُ أبوابِ المقدمةِ فخُتِمَ المتنُ بهذا التنبيهِ</span>
+            <span class="tq-why">لم يُعلِّلِ الشيخُ بموقعِ البابِ من ترتيبِ المتنِ؛ بل ذكرَ أنَّ الدرسَ القادمَ في التابعِ الثاني وهو العطفُ، والوجهُ اشتراطُ المطابقةِ في التعريفِ والتنكيرِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ كلَّ نكرةٍ لا بدَّ لها من نعتٍ يخصِّصُها فالتلازمُ بين البابينِ دائمٌ</span>
+            <span class="tq-why">النعتُ يَرِدُ للمعرفةِ كما في «الأسدُ المفترسُ» فلا يختصُّ بتخصيصِ النكرةِ؛ وإنما علَّلَ الشيخُ بشرطِ المطابقةِ بين النعتِ ومنعوتِه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ١٢: الخلاصة ==================== -->
+<section id="s12">
+  <div class="sec-head"><span class="sec-num">١٢</span><h2>خلاصةُ الدرس</h2></div>
+
+  <ul class="summary-points">
+    <li><b>المعرفةُ خمسةُ أشياءَ</b>: الاسمُ المضمرُ (الضميرُ)، والاسمُ العلمُ، والاسمُ المبهمُ، والاسمُ الذي فيه الألفُ واللامُ، وما أُضيفَ إلى واحدٍ من هذه الأربعةِ — <b>والاسمُ الموصولُ داخلٌ في المبهماتِ</b> وإن لم يذكرْه ابنُ آجرومٍ والناظمُ تبعًا، إذ مثَّلا للمبهمِ بأسماءِ الإشارةِ وحدها.</li>
+    <li><b>الضميرُ ثلاثةُ أنواعٍ</b>: للمتكلمِ («أنا» و«نحن» — ونحن قد تدلُّ على الواحدِ المعظِّمِ نفسَه)، وللمخاطَبِ خمسةٌ (أنتَ، أنتِ، أنتما، أنتم، أنتنَّ)، وللغائبِ خمسةٌ (هو، هي، هما، هم، هنَّ)؛ ومتصلُ ضمائرِ الرفعِ: <b>ساكنةٌ</b> (واوُ الجماعةِ وألفُ الاثنينِ وياءُ المخاطبةِ — تجعلُ الفعلَ من الأفعالِ الخمسةِ) و<b>متحركةٌ</b> (تاءُ الفاعلِ ونا الفاعلينَ ونونُ النسوةِ).</li>
+    <li><b>العلمُ يدلُّ على معيَّنٍ بذاتِه دونَ احتياجٍ إلى قرينةٍ</b>، ومنه أعلامُ الأشخاصِ وأعلامُ الأماكنِ والبلدانِ (مكةَ، مصرُ، القاهرةُ).</li>
+    <li><b>الاسمُ المبهمُ</b> قسمانِ: <b>أسماءُ الإشارةِ</b> (تدلُّ على معيَّنٍ بواسطةِ إشارةٍ حسّيّةٍ أو معنويّةٍ؛ وأصلُها «ذا» ونحوُه، وتلحقُها هاءُ التنبيهِ وكافُ الخطابِ ولامُ البُعدِ)، و<b>أسماءُ الموصولِ</b> (تدلُّ على معيَّنٍ بواسطةِ جملةِ الصلةِ التي لا بدَّ فيها من رابطٍ — عائدٍ — مطابقٍ للموصولِ)؛ وكلُّها مبنيةٌ <b>عدا ما دلَّ على المثنَّى فهو ملحقٌ بالمثنَّى</b>.</li>
+    <li><b>«ال» نوعانِ</b>: <b>عهديةٌ تعريفيةٌ</b> تحوِّلُ النكرةَ إلى معرفةٍ، و<b>جنسيةٌ</b> لا تكسِبُ الكلمةَ تعريفًا كـ«الليلِ» و«النهارِ» في قولِه تعالى ﴿وَآيَةٌ لَهُمُ اللَّيْلُ نَسْلَخُ مِنْهُ النَّهَارَ﴾ [يس: ٣٧].</li>
+    <li><b>كلُّ ما أُضيفَ إلى معرفةٍ فهو معرفةٌ</b> (طالبُ العلمِ، غلامُه، كتابُ الذي معي).</li>
+    <li><b>لفظُ الجلالةِ «اللهُ» أعرفُ المعارفِ</b>، ثم الضميرُ، ثم العلمُ، ثم اسمُ الإشارةِ، ثم الاسمُ الموصولُ، ثم المعرَّفُ بـ«ال»، ثم المضافُ إلى واحدٍ مما سبق.</li>
+    <li><b>النكرةُ</b>: كلُّ اسمٍ شائعٍ في جنسِه لا يختصُّ به واحدٌ دونَ آخرَ، وأهمُّ ما فيها أنها <b>تدلُّ على العمومِ والشيوعِ</b>؛ وعلامتُها صحةُ دخولِ «ال» عليها.</li>
+    <li>وصفُ التعريفِ والتنكيرِ <b>متوجِّهٌ للأسماءِ لا للأفعالِ ولا الحروفِ</b>؛ ومطابقةُ النعتِ للمنعوتِ في التعريفِ والتنكيرِ هي التي جرَّتِ ابنَ آجرومٍ للكلامِ على هذا البابِ ضمنَ بابِ النعتِ.</li>
+  </ul>
+
+  <div class="box note"><span class="tag">تمَّ الدرسُ</span><p style="margin:0">بهذا نكونُ قد أنهينا الكلامَ على <b>التعريفِ والتنكيرِ</b>، وإن شاءَ اللهُ في الدرسِ القادمِ نتكلمُ على <b>النوعِ الثاني من أنواعِ التوابعِ — التابعِ الثاني — وهو العطفُ</b> إن شاءَ اللهُ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<footer style="text-align:center;color:var(--muted);font-size:15px;margin-top:50px;border-top:1px solid var(--line);padding-top:18px">
+  صِيغَ هذا الملفُ كتابيًّا من التفريغِ الصوتيِّ للدرسِ ١٩ من سلسلةِ «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بإلقاءِ فضيلةِ الشيخِ الدكتورِ بشير الدماطي حفظه الله —
+  <a href="https://www.youtube.com/watch?v=1Co0AcZFRsI" target="_blank" rel="noopener" style="color:var(--green-700)">رابطُ الدرسِ الأصليِّ</a>
+</footer>
+
+</main>
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+
+</body>
+</html>
