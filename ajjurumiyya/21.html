@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بابُ التَّوكيدِ — الدرس ٢١ من حقيبة المشجرات والتمرينات على الآجرومية ونظمها — فضيلة الشيخ الدكتور بشير الدماطي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#faf7ef;
+  --card:#ffffff;
+  --ink:#26241d;
+  --muted:#6b6455;
+  --green-900:#0d3b2a;
+  --green-700:#175139;
+  --green-600:#1e6a4f;
+  --green-100:#e6f0e9;
+  --gold-900:#8a6414;
+  --gold-700:#b08a2e;
+  --gold-500:#c9a227;
+  --gold-200:#ead9a8;
+  --gold-050:#faf3df;
+  --blue-700:#31567d;
+  --maroon-700:#7a3040;
+  --line:#e3dbc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Amiri','Traditional Arabic','Sakkal Majalla',serif;
+  font-size:19px;
+  line-height:2.05;
+  direction:rtl;
+}
+.page{max-width:920px;margin:0 auto;padding:0 20px 70px}
+
+/* ============ الغلاف ============ */
+.cover{
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201,162,39,.20), transparent 62%),
+    linear-gradient(168deg,#10402c 0%, #175139 48%, #0a2c1f 100%);
+  color:#f3ecd8;
+  padding:64px 22px;
+  min-height:96vh;
+  display:flex;align-items:center;justify-content:center;
+}
+.cover-frame{
+  position:relative;
+  width:100%;max-width:660px;
+  text-align:center;
+  padding:60px 40px 46px;
+  border:1.5px solid rgba(201,162,39,.8);
+  border-radius:4px;
+  box-shadow:0 0 0 7px rgba(201,162,39,.12), inset 0 0 0 1px rgba(201,162,39,.35), inset 0 0 70px rgba(0,0,0,.28);
+}
+.cover-frame::before{
+  content:'';position:absolute;inset:11px;
+  border:3px double rgba(201,162,39,.55);
+  border-radius:3px;pointer-events:none;
+}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-500)}
+.corner.c1{top:20px;right:20px;border-top-width:3px;border-right-width:3px}
+.corner.c2{top:20px;left:20px;border-top-width:3px;border-left-width:3px}
+.corner.c3{bottom:20px;right:20px;border-bottom-width:3px;border-right-width:3px}
+.corner.c4{bottom:20px;left:20px;border-bottom-width:3px;border-left-width:3px}
+.cover-basmala{font-size:22px;color:var(--gold-200);margin-bottom:6px}
+.cover-series{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:15px;letter-spacing:.5px;
+  color:var(--gold-200);
+  margin:18px 0 4px;
+}
+.cover-title{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:58px;font-weight:700;
+  color:#f7ead0;
+  margin:10px 0 2px;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover-sub{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#d9e8dd;margin:6px 0 4px;
+}
+.cover-speaker{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#f7ead0;
+  margin:16px 0 2px;
+}
+.cover-speaker .by{color:var(--gold-200);font-size:14.5px;letter-spacing:.4px}
+.cover-author{font-size:18px;color:#e9dfc2;margin-top:22px;line-height:1.9}
+.cover-author b{color:#f7ead0}
+.cover-link{
+  display:inline-block;
+  margin-top:26px;
+  padding:10px 30px;
+  border:1.5px solid var(--gold-500);
+  border-radius:99px;
+  color:#f7ead0;
+  text-decoration:none;
+  font-family:'Reem Kufi',sans-serif;
+  font-size:16px;
+  background:rgba(201,162,39,.10);
+  transition:background .2s;
+}
+.cover-link:hover{background:rgba(201,162,39,.24)}
+.cover-note{margin-top:26px;font-size:14.5px;color:#c8d4c6}
+.orn{display:block;margin:14px auto}
+
+/* ============ الفهرس ============ */
+.toc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:30px 34px 24px;
+  margin:40px 0 10px;
+  box-shadow:0 1px 2px rgba(60,50,20,.05);
+}
+.toc h2{
+  font-family:'Reem Kufi',sans-serif;
+  color:var(--green-900);
+  text-align:center;
+  margin:0 0 6px;
+  font-size:29px;
+}
+.toc ol{list-style:none;padding:0;margin:14px 0 0}
+.toc li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.toc .t-num{
+  background:var(--green-700);color:#fff;
+  min-width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:none;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc a:hover{color:var(--green-700)}
+.toc .dots{flex:1;border-bottom:2px dotted var(--gold-500);opacity:.55;transform:translateY(2px)}
+.toc ul.sub{list-style:none;margin:2px 0 6px;padding-right:44px}
+.toc ul.sub li{padding:2px 0}
+.toc ul.sub a{font-weight:400;color:var(--muted);font-size:17px}
+.toc ul.sub li::before{content:'—';color:var(--gold-700);margin-left:8px}
+
+/* ============ العناوين والأقسام ============ */
+section{margin:52px 0}
+.sec-head{
+  display:flex;align-items:center;gap:15px;
+  border-bottom:3px double var(--gold-500);
+  padding-bottom:10px;margin-bottom:20px;
+}
+.sec-num{
+  width:46px;height:46px;flex:none;border-radius:13px;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-size:23px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+h2{font-family:'Reem Kufi',sans-serif;color:var(--green-900);font-size:30px;margin:0}
+h3{
+  font-family:'Reem Kufi',sans-serif;color:var(--green-700);
+  font-size:23px;margin:34px 0 10px;
+}
+h3::before{
+  content:'';display:inline-block;width:11px;height:11px;
+  background:var(--gold-500);transform:rotate(45deg);
+  margin-left:10px;vertical-align:middle;
+}
+p{margin:0 0 14px}
+b,strong{color:var(--green-900)}
+.term{color:var(--gold-900);font-weight:700}
+.mark{color:var(--gold-900);font-weight:700}
+.ayq{color:var(--green-900);font-weight:700}
+.back-top{
+  display:block;text-align:left;
+  font-size:14.5px;color:var(--muted);
+  text-decoration:none;margin-top:18px;
+}
+.back-top:hover{color:var(--green-700)}
+
+/* ============ الصناديق ============ */
+.box{border-radius:12px;padding:18px 22px 15px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.tag{
+  display:inline-block;font-size:14px;font-weight:600;
+  padding:1px 15px;border-radius:99px;margin-bottom:9px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.matn{
+  background:linear-gradient(180deg,#fdf9ee,#f9f1da);
+  border:1.5px solid var(--gold-500);border-right-width:6px;
+}
+.matn .tag{background:var(--gold-700);color:#fff}
+.matn p{font-size:22px;font-weight:700;margin:0;color:#4a3b12;line-height:2.15}
+.matn p .src{display:block;font-size:15px;font-weight:400;color:var(--gold-900);margin-top:6px}
+.poem{margin:2px 0 0;text-align:center}
+.poem .ln{font-size:21px;font-weight:700;color:#4a3b12;line-height:2.35}
+.quran{background:linear-gradient(180deg,#eff6f1,#e8f1eb);border:1px solid #bcd8c6;border-right:5px solid var(--green-700)}
+.quran .tag{background:var(--green-700);color:#fff}
+.quran .ayah{font-size:23px;font-weight:700;color:var(--green-900);margin:0;line-height:2.1}
+.quran .ref{display:block;font-size:15px;color:var(--gold-900);margin-top:7px;font-weight:700}
+.note{background:#fff8e6;border:1.5px dashed var(--gold-500)}
+.note .tag{background:#fff;color:var(--gold-900);border:1px solid var(--gold-500)}
+.example{background:#fff;border:1px dashed #cbbf9d}
+.example .tag{background:#efe5c5;color:#6b5518}
+
+/* ============ أسئلة وأجوبة ============ */
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 20px 13px;margin:20px 0}
+.q{font-weight:700;color:var(--green-900)}
+.q .q-badge{background:var(--green-700)}
+.a{margin-top:9px;border-top:1px dashed var(--line);padding-top:10px}
+.a .q-badge{background:var(--gold-700)}
+.q-badge{
+  display:inline-block;color:#fff;font-size:13.5px;font-weight:600;
+  padding:1px 13px;border-radius:99px;margin-left:9px;
+  font-family:'Reem Kufi',sans-serif;vertical-align:middle;
+}
+
+/* ============ المخططات ============ */
+.diagram{
+  background:linear-gradient(180deg,#fffdf7,#faf7ef);
+  border:1px solid var(--line);border-radius:14px;
+  padding:22px 20px 16px;margin:26px 0;
+}
+.diagram figcaption,.diagram .dcap{
+  text-align:center;font-size:15.5px;color:var(--gold-900);
+  margin-top:14px;font-weight:700;
+}
+.tree-root{
+  max-width:420px;margin:0 auto;text-align:center;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;
+  padding:11px 20px;border-radius:12px;font-size:19px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.tree-root.gold{background:var(--gold-700)}
+.tree-stem{width:3px;height:26px;background:var(--gold-500);margin:0 auto}
+.tree-row{display:flex;gap:14px;position:relative;padding-top:26px}
+.tree-row.cols-2::before{right:25%;left:25%}
+.tree-row.cols-3::before{right:16.66%;left:16.66%}
+.tree-row.cols-4::before{right:12.5%;left:12.5%}
+.tree-row.cols-5::before{right:10%;left:10%}
+.tree-row::before{
+  content:'';position:absolute;top:0;height:3px;
+  background:var(--gold-500);
+}
+.node{
+  position:relative;flex:1;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;
+  padding:13px 13px 11px;text-align:center;
+}
+.node::before{
+  content:'';position:absolute;top:-26px;right:50%;
+  transform:translateX(50%);width:3px;height:26px;
+  background:var(--gold-500);
+}
+.node .n-title{font-family:'Reem Kufi',sans-serif;font-size:18.5px;color:var(--green-900);font-weight:600;margin-bottom:5px}
+.node .n-sub{font-size:16px;color:#54503f;line-height:1.95}
+.node .n-sub ul{margin:4px 0 0;padding-right:18px;text-align:right}
+.node.green{border-color:var(--green-600);background:#f3f9f5}
+.node.blue{border-color:var(--blue-700);background:#eff5fa}
+.node.maroon{border-color:var(--maroon-700);background:#faf1f3}
+.node.goldb{border-color:var(--gold-700);background:#fdf8e9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{
+  display:inline-block;background:var(--green-700);color:#fff;
+  border-radius:99px;padding:3px 18px;font-weight:700;font-size:17px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.chip.blue{background:var(--blue-700)}
+.chip.gold{background:var(--gold-700)}
+.chip.plain{background:#fff;color:var(--green-900);border:1.5px solid var(--green-600)}
+.flow-lane{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;margin-top:14px;
+}
+.flow-lane .fa{color:var(--gold-700);font-weight:700;font-size:20px}
+.flow-lane .lane-note{flex-basis:100%;font-size:16px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+@media (max-width:720px){
+  .tree-row{flex-direction:column;gap:26px}
+  .tree-row::before,.node::before{display:none}
+}
+
+/* ============ الجداول ============ */
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th{
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-weight:500;
+  padding:9px 12px;border:1px solid #10402c;font-size:16.5px;
+}
+td{border:1px solid var(--line);padding:8px 12px;background:#fff;vertical-align:top;line-height:1.9}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+
+/* ============ الخلاصة ============ */
+.summary-points{margin:0;padding-right:22px}
+.summary-points li{margin-bottom:10px}
+
+/* ============ الطباعة ============ */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{font-size:12.5pt;background:#fff}
+  .no-print{display:none!important}
+  .cover{min-height:auto;padding:90px 20px;page-break-after:always}
+  section{margin:26pt 0}
+  .box,.diagram,.qa,.table-wrap,figure{page-break-inside:avoid}
+  h2,h3{page-break-after:avoid}
+  a{color:inherit;text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ==================== الغلاف ==================== -->
+<header class="cover" id="cover">
+  <div class="cover-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="cover-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-series">سِلْسِلَة: حقيبة المشجرات والتمرينات على الآجرومية ونظمها</div>
+    <h1 class="cover-title">بابُ التَّوكيدِ</h1>
+    <div class="cover-sub">الدرس ٢١: التابعُ الثالثُ من التوابعِ — التوكيدُ اللفظيُّ والمعنويُّ، وألفاظُه، ونائباه «كلا» و«كلتا»</div>
+    <div class="cover-speaker"><span class="by">إلقاءُ وشرحُ</span> فضيلةِ الشيخِ الدكتورِ بشير الدماطي <span class="by">حفظه الله</span></div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-author">
+      شرحٌ وتدريباتٌ على متنِ <b>المقدّمةِ الآجروميّةِ</b><br>
+      لصاحبِها الإمامِ <b>محمدِ بنِ محمدِ بنِ داودَ الصنهاجيِّ</b> «ابنِ آجروم» النحويِّ <b>(٦٧٢ – ٧٢٣ هـ)</b><br>
+      ومنظومتِها للعلامةِ النحويِّ <b>محمدِ بنِ آبِّه الشنقيطيِّ</b>
+    </div>
+    <a class="cover-link" href="https://www.youtube.com/watch?v=qB6L8ylbpU8" target="_blank" rel="noopener">⬥ الدرس الأصلي على يوتيوب ⬥</a>
+    <div class="cover-note">تحريرٌ كتابيٌّ مُعادُ صياغتِه من التفريغ الصوتي للدرس — للمراجعة والاستعمال الدراسي</div>
+  </div>
+</header>
+
+<main class="page">
+
+<!-- ==================== الفهرس ==================== -->
+<nav class="toc" id="toc">
+  <h2>فهرسُ المحتويات</h2>
+  <svg class="orn" width="200" height="16" viewBox="0 0 200 16" aria-hidden="true">
+    <line x1="4" y1="8" x2="76" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+    <path d="M100 1 L107 8 L100 15 L93 8 Z" fill="none" stroke="#b08a2e" stroke-width="1.4"/>
+    <line x1="124" y1="8" x2="196" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+  </svg>
+  <ol>
+    <li><span class="t-num">١</span><a href="#s1">افتتاحيةُ الدرس</a><span class="dots"></span></li>
+    <li><span class="t-num">٢</span><a href="#s2">نصُّ المتنِ ونظمُ الشنقيطيِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٣</span><a href="#s3">نوعا التوكيدِ: اللفظيُّ والمعنويُّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٤</span><a href="#s4">ألفاظُ التوكيدِ المعنويِّ وإعرابُ أمثلةِ المتنِ والناظمِ</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s4a">إعرابُ أمثلةِ المتنِ</a></li>
+        <li><a href="#s4b">إعرابُ أمثلةِ الناظمِ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٥</span><a href="#s5">كلا وكلتا المضافتانِ إلى الضمير</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s5a">حين تُضافانِ إلى الضميرِ وتتبعانِ ما قبلَهما</a></li>
+        <li><a href="#s5b">حين لا تُضافانِ إلى الضميرِ — ﴿كلتا الجنتين آتت أكلها﴾</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٦</span><a href="#s6">تعدُّدُ التوكيدِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٧</span><a href="#s7">تمريناتٌ وتطبيقاتٌ</a><span class="dots"></span></li>
+    <li><span class="t-num">٨</span><a href="#s8">نحوُ القرآنِ: هل «دكًّا دكًّا» و«صفًّا صفًّا» توكيدٌ لفظيٌّ؟</a><span class="dots"></span></li>
+    <li><span class="t-num">٩</span><a href="#s9">خلاصةُ الدرس</a><span class="dots"></span></li>
+  </ol>
+</nav>
+
+<!-- ==================== ١: افتتاحية ==================== -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">١</span><h2>افتتاحيةُ الدرس</h2></div>
+
+  <p>بسمِ اللهِ الرحمنِ الرحيمِ، الحمدُ للهِ حمدًا كما ينبغي لجلالِهِ وكمالِهِ، وصلاتُهُ وسلامُهُ على النبيِّ المصطفى وآلِهِ، وبعدُ: فمرحبًا بكم جميعًا مع درسٍ جديدٍ من دروسِ متنِ الآجروميّةِ. ودرسُ اليومَ هو عن <b>التوكيدِ</b>، وهو <b>التابعُ الثالثُ من أنواعِ التوابعِ الأربعةِ</b>.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٢: المتن والنظم ==================== -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">٢</span><h2>نصُّ المتنِ ونظمُ الشنقيطيِّ</h2></div>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«التَّوكيدُ: تابِعٌ للمُؤكَّدِ في رَفعِهِ، ونَصبِهِ، وخَفضِهِ، وتعريفِهِ. ويكونُ بألفاظٍ معلومةٍ، وهي: النَّفْسُ، والعَيْنُ، وكُلٌّ، وأجْمَعُ، وتَوابعُ أجْمَعَ، وهي: أكْتَعُ، وأبْتَعُ، وأبْصَعُ. تقولُ: قامَ زيدٌ نفسُهُ، ورأيتُ القومَ كُلَّهُم، ومرَرْتُ بالقومِ أجمعينَ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>وأنشدَ الناظمُ العلامةُ محمدُ بنُ آبِّه الشنقيطيُّ بابَ التوكيدِ فقال:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">ويَتْبَعِ المُؤَكَّدَ التوكيدُ في … رفعٍ ونصبٍ ثمَّ خفضٍ فاعرفِ</div>
+      <div class="ln">كذاكَ في التَّعريفِ فاقفِ الأَثَرا … وهذِهِ ألفاظُهُ كما ترى</div>
+      <div class="ln">النفسُ والعينُ وكلٌّ أجْمَعُ … وما لأَجْمَعَ لديهم يُتْبَعُ</div>
+      <div class="ln">كجاءَ زيدٌ نفسُهُ يَصولُ … وإنَّ قَوْمِي كَلَّهُمْ عَدُولُ</div>
+      <div class="ln">ومرَّ ذا بالقَوْمِ أجْمَعِينا … فاحفَظْ مِثالًا حَسَنًا مُبينا</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٣: نوعا التوكيد ==================== -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">٣</span><h2>نوعا التوكيدِ: اللفظيُّ والمعنويُّ</h2></div>
+
+  <p>هنا نلاحظُ أنَّ ابنَ آجرومٍ ومعَه الناظمُ ذكروا <b>نوعًا واحدًا</b> من التوكيدِ وهو <b>التوكيدُ المعنويُّ</b>، ولكن هناك أيضًا توكيدٌ آخرُ هو <b>التوكيدُ اللفظيُّ</b>:</p>
+
+  <figure class="diagram">
+    <div class="cards">
+      <div class="node green"><div class="n-title">التوكيدُ اللفظيُّ</div><div class="n-sub">بتكريرِ اللفظِ وإعادتِه <b>بعينِه أو بمرادفِه</b><br>— للفعلِ: «جاءَ جاءَ محمدٌ»<br>— للاسمِ: «جاءَ محمدٌ محمدٌ»<br>— للحرفِ: «لا لا» في جوابِ سائلٍ<br>— بمرادفِ اللفظِ: «جاءَ حضرَ محمدٌ»</div></div>
+      <div class="node blue"><div class="n-title">التوكيدُ المعنويُّ</div><div class="n-sub">يأتي من بابِ <b>رفعِ احتمالِ التوهمِ في المتبوعِ</b><br>بألفاظٍ مخصوصةٍ: النفسُ والعينُ وكلٌّ وأجمعُ وتوابعُه<br>— «جاءَ محمدٌ نفسُه»: تأكيدُ أنَّ ذاتَ محمدٍ هي التي حضرتْ<br>— «حفظتُ القرآنَ كلَّه»: نفيُ توهمِ حفظِ بعضِه أو نصفِه</div></div>
+    </div>
+    <div class="dcap">شكل (١): التوكيدُ اللفظيُّ بتكرارِ اللفظِ أو مرادفِه، والمعنويُّ بألفاظٍ مخصوصةٍ — وهو الشائعُ السائرُ في الاستعمالِ العربيِّ</div>
+  </figure>
+
+  <p><b>التوكيدُ اللفظيُّ</b> يكونُ <b>بتكريرِ اللفظِ وإعادتِه</b> — يعني بعينِه أو بمرادفِه. فيمكنُ أن أكررَ اللفظَ إذا كان <b>اسمًا أو فعلًا أو حرفًا</b>:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li>لو قلتُ: <span class="mark">«جاءَ جاءَ محمدٌ»</span> — هذا توكيدٌ لفظيٌّ للفعلِ.</li>
+    <li>ولو قلتُ: <span class="mark">«جاءَ محمدٌ محمدٌ»</span> — هذا توكيدٌ لفظيٌّ للاسمِ.</li>
+    <li>وإن أردتُ أن أكررَ الحرفَ فأقولُ: <span class="mark">«لا لا»</span> — مثلًا في جوابِ سائلٍ: هل حضرَ محمدٌ؟ لا لا — أؤكدُ توكيدًا لفظيًّا.</li>
+    <li>ويمكنُ أن أؤكدَ توكيدًا لفظيًّا <b>بمرادفِ</b> اللفظِ لا باللفظِ ذاتِه: لو قلتُ مثلًا <span class="mark">«جاءَ حضرَ محمدٌ»</span> — هنا أكدتُ «جاءَ» توكيدًا لفظيًّا لكن بمرادفِهِ، لا باللفظِ نفسِه.</li>
+  </ul>
+
+  <p>أما <b>التوكيدُ المعنويُّ</b> فيأتي من بابِ رفعِ احتمالِ التوهمِ في المتبوعِ؛ فأقولُ مثلًا: <span class="mark">«جاءَ محمدٌ نفسُه»</span> — يعني أؤكدُ على أنَّ <b>ذاتَ محمدٍ</b> هي التي قد حضرتْ. وقولُ <span class="mark">«حفظتُ القرآنَ كلَّه»</span>: هنا أؤكدُ؛ لأنَّ حين أقولُ «حفظتُ القرآنَ» قد <b>يتوهمُ السامعُ</b> أنك قد حفظتَ شيئًا منه أو نصفَه أو إلى آخرِه، فتؤكدُ هذه الكليّةَ: أنك حفظتَ القرآنَ كلَّه — فهذا توكيدٌ معنويٌّ.</p>
+
+  <div class="box note"><span class="tag">ضابطُ النوعَينِ</span><p style="margin:0">فالتوكيدُ المعنويُّ يكونُ <b>بألفاظٍ مخصوصةٍ</b>، أما التوكيدُ اللفظيُّ فيكونُ <b>بتكرارِ اللفظِ المرادِ توكيدُه فقط، أو بتكرارِ مرادفِه</b>.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: نوعا التوكيدِ: اللفظيُّ والمعنويُّ -->
+<aside class="tq-wrap" data-tq-anchor="s3">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">نوعا التوكيدِ: اللفظيُّ والمعنويُّ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما الفرقُ بين التوكيدِ اللفظيِّ والتوكيدِ المعنويِّ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">اللفظيُّ تكرارُ اللفظِ بعينِه أو بمرادفِه، والمعنويُّ يأتي بألفاظٍ مخصوصةٍ لرفعِ احتمالِ التوهمِ في المتبوعِ</span>
+            <span class="tq-why">هذا ضابطُ الدرسِ: التوكيدُ اللفظيُّ «بتكريرِ اللفظِ وإعادتِه» بعينِه أو بمرادفِه، أما المعنويُّ فيأتي من بابِ رفعِ احتمالِ التوهمِ في المتبوعِ بألفاظٍ مخصوصةٍ: النفسِ والعينِ وكلٍّ وأجمعَ وتوابعِه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اللفظيُّ يختصُّ بالأسماءِ، والمعنويُّ يختصُّ بالأفعالِ</span>
+            <span class="tq-why">التوكيدُ اللفظيُّ يعمُّ الاسمَ والفعلَ والحرفَ جميعًا؛ فمن شواهدِ الدرسِ: «جاءَ جاءَ محمدٌ» للفعلِ، و«جاءَ محمدٌ محمدٌ» للاسمِ، و«لا لا» للحرفِ في جوابِ سائلٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اللفظيُّ يأتي بألفاظٍ مخصوصةٍ، والمعنويُّ يكونُ بتكرارِ اللفظِ</span>
+            <span class="tq-why">هذا قلبٌ للضابطِ؛ فالألفاظُ المخصوصةُ (النفسُ والعينُ وكلٌّ وأجمعُ وتوابعُه) طريقُ المعنويِّ، والتكرارُ وحدَه طريقُ اللفظيِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا فرقَ بينهما في الأسلوبِ، وإنما يفترقانِ في الإعرابِ: فاللفظيُّ مرفوعٌ دائمًا والمعنويُّ منصوبٌ دائمًا</span>
+            <span class="tq-why">النوعانِ جميعًا تابعانِ للمؤكدِ في رفعِه ونصبِه وجرِّه؛ فالتفريقُ بينهما في طريقةِ التوكيدِ — تكرارًا كانَ أم بألفاظٍ مخصوصةٍ — لا في الإعرابِ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>لماذا كانَ قولُنا «حفظتُ القرآنَ كلَّه» من التوكيدِ المعنويِّ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ السامعَ قد يتوهمُ من «حفظتُ القرآنَ» أنك حفظتَ بعضَه أو نصفَه، فجيءَ بـ«كلَّه» لرفعِ هذا التوهمِ</span>
+            <span class="tq-why">نصَّ الدرسُ على أنَّ المعنويَّ يأتي من بابِ رفعِ احتمالِ التوهمِ في المتبوعِ، وضربَ بهذا المثالِ نفسِه: فقد يتوهمُ السامعُ أنك حفظتَ شيئًا منه أو نصفَه، فتؤكدُ هذه الكليّةَ بقولِك «حفظتُ القرآنَ كلَّه».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «كلَّه» تكرارٌ للفظِ «القرآنَ» بعينِه فكانَ اللفظُ مكررًا</span>
+            <span class="tq-why">لا تكرارَ هنا؛ فـ«كل» لفظٌ مغايرٌ للفظِ المؤكدِ لا إعادةٌ له، ولو كانتْ إعادةً للفظِ بعينِه لكانَ توكيدًا لفظيًّا لا معنويًّا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «كلَّه» مفعولٌ به ثانٍ للفعلِ «حفظتُ»</span>
+            <span class="tq-why">المفعولُ به هو «القرآنَ» وحده، و«كلَّه» تابعٌ له توكيدًا منصوبٌ لمثلِه؛ فليس في الجملةِ مفعولٌ ثانٍ مستقلٌّ أصلًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «كلَّه» نعتٌ للقرآنِ يبيِّنُ قدرَه ومقدارَه</span>
+            <span class="tq-why">النعتُ يُجاءُ به لبيانِ صفةٍ في المنعوتِ، و«كل» هنا لم يجئْ للوصفِ بل لتقوية الكلامِ ودفعِ توهمِ النقصِ، فوجهُه التوكيدُ كما حقَّقَ الدرسُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٤: ألفاظ التوكيد المعنوي ==================== -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">٤</span><h2>ألفاظُ التوكيدِ المعنويِّ وإعرابُ أمثلةِ المتنِ والناظمِ</h2></div>
+
+  <p>بالنسبةِ لما ذكرَه ابنُ آجرومٍ في التوكيدِ المعنويِّ: الألفاظُ التي ذكرَها للتوكيدِ المعنويِّ هي <span class="mark">النفسُ، والعينُ، وكلٌّ، وأجمعُ</span>، ثم قال: «وتوابعُ أجمعَ» وهي <span class="mark">أكتعُ، وأبتعُ، وأبصعُ</span>.</p>
+
+  <figure class="diagram">
+    <div class="tree-root gold">ألفاظُ التوكيدِ المعنويِّ</div>
+    <div class="tree-stem"></div>
+    <div class="tree-row cols-4">
+      <div class="node green"><div class="n-title">النفسُ والعينُ</div><div class="n-sub">توكيدُ <b>الذاتِ</b><br>«قامَ زيدٌ نفسُه»<br>«سلَّمتُ على العالمِ عينِه»</div></div>
+      <div class="node blue"><div class="n-title">كلٌّ</div><div class="n-sub">للشمولِ<br>«رأيتُ القومَ كلَّهم»<br>«حفظتُ القرآنَ كلَّه»</div></div>
+      <div class="node maroon"><div class="n-title">أجمعُ وتوابعُه</div><div class="n-sub">تأتي بعدَ «كل»<br>توابعُه: أكتعُ وأبتعُ وأبصعُ<br>«جاءَ القومُ كلُّهم أجمعونَ»</div></div>
+      <div class="node goldb"><div class="n-title">كلا وكلتا</div><div class="n-sub">لم يذكرهما ابنُ آجرومٍ<br>بشرطَينِ: <b>الإضافةُ إلى الضميرِ</b> و<b>التبعيةُ</b> للمثنَّى<br>«حضرَ الطالبانِ كلاهما»</div></div>
+    </div>
+    <figcaption>شكل (٢): ألفاظُ التوكيدِ المعنويِّ — والتوكيدُ تابعٌ للمؤكدِ في الإعرابِ (رفعًا ونصبًا وخفضًا) وفي التعريفِ</figcaption>
+  </figure>
+
+  <h3 id="s4a">إعرابُ أمثلةِ المتنِ</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«قامَ زيدٌ نفسُه»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>قامَ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ. <b>زيدٌ</b>: الفاعلُ، مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>نفسُه</b>: توكيدٌ معنويٌّ لزيدٍ، وهو طبعًا <b>مرفوعٌ</b> لأنَّ التوكيدَ تابعٌ كما قلنا للمتبوعِ، فيكونُ كمثلِه في الإعرابِ: في الرفعِ والنصبِ والخفضِ — وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>والهاءُ</b> فيه: ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه، وهو <b>عائدٌ على المؤكدِ</b> «زيدٍ».</div>
+  </div>
+
+  <div class="box note"><span class="tag">إضافةُ التعريفِ</span><p style="margin:0">أضافَ ابنُ آجرومٍ <b>التعريفَ</b> أيضًا: لا بدَّ أن يكونَ التوكيدُ مثلَ المؤكدِ في التعريفِ — <b>لا يُؤكَّدُ إلا المعرفةُ</b> بالنسبةِ للتوكيدِ المعنويِّ: نؤكدُ المعرفةَ بالتوكيدِ المعنويِّ. <b>والتوكيدُ ذاتُه لا يكونُ إلا معرفةً</b>؛ لأنه سيكونُ مضافًا إلى الضميرِ العائدِ على المؤكدِ — فمثلُ «نفسِه» هنا: القومُ والقرآنُ معرفةٌ (المؤكدُ)، و«كلُّهم» و«نفسُه» التوكيدُ أيضًا أتتْ معرفةً.</p></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«رأيتُ القومَ كلَّهم»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>رأيتُ</b>: فعلٌ ماضٍ مبنيٌّ على السكونِ أو على الفتحِ المقدَّرِ، والتاءُ (تاءُ الفاعلِ) ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>القومَ</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>كلُّهم</b>: هي طبعًا <b>توكيدٌ معنويٌّ للقومِ</b>، وهو هنا منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه؛ لأنه مؤكدٌ — والمؤكدُ (القومَ) منصوبٌ فيكونُ كمثلِه منصوبًا. <b>والضميرُ</b> في «كلِّهم» ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه. وكما نرى: «القومُ» معرفةٌ وهي المؤكدُ، و«كلُّهم» التوكيدُ أيضًا أتتْ معرفةً.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«مرَرْتُ بالقومِ أجمعينَ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>مرَرْتُ</b>: فعلٌ ماضٍ مبنيٌّ على السكونِ أو على الفتحِ المقدَّرِ، والتاءُ ضميرٌ متصلٌ في محلِّ رفعٍ فاعلٌ. <b>الباءُ</b>: حرفُ جرٍّ مبنيٌّ على الكسرِ لا محلَّ له من الإعرابِ. <b>القومِ</b>: اسمٌ مجرورٌ بالباءِ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه. <b>أجمعينَ</b>: توكيدٌ معنويٌّ للقومِ، وهو طبعًا هنا <b>مجرورٌ وعلامةُ جرِّه الياءُ</b>؛ لأنه ملحقٌ بجمعِ المذكرِ السالمِ.<br>
+    <b>وهنا أيضًا</b>: يجوزُ في «أجمعينَ» أن تكونَ <b>منصوبةً على الحاليّةِ</b> — يجوزُ أن تُعرَبَ حالًا منصوبةً وعلامةُ نصبِها الياءُ.</div>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: إعرابُ أمثلةِ المتنِ -->
+<aside class="tq-wrap" data-tq-anchor="s4a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">إعرابُ أمثلةِ المتنِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أعرِبْ «أجمعينَ» في: «مرَرْتُ بالقومِ أجمعينَ».</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">توكيدٌ معنويٌّ مجرورٌ وعلامةُ جرِّه الياءُ لأنه ملحقٌ بجمعِ المذكرِ السالمِ</span>
+            <span class="tq-why">«القومِ» اسمٌ مجرورٌ بالباءِ، والتوكيدُ تابعٌ للمؤكدِ فيجرُّ مثلَه؛ و«أجمعينَ» ملحقةٌ بجمعِ المذكرِ السالمِ فتُجرُّ بالياءِ، كما حقَّقَه الشيخُ في إعرابِ المتنِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">توكيدٌ معنويٌّ مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه</span>
+            <span class="tq-why">الكسرةُ علامةُ جرِّ الاسمِ المفردِ، و«أجمعينَ» ملحقٌ بجمعِ المذكرِ السالمِ، فعلامةُ جرِّه الياءُ لا الكسرةُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلٌ من «القومِ» مجرورٌ وعلامةُ جرِّه الياءُ</span>
+            <span class="tq-why">«أجمعينَ» لم تجئِ للاستبدالِ حتى تكونَ بدلًا يُقصدُ بالذاتِ ويُستغنى به عن المبدلِ منه، بل جاءتْ لتقوية المؤكدِ، فوجهُها التوكيدُ المعنويُّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">حالٌ منصوبةٌ وعلامةُ نصبِها الياءُ، ولا يجوزُ فيها غيرُ ذلك</span>
+            <span class="tq-why">صحيحٌ أنَّ الدرسَ أجازَ إعرابَها حالًا منصوبةً على الحاليّةِ، لكنه ذكرَ ذلك وجهًا ثانيًا جائزًا، والأصلُ فيها التوكيدُ المجرورُ تبعًا للمؤكدِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s4b">إعرابُ أمثلةِ الناظمِ</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«جاءَ زيدٌ نفسُهُ يَصولُ»</span> — مثالُ الناظمِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«جاءَ زيدٌ نفسُه» — هذا الإعرابُ تقريبًا الذي قلناه: «نفسُه» توكيدٌ معنويٌّ لزيدٍ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ، والهاءُ ضميرٌ متصلٌ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«إنَّ قَوْمِي كَلَّهُمْ عَدُولُ»</span> — مثالُ الناظمِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>إنَّ</b>: ناسخةٌ ناصبةٌ — حرفُ توكيدٍ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>قومي</b>: اسمُ إنَّ منصوبٌ وعلامةُ نصبِه <b>الفتحةُ المقدَّرةُ للمناسبةِ</b>؛ لأنَّ الكلمةَ بعدها ياءُ متكلمٍ، و<b>ياءُ المتكلمِ</b>: ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه. <b>كلُّهم</b>: هي توكيدٌ (معنويٌّ) لـ«قومٍ» <b>منصوبٌ</b> لأنَّ «قومي» منصوبةٌ، وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، و<b>هم</b> في «كلِّهم» ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه. <b>عدولٌ</b>: خبرُ إنَّ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>فالتوكيدُ</b> هنا هو «كلُّ» في قولِه: «إنَّ قومي كلَّهم».</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«ومرَّ ذا بالقَوْمِ أجْمَعِينا»</span> — مثالُ الناظمِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>مرَّ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ. <b>ذا</b>: اسمُ إشارةٍ مبنيٌّ على السكونِ في محلِّ رفعٍ فاعلٌ. <b>الباءُ</b>: حرفُ جرٍّ مبنيٌّ على الكسرِ لا محلَّ له من الإعرابِ. <b>القومِ</b>: اسمٌ مجرورٌ بالباءِ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه. <b>أجمعينَ</b> (أجمعينا في الشطرِ): توكيدٌ معنويٌّ للقومِ <b>مجرورٌ وعلامةُ جرِّه الياءُ</b> لأنه ملحقٌ بجمعِ المذكرِ السالمِ — مع أخذِنا في الاعتبارِ أنه <b>يمكنُ أن تُعرَبَ إعرابًا آخرَ: حالًا منصوبةً وعلامةُ نصبِها الياءُ</b> لأنها جمعُ مذكرٍ سالمٍ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: ألفاظُ التوكيدِ المعنويِّ وإعرابُ أمثلةِ المتنِ والناظمِ -->
+<aside class="tq-wrap" data-tq-anchor="s4">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">ألفاظُ التوكيدِ المعنويِّ وإعرابُ أمثلةِ المتنِ والناظمِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ الألفاظِ الآتيةِ لم يذكرْه ابنُ آجرومٍ في المتنِ من ألفاظِ التوكيدِ المعنويِّ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">كلتا</span>
+            <span class="tq-why">ذكرَ المتنُ: النفسَ والعينَ وكلًّا وأجمعَ وتوابعَ أجمعَ (أكتعَ وأبتعَ وأبصعَ)، أما «كلا» و«كلتا» فلم يذكرْهما ابنُ آجرومٍ ولا الناظمُ، وإنما أضافَهما الشيخُ بشرطَيهما: الإضافةِ إلى الضميرِ والتبعيةِ لما قبلَهما.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">العينُ</span>
+            <span class="tq-why">«العينُ» منصوصةٌ في المتنِ من ألفاظِ التوكيدِ المعنويِّ، ومثالُها في الدرسِ «سلَّمتُ على العالمِ عينِه».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أبصعُ</span>
+            <span class="tq-why">«أبصعُ» من توابعِ أجمعَ التي ساقَها المتنُ: «وتوابعُ أجمعَ، وهي: أكتعُ، وأبتعُ، وأبصعُ».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أجمعُ</span>
+            <span class="tq-why">«أجمعُ» أصلٌ من ألفاظِ التوكيدِ المعنويِّ في المتنِ، وتوابعُه الثلاثةُ تتبعُه في بابِه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٥: كلا وكلتا ==================== -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">٥</span><h2>كلا وكلتا المضافتانِ إلى الضمير</h2></div>
+
+  <p>نلاحظُ هنا أنَّ ابنَ آجرومٍ — وتبِعَه في ذلك الناظمُ — لم يذكرا بعضَ المؤكداتِ الأُخرى توكيدًا معنويًّا، مثلَ <span class="term">كلا</span> و<span class="term">كلتا</span> إذا أُضيفتا إلى الضميرِ؛ <b>يشترطُ فيهما أن تُضافا إلى الضميرِ وتكونا تابعتينِ لما قبلَهما</b>.</p>
+
+  <h3 id="s5a">حين تُضافانِ إلى الضميرِ وتتبعانِ ما قبلَهما</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«حضرَ الطالبانِ كِلاهُما»</span> — للمذكرِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الطالبانِ</b>: فاعلٌ للفعلِ «حضرَ»، وهو مرفوعٌ طبعًا وعلامةُ رفعِه <b>الألفُ</b> لأنه مثنَّى. <b>والملاحظُ</b> أنَّ «كلا» و«كلتا» — إذا أردنا أن نجعلَها مؤكِّدةً — هي طبعًا <b>لا تكونُ إلا للمثنَّى</b>، ولا بدَّ أن تُضافا إلى الضميرِ وتأتيَا تابعتينِ لما قبلَهما. فهنا: <b>كِلاهُما</b> توكيدٌ معنويٌّ للطالبَينِ (الطالبانِ)، وهي طبعًا <b>مرفوعةٌ</b> لأنَّ الطالبَينِ مرفوعةٌ، وعلامةُ رفعِها <b>الألفُ لأنها ملحقةٌ بالمثنَّى</b> — يعني «كلا» و«كلتا» تُلحقانِ بالمثنَّى إذا أُضيفتا إلى الضميرِ وأصبحتا توكيدًا على هذا النحوِ. <b>و«هما»</b> في «كِلاهُما» ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«رأيتُ الطالبَينِ كِلَيهِما»</span> و<span class="mark">«مرَرْتُ بالطالبَينِ كِلَيهِما»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>في «رأيتُ الطالبَينِ كِلَيهِما»: <b>الطالبَينِ</b> مفعولٌ به منصوبٌ وعلامةُ نصبِه <b>الياءُ</b> لأنه مثنَّى، و<b>كِلَيهِما</b> توكيدٌ معنويٌّ للطالبَينِ <b>منصوبٌ</b> وعلامةُ نصبِه الياءُ أيضًا لأنه ملحقٌ بالمثنَّى، والضميرُ فيه (هما) في محلِّ جرٍّ مضافٌ إليه.<br>
+    وفي «مرَرْتُ بالطالبَينِ كِلَيهِما»: <b>الطالبَينِ</b> طبعًا اسمٌ مجرورٌ بالباءِ وعلامةُ جرِّه الياءُ لأنه مثنَّى، و<b>كِلَيهِما</b> توكيدٌ معنويٌّ للطالبَينِ <b>مجرورٌ</b> وعلامةُ جرِّه الياءُ لأنه ملحقٌ بالمثنَّى، والضميرُ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>وهذا أيضًا ينعكسُ على المؤنثِ: أعرِبْ: <span class="mark">«حضرَتِ الطالبتانِ كِلتاهُما»</span> و<span class="mark">«رأيتُ الطالبتَينِ كِلتَيهِما»</span> و<span class="mark">«مرَرْتُ بالطالبتَينِ كِلتَيهِما»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>نحن عندنا «كلا» للمذكرِ و«كلتا» للمؤنثِ إذا أضيفتا إلى الضميرِ: <b>حضرَتِ الطالبتانِ كِلتاهُما</b>: «كلتاهُما» نفسُ الإعرابِ أيضًا — هي ملحقةٌ بالمثنَّى فتكونُ توكيدًا معنويًّا للطالبتَينِ التي هي فاعلٌ مرفوعٌ، فتكونُ «كلتاهُما» توكيدًا معنويًّا <b>مرفوعًا</b> وعلامةُ رفعِه الألفُ لأنه ملحقٌ بالمثنَّى، والضميرُ في محلِّ جرٍّ مضافٌ إليه.<br>
+    وكذلك: <b>رأيتُ الطالبتَينِ كِلتَيهِما</b> — «كلتيهما» هنا توكيدٌ معنويٌّ للطالبتَينِ <b>منصوبٌ</b> وعلامةُ نصبِه الياءُ لأنه ملحقٌ بالمثنَّى، والضميرُ في محلِّ جرٍّ مضافٌ إليه. <b>ومرَرْتُ بالطالبتَينِ كِلتَيهِما</b> — فكذلكِ أيضًا: «كلتيهما» توكيدٌ معنويٌّ للطالبتَينِ المجرورةِ بالباءِ، وهي من ثَمَّ تكونُ <b>مجرورةً</b> وعلامةُ جرِّها الياءُ لأنها ملحقةٌ بالمثنَّى، على هذا النحوِ.</div>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: حين تُضافانِ إلى الضميرِ وتتبعانِ ما قبلَهما -->
+<aside class="tq-wrap" data-tq-anchor="s5a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">حين تُضافانِ إلى الضميرِ وتتبعانِ ما قبلَهما · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أعرِبْ «كِلاهُما» في: «حضرَ الطالبانِ كِلاهُما».</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">توكيدٌ معنويٌّ مرفوعٌ وعلامةُ رفعِه الألفُ لأنه ملحقٌ بالمثنَّى، و«هما» ضميرٌ متصلٌ في محلِّ جرٍّ مضافٌ إليه</span>
+            <span class="tq-why">كلا وكلتا لا تكونانِ توكيدًا إلا للمثنَّى، بشرطِ إضافتِهما إلى الضميرِ وتبعيتِهما لما قبلَهما؛ فهنا «كِلاهُما» توكيدٌ للطالبَينِ المرفوعِ، ملحقٌ بالمثنَّى فيُرفعُ بالألفِ، و«هما» في محلِّ جرٍّ مضافٌ إليه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">مبتدأٌ مرفوعٌ وعلامةُ رفعِه الضمةُ المقدَّرةُ على الألفِ للتعذُّرِ</span>
+            <span class="tq-why">هذا إعرابُ «كلا» حين لا تُضافُ إلى الضميرِ، نحوُ «كِلا الطالبَينِ ناجحٌ»؛ أما وقد أُضيفتْ هنا إلى الضميرِ وتبِعَتِ المثنَّى فهي توكيدٌ تابعٌ للمؤكدِ لا مبتدأٌ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">توكيدٌ معنويٌّ مرفوعٌ وعلامةُ رفعِه الواوُ لأنه ملحقٌ بجمعِ المذكرِ السالمِ</span>
+            <span class="tq-why">«كلا» و«كلتا» تلحقانِ بالمثنَّى لا بجمعِ المذكرِ السالمِ؛ فالالتحاقُ بجمعِ المذكرِ السالمِ شأنُ «أجمعينَ»، وعلامةُ رفعِ «كِلاهُما» الألفُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلٌ من «الطالبانِ» مرفوعٌ وعلامةُ رفعِه الألفُ</span>
+            <span class="tq-why">«كِلاهُما» لم تجئِ لتُقصدَ بالذاتِ ويُستغنى بها عن المؤكدِ كما يقعُ في البدلِ، بل جاءتْ لتقوية دلالةِ المؤكدِ على شمولِ المثنَّى، فوجهُها التوكيدُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s5b">حين لا تُضافانِ إلى الضميرِ — ﴿كلتا الجنتين آتت أكلها﴾</h3>
+
+  <div class="box note"><span class="tag">تنبيهٌ مهمٌّ</span><p style="margin:0">يجبُ أن ننبِّهَ هنا إلى أنَّ <b>«كلا» و«كلتا» إذا لم تُضفْ إحداهما إلى الضميرِ فإنها تُعرَبانِ إعرابَ الاسمِ المقصورِ ولا يصحُّ أن تكونَ توكيدًا</b>. أقولُ مثلًا: <span class="mark">«كِلا الطالبَينِ ناجحٌ»</span> — فـ«كلا» هنا هي <b>مبتدأٌ مرفوعٌ وعلامةُ رفعِه الضمةُ المقدَّرةُ على الألفِ للتعذُّرِ</b>؛ يعني هنا تُعامَلُ معاملةَ الاسمِ المقصورِ الذي آخرُه ألفٌ وتُقدَّرُ عليها العلامةُ الأصليّةُ للتعذُّرِ — إعرابُها تقديريٌّ بالعلامةِ الأصليّةِ. <b>والطالبَينِ</b> مضافٌ إليه مجرورٌ وعلامةُ جرِّه الياءُ لأنه مثنَّى — وهي طبعًا تُضافُ إلى المثنَّى دائمًا لأنها تدلُّ على المثنَّى — <b>وناجحٌ</b> هي الخبرُ لـ«كلا» مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه.</p></div>
+
+  <p>وبالنسبةِ للمؤنثِ عندنا قولُه تعالى:</p>
+
+  <div class="box quran">
+    <span class="tag">آيةٌ كريمةٌ</span>
+    <p class="ayah">﴿كِلْتَا الْجَنَّتَيْنِ آتَتْ أُكُلَهَا وَلَمْ تَظْلِمْ مِنْهُ شَيْئًا﴾<span class="ref">سورةُ الكهفِ: ٣٣</span></p>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أعرِبْ: <span class="mark">﴿كِلْتَا الْجَنَّتَيْنِ آتَتْ أُكُلَهَا﴾</span> [الكهف: ٣٣] — وماذا يجوزُ في إفرادِ الفعلِ وتثنيتِه؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>كلتا</b>: مبتدأٌ مرفوعٌ وعلامةُ رفعِه الضمةُ المقدَّرةُ على الألفِ للتعذُّرِ (لم تُضفْ إلى ضميرٍ بل إلى الظاهرِ «الجنتَينِ»). <b>الجنتَينِ</b>: مضافٌ إليه مجرورٌ وعلامةُ جرِّه الياءُ لأنه مثنَّى (هي طبعًا هنا مثنَّى حقيقيٌّ). <b>آتتْ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ، والتاءُ بعدَه <b>تاءُ التأنيثِ</b>: حرفٌ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ، <b>والفاعلُ ضميرٌ مستترٌ تقديرُه «هي»</b> يعودُ على «كلتا» المضمنةِ معنى الجنتَينِ. <b>أُكُلَها</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، والهاءُ فيه ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه.<br>
+    <b>وطبعًا يجوزُ في الخبرِ هنا</b> — في غيرِ القرآنِ — أن يُقالَ <b>بالتثنيةِ</b> باعتبارِ معنى «كلتا» (لأنها بمعنى الجنتَينِ)، <b>وبالإفرادِ</b> باعتبارِ لفظِ «كلتا»؛ يعني يجوزُ في غيرِ القرآنِ أن نقولَ: «كلتا الجنتَينِ آتتا أُكُلَهما». ولكنَّ القرآنَ استعملَها <b>بالإفرادِ</b> فنقدِّرُ الفاعلَ مفردًا.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: حين لا تُضافانِ إلى الضميرِ — ﴿كلتا الجنتين آتت أكلها﴾ -->
+<aside class="tq-wrap" data-tq-anchor="s5b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">حين لا تُضافانِ إلى الضميرِ — ﴿كلتا الجنتين آتت أكلها﴾ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما حكمُ «كلا» و«كلتا» إذا لم تُضَفْ إحداهما إلى الضميرِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">تُعرَبانِ إعرابَ الاسمِ المقصورِ، ولا يصحُّ أن تكونَا توكيدًا</span>
+            <span class="tq-why">هذا نصُّ تنبيهِ الدرسِ؛ ففي قولِك «كِلا الطالبَينِ ناجحٌ» تكونُ «كلا» مبتدأً مرفوعًا وعلامةُ رفعِه الضمةُ المقدَّرةُ على الألفِ للتعذُّرِ، فليستْ توكيدًا لأنها لم تُضَفْ إلى ضميرٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تكونانِ توكيدًا معنويًّا كحالِ إضافتِهما إلى الضميرِ سواءً</span>
+            <span class="tq-why">التوكيدُ بهما مشروطٌ بالإضافةِ إلى الضميرِ والتبعيةِ لما قبلَهما؛ فإذا أُضيفتا إلى الظاهرِ زالَ الشرطُ وزالَ الحكمُ، وصارتِ الكلمةُ بمعاملةِ الاسمِ المقصورِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تكونانِ نعتًا للاسمِ المضافِ إليه بعدَهما</span>
+            <span class="tq-why">المضافُ إليه بعدَهما — كالطالبَينِ والجنتَينِ — مجرورٌ بإضافةٍ إليهما، وهما في أنفسِهما أصلٌ معربٌ إعرابَ المقصورِ، لم تجيئا نعتًا لما بعدَهما.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا موضعَ لهما من الإعرابِ لأنهما حرفانِ لا اسمانِ</span>
+            <span class="tq-why">«كلا» و«كلتا» اسمانِ ملازمانِ للألفِ لا حرفانِ؛ ولهما موضعٌ من الإعرابِ وعلامتُهما مقدَّرةٌ على الألفِ للتعذُّرِ كما في الاسمِ المقصورِ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>في قولِه تعالى ﴿كِلْتَا الْجَنَّتَيْنِ آتَتْ أُكُلَهَا﴾ [الكهف: ٣٣]: لماذا أُفردَ الفعلُ «آتتْ»؟ وماذا يجوزُ في غيرِ القرآنِ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أُفردَ الفعلُ باعتبارِ لفظِ «كلتا»، ويجوزُ في غيرِ القرآنِ التثنيةُ باعتبارِ معناها: «آتتا أُكُلَهما»</span>
+            <span class="tq-why">«كلتا» في الآيةِ مضافةٌ إلى الظاهرِ «الجنتَينِ» لا إلى ضميرٍ، فأُفردَ الفعلُ مراعاةً للفظِها، والفاعلُ ضميرٌ مستترٌ تقديرُه «هي» يعودُ على «كلتا» المضمنةِ معنى الجنتَينِ؛ وفي غيرِ القرآنِ تجوزُ التثنيةُ باعتبارِ المعنى، كما نصَّ الدرسُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أُفردَ الفعلُ وجوبًا في القرآنِ وفي كلامِ العربِ، ولا تجوزُ التثنيةُ بحالٍ</span>
+            <span class="tq-why">التثنيةُ جائزةٌ في غيرِ القرآنِ لأنَّ «كلتا» بمعنى الجنتَينِ؛ والذي اقتضى الإفرادَ في الآيةِ ورودُه بها، لا امتناعُ التثنيةِ في نفسِها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أُفردَ الفعلُ لأنَّ «كلتا» في الآيةِ مضافةٌ إلى ضميرٍ عائدٍ على الجنتَينِ</span>
+            <span class="tq-why">«كلتا» مضافةٌ إلى الظاهرِ «الجنتَينِ» لا إلى ضميرٍ؛ ولذلك أُعربتْ إعرابَ الاسمِ المقصورِ مبتدأً بضمةٍ مقدَّرةٍ على الألفِ للتعذُّرِ، ولو أُضيفتْ إلى ضميرٍ لصحتْ توكيدًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أُفردَ الفعلُ لأنَّ «آتتْ» من الأفعالِ الناقصةِ التي يرفعُ فيها الاسمُ ويُنصَبُ الخبرُ</span>
+            <span class="tq-why">«آتتْ» فعلٌ ماضٍ تامٌّ، فاعلُه ضميرٌ مستترٌ تقديرُه «هي»، و«أُكُلَها» مفعولٌ به منصوبٌ؛ فالإفرادُ مراعاةٌ للفظِ «كلتا»، لا لنقصٍ في الفعلِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٦: تعدد التوكيد ==================== -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">٦</span><h2>تعدُّدُ التوكيدِ</h2></div>
+
+  <div class="box quran">
+    <span class="tag">آيةٌ كريمةٌ</span>
+    <p class="ayah">﴿فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ﴾<span class="ref">سورةُ الحجرِ: ٣٠ وسورةُ صٍّ: ٧٣</span></p>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>إذا تاملنا قولَه تعالى: <span class="ayq">﴿فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ﴾</span> [الحجر: ٣٠، وص: ٧٣] — ماذا نلاحظ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا عندنا هنا <b>مؤكِّدانِ</b>: «كلُّهم» و«أجمعونَ». ويجوزُ هذا: إذا أردنا <b>زيادةَ التوكيدِ</b> — أردنا هذه الزيادةَ — فيجوزُ أن نعدِّدَ التوكيدَ أو المؤكِّدِ. <b>الملائكةُ</b>: هي الفاعلُ وهي مرفوعةٌ. <b>كلُّهم</b>: توكيدٌ معنويٌّ للملائكةِ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، و<b>هم</b> في «كلِّهم» ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه. <b>أجمعونَ</b>: هي توكيدٌ معنويٌّ أيضًا للملائكةِ مرفوعٌ وعلامةُ رفعِه <b>الواوُ</b> لأنه ملحقٌ بجمعِ المذكرِ السالمِ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تعدُّدُ التوكيدِ -->
+<aside class="tq-wrap" data-tq-anchor="s6">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تعدُّدُ التوكيدِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ماذا نلاحظُ في قولِه تعالى ﴿فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ﴾ [الحجر: ٣٠، وص: ٧٣] من جهةِ التوكيدِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">تعدُّدَ المؤكِّدِ: «كلُّهم» و«أجمعونَ» توكيدانِ معنويانِ للملائكةِ، ويجوزُ ذلك إذا أُريدتْ زيادةُ التوكيدِ</span>
+            <span class="tq-why">الدرسُ نصَّ على أنَّ في الآيةِ مؤكِّدَينِ وأنَّ تعدُّدَ التوكيدِ جائزٌ لزيادةِ التوكيدِ؛ فالملائكةُ فاعلٌ مرفوعٌ، وكلُّهم توكيدٌ مرفوعٌ بالضمةِ، وأجمعونَ توكيدٌ مرفوعٌ بالواوِ لأنه ملحقٌ بجمعِ المذكرِ السالمِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تعدُّدُ التوكيدِ ممتنعٌ، فأحدُ اللفظينِ نعتٌ والآخرُ توكيدٌ</span>
+            <span class="tq-why">لم يمنعِ الدرسُ تعدُّدَ التوكيدِ بل جوَّزَه لزيادةِ التوكيدِ، وجعلَ اللفظينِ جميعًا توكيدَينِ معنويَّينِ للملائكةِ، ولم يجعلْ أحدَهما نعتًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«كلُّهم» توكيدٌ و«أجمعونَ» بدلٌ من «الملائكةِ»</span>
+            <span class="tq-why">الملائكةُ فاعلٌ مرفوعٌ وقد أُكِّدتْ مرتينِ؛ فأجمعونَ توكيدٌ معنويٌّ ثانٍ لا بدلٌ، إذ لم تجئِ للاستبدالِ بل لتقوية المؤكدِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«أجمعونَ» توكيدٌ منصوبٌ وعلامةُ نصبِه الياءُ لأنه ملحقٌ بجمعِ المذكرِ السالمِ</span>
+            <span class="tq-why">«أجمعونَ» تابعةٌ للمرفوعِ «الملائكةُ» فتكونُ مرفوعةً وعلامةُ رفعِها الواوُ؛ والياءُ في الملحقِ بجمعِ المذكرِ السالمِ علامةُ نصبٍ وجرٍّ لا علامةُ رفعٍ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٧: تمرينات ==================== -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">٧</span><h2>تمريناتٌ وتطبيقاتٌ</h2></div>
+
+  <p>نريدُ الآن أن نطبِّقَ على التوكيدِ:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«رأيتُ زيدًا …»</span> — <b>نفسَهُ أم نفسُهُ؟</b></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«نفسَه»</b>؛ لأنَّ «زيدًا» منصوبةٌ والتوكيدُ تابعٌ فيكونُ منصوبًا كمثلِها: «رأيتُ زيدًا نفسَه».</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«سلَّمتُ على العالمِ …»</span> — <b>عينِهِ أم عينَهُ؟</b></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«عينِه»</b>؛ لأنَّ المؤكدَ هو «العالمِ» وهو مجرورٌ بـ«على» فيكونُ التوكيدُ بعدَه مجرورًا: «سلَّمتُ على العالمِ عينِه».</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«قرأتُ الكتابَ …»</span> — <b>كلَّهُ أم كلُّهُ؟</b></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«قرأتُ الكتابَ كلَّه»</b>؛ لأنَّ «الكتابَ» منصوبةٌ فيتبعُها التوكيدُ في النصبِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«جاءَ القومُ كلُّهم …»</span> — <b>أجمعونَ أم أجمعينَ؟</b></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا إن أردتُّ التوكيدَ فأقولُ <b>«أجمعونَ»</b>: «جاءَ القومُ كلُّهم أجمعونَ»؛ لأنها تابعةٌ للمرفوعِ فتكونُ مرفوعةً — وعلامةُ رفعِها الواوُ لأنها ملحقةٌ بجمعِ المذكرِ السالمِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«إنَّ أساتذتي كلَّهم نجباءُ»</span> — لمَ جاءَ التوكيدُ منصوبًا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا المؤكدُ هو «أساتذتي»، و«أساتذتي» <b>اسمُ إنَّ</b> — «إنَّ أساتذتي كلَّهم» — فـ«أساتذتي» منصوبةٌ لأنها اسمُ إنَّ وعلامةُ النصبِ فيها طبعًا مقدَّرةٌ، فيأتي التابعُ بعدَها — وهو هنا التوكيدُ «كلُّهم» — <b>منصوبًا كمثلِها</b>: منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿قَالَ فَبِعِزَّتِكَ لَأُغْوِيَنَّهُمْ أَجْمَعِينَ﴾</span> [ص: ٨٢] — أين التوكيدُ وما موضعُه من الإعرابِ؟ وأعرِبِ الآيةَ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>كلمةُ <b>«أجمعينَ»</b> هنا توكيدٌ — طبعًا توكيدٌ معنويٌّ — <b>للضميرِ «هم» في «لأغوينَّهم»</b>. نركَّزُ في الإعرابِ: <b>فبعزَّتِك</b>: الفاءُ حسبُ ما قبلَها، والباءُ حرفُ جرٍّ، «عزَّةِ» اسمٌ مجرورٌ بالباءِ وعلامةُ جرِّه الكسرةُ، والكافُ ضميرٌ متصلٌ في محلِّ جرٍّ مضافٌ إليه. <b>اللامُ</b>: هي <b>لامُ التوكيدِ</b> التي تأتي في جوابِ القسمِ — حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ. <b>لأغوينَّهم</b>: «يغوي» فعلٌ مضارعٌ وهو مؤكَّدٌ بالنونِ، ولذلك هو <b>مبنيٌّ على الفتحِ في محلِّ رفعٍ</b>، لاتصالِه بنونِ التوكيدِ المباشرةِ، و<b>نونُ التوكيدِ</b>: حرفٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ، <b>وهم</b> في «لأغوينَّهم» ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به. <b>أجمعينَ</b>: توكيدٌ لهذا الضميرِ — أو لمعنَى هذا الضميرِ — فهي توكيدٌ معنويٌّ <b>منصوبٌ وعلامةُ نصبِه الياءُ</b> لأنه ملحقٌ بجمعِ المذكرِ السالمِ.</div>
+  </div>
+
+  <h3>جدولُ التطبيقاتِ</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>التركيبُ</th><th>المؤكدُ وحالتُه</th><th>التوكيدُ وعلامتُه</th></tr></thead>
+      <tbody>
+        <tr><td>«قامَ زيدٌ نفسُه»</td><td>زيدٌ — فاعلٌ مرفوعٌ</td><td>نفسُه — مرفوعٌ بالضمةِ (والهاءُ مضافٌ إليهِ)</td></tr>
+        <tr><td>«رأيتُ القومَ كلَّهم»</td><td>القومَ — مفعولٌ به منصوبٌ</td><td>كلُّهم — منصوبٌ بالفتحةِ</td></tr>
+        <tr><td>«مرَرْتُ بالقومِ أجمعينَ»</td><td>القومِ — مجرورٌ بالكسرةِ</td><td>أجمعينَ — مجرورٌ بالياءِ (ملحقٌ بجمعِ المذكرِ السالمِ) — ويجوزُ إعرابُها حالًا</td></tr>
+        <tr><td>«إنَّ قومي كلَّهم عدولٌ»</td><td>قومي — اسمُ إنَّ منصوبٌ بفتحةٍ مقدَّرةٍ للمناسبةِ</td><td>كلُّهم — منصوبٌ بالفتحةِ</td></tr>
+        <tr><td>«حضرَ الطالبانِ كلاهما»</td><td>الطالبانِ — فاعلٌ مرفوعٌ بالألفِ</td><td>كلاهما — مرفوعٌ بالألفِ (ملحقٌ بالمثنَّى)</td></tr>
+        <tr><td>«رأيتُ الطالبَينِ كليهما»</td><td>الطالبَينِ — مفعولٌ به منصوبٌ بالياءِ</td><td>كليهما — منصوبٌ بالياءِ (ملحقٌ بالمثنَّى)</td></tr>
+        <tr><td>«كلا الطالبَينِ ناجحٌ»</td><td>—</td><td>كلا — مبتدأٌ مرفوعٌ بضمةٍ مقدَّرةٍ على الألفِ للتعذُّرِ (إعرابُ الاسمِ المقصورِ — <b>ليست توكيدًا</b> لأنها لم تُضَفْ إلى ضميرٍ)</td></tr>
+        <tr><td>﴿فسجدَ الملائكةُ كلُّهم أجمعونَ﴾</td><td>الملائكةُ — فاعلٌ مرفوعٌ</td><td>كلُّهم مرفوعٌ بالضمةِ + أجمعونَ مرفوعٌ بالواوِ (تعدُّدُ التوكيدِ)</td></tr>
+        <tr><td>﴿فبعزَّتِكَ لأغوينَّهم أجمعينَ﴾</td><td>الضميرُ «هم» في «لأغوينَّهم» — مفعولٌ به</td><td>أجمعينَ — منصوبٌ بالياءِ (توكيدٌ للضميرِ)</td></tr>
+        <tr><td>«إنَّ أساتذتي كلَّهم نجباءُ»</td><td>أساتذتي — اسمُ إنَّ منصوبٌ بعلامةٍ مقدَّرةٍ</td><td>كلُّهم — منصوبٌ بالفتحةِ</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تمريناتٌ وتطبيقاتٌ -->
+<aside class="tq-wrap" data-tq-anchor="s7">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تمريناتٌ وتطبيقاتٌ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أكملْ: «جاءَ القومُ كلُّهم …» — أجمعونَ أم أجمعينَ؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أجمعونَ: توكيدٌ مرفوعٌ وعلامةُ رفعِه الواوُ لأنه ملحقٌ بجمعِ المذكرِ السالمِ</span>
+            <span class="tq-why">هذا جوابُ الشيخِ في التمرينِ: إن أردتَ التوكيدَ قلتَ «جاءَ القومُ كلُّهم أجمعونَ»؛ لأنها تابعةٌ للمرفوعِ فتكونُ مرفوعةً وعلامةُ رفعِها الواوُ لالتحاقِها بجمعِ المذكرِ السالمِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أجمعينَ: لأنها تابعةٌ لمنصوبٍ مقدَّرٍ في الجملةِ</span>
+            <span class="tq-why">لا منصوبَ في الجملةِ؛ فـ«القومُ» فاعلٌ مرفوعٌ، والتوكيدُ تابعٌ له فيتبعُه في الرفعِ، فلو قلتَ «أجمعينَ» لكنتَ قد أعطيتَ المرفوعَ علامةَ المنصوبِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أجمعُ: مفردةً لموافقةِ لفظِ «كلُّ»</span>
+            <span class="tq-why">«أجمعُ» وتوابعُه تتبعُ المؤكدَ في الإعرابِ؛ والمؤكدُ «القومُ» جمعٌ مرفوعٌ، فالصوابُ «أجمعونَ» بالواوِ، لا الإفرادُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا يصحُّ إتباعُ «كلُّهم» بمؤكِّدٍ ثانٍ لأنَّ التوكيدَ لا يتعددُ</span>
+            <span class="tq-why">قد مرَّ في الدرسِ جوازُ تعدُّدِ المؤكِّدِ لزيادةِ التوكيدِ، وشاهدُه ﴿فسجدَ الملائكةُ كلُّهم أجمعونَ﴾؛ فالصوابُ «أجمعونَ» توكيدًا ثانيًا تبعًا للمرفوعِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٨: نحو القرآن: دكا دكا ==================== -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">٨</span><h2>نحوُ القرآنِ: هل «دكًّا دكًّا» و«صفًّا صفًّا» توكيدٌ لفظيٌّ؟</h2></div>
+
+  <p>أريدُ هنا أن أشيرَ إلى شيءٍ في التوكيدِ اللفظيِّ الذي ذكرتُه في أولِ الدرسِ — وهو أنك تكررُ اللفظَ بذاتِه أو بمرادفِه. فهناك بعضُ الألفاظِ في القرآنِ الكريمِ التي اختلفَ فيها أهلُ العلمِ:</p>
+
+  <div class="box quran">
+    <span class="tag">آيتانِ كريمتانِ</span>
+    <p class="ayah">﴿كَلَّا إِذَا دُكَّتِ الْأَرْضُ دَكًّا دَكًّا * وَجَاءَ رَبُّكَ وَالْمَلَكُ صَفًّا صَفًّا﴾<span class="ref">سورةُ الفجرِ: ٢١–٢٢</span></p>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>ذهبَ بعضُ النحاةِ إلى أنَّ «دكًّا» الثانيةَ توكيدٌ لفظيٌّ لـ«دكًّا» الأولى، وأنَّ «صفًّا» الثانيةَ توكيدٌ لفظيٌّ لـ«صفًّا» الأولى — فماذا ردَّ به ابنُ هشامٍ ومن وافقَه؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>ذهبَ بعضُ النحاةِ إلى أنَّ «دكًّا» الثانيةَ هنا <b>توكيدٌ لفظيٌّ</b> لـ«دكًّا» الأولى (فدكًّا الأولى مفعولٌ مطلقٌ، وأما الثانيةُ فقالوا: هي توكيدٌ لفظيٌّ لدكًّا الأولى)، وأيضًا في ﴿وجاءَ ربُّكَ والملكُ صفًّا صفًّا﴾: أنَّ «صفًّا» الثانيةَ توكيدٌ لفظيٌّ لـ«صفًّا» الأولى التي تُعرَبُ هنا حالًا.<br>
+    <b>لكنَّ ابنَ هشامٍ</b> وبعضَ النحاةِ — بعضِ العلماءِ — <b>رفضوا هذا</b> وقالوا: إنَّ الدكَّ الثاني غيرُ الدكِّ الأولِ، والصفَّ الثاني غيرُ الصفِّ الأولِ؛ فمن ثَمَّ لا يمكنُ أن يكونَ توكيدًا؛ لأنه لا تكونُ توكيدًا إلا إذا كان الثاني هو الأولَ بعينِه — وهذا لم يكنْ حاصلًا هنا. فلذلك قالوا: هي ليستْ توكيدًا لفظيًّا، وإنما <b>هي تكريرٌ</b>؛ ويمكنُ أن تُؤوَّلَ: «دكًّا» الثانيةُ مفعولٌ مطلقٌ <b>لفعلٍ محذوفٍ</b> — أيضًا بابُ التكرارِ — وكذلك «صفًّا» الثانيةُ أيضًا تكونُ <b>حالًا من عاملٍ محذوفٍ</b>.<br>
+    <b>وهذا هو الرأيُ الراجحُ</b>: أنها ليستْ توكيدًا؛ من بابِ أنَّ الثانيَ غيرُ الأولِ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: نحوُ القرآنِ: هل «دكًّا دكًّا» و«صفًّا صفًّا» توكيدٌ لفظيٌّ؟ -->
+<aside class="tq-wrap" data-tq-anchor="s8">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">نحوُ القرآنِ: هل «دكًّا دكًّا» و«صفًّا صفًّا» توكيدٌ لفظيٌّ؟ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>لماذا رفضَ ابنُ هشامٍ ومن وافقَه القولَ بأنَّ «دكًّا» الثانيةَ و«صفًّا» الثانيةَ توكيدٌ لفظيٌّ في قولِه تعالى ﴿كَلَّا إِذَا دُكَّتِ الْأَرْضُ دَكًّا دَكًّا * وَجَاءَ رَبُّكَ وَالْمَلَكُ صَفًّا صَفًّا﴾ [الفجر: ٢١–٢٢]؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ الدكَّ الثانيَ غيرُ الدكِّ الأولِ والصفَّ الثانيَ غيرُ الصفِّ الأولِ، والتوكيدُ اللفظيُّ لا يكونُ إلا إذا كانَ الثاني هو الأولَ بعينِه، فرُجِّحَ أنها تكريرٌ</span>
+            <span class="tq-why">هذا نصُّ الدرسِ: قالوا إنَّ الثانيَ غيرُ الأولِ «فمن ثمَّ لا يمكنُ أن يكونَ توكيدًا؛ لأنه لا تكونُ توكيدًا إلا إذا كانَ الثاني هو الأولَ بعينِه»؛ فالأولى أنها تكريرٌ، وهذا هو الرأيُ الراجحُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ التوكيدَ اللفظيَّ لا يقعُ في القرآنِ لأنَّ القرآنَ خارجٌ عن أساليبِ العربيّةِ</span>
+            <span class="tq-why">القرآنُ جارٍ على أساليبِ العربيّةِ؛ ولم يعلِّلِ ابنُ هشامٍ الرأيَ بذلك، بل بكونِ الثاني غيرِ الأولِ في المعنى فلا يصحُّ توكيدُه له.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «دكًّا» و«صفًّا» نكرتانِ، والنكرةُ لا يُؤكَّدُ بها شيءٌ ولا يُؤكَّدُ ما بعدها</span>
+            <span class="tq-why">شرطُ المعرفةِ إنما يتعلقُ بالمؤكدِ في التوكيدِ المعنويِّ، والكلامُ هنا في التوكيدِ اللفظيِّ؛ وعلَّةُ الرفضِ مغايرةُ الثاني للأولِ لا التنكيرُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «دكًّا» الثانيةَ صفةٌ للفعلِ «دُكَّتِ» و«صفًّا» الثانيةَ صفةٌ للملكِ</span>
+            <span class="tq-why">لم يجعلْها ابنُ هشامٌ صفةً؛ بل أوَّلَ «دكًّا» الثانيةَ مفعولًا مطلقًا لفعلٍ محذوفٍ من بابِ التكرارِ، و«صفًّا» الثانيةَ حالًا من عاملٍ محذوفٍ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٩: الخلاصة ==================== -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">٩</span><h2>خلاصةُ الدرس</h2></div>
+
+  <ul class="summary-points">
+    <li><b>التوكيدُ نوعانِ: لفظيٌّ ومعنويٌّ</b>؛ <b>والمعنويُّ هو الشائعُ السائرُ في الاستعمالِ العربيِّ</b>. والتوكيدُ اللفظيُّ يكونُ بتكريرِ اللفظِ — اسمًا كانَ أو فعلًا أو حرفًا — أو بتكريرِ مرادفِه («جاءَ حضرَ محمدٌ»).</li>
+    <li><b>التوكيدُ المعنويُّ</b> يكونُ بألفاظٍ مخصوصةٍ هي: <b>النفسُ والعينُ وكلٌّ وأجمعُ وتوابعُ أجمعَ</b> (أكتعُ وأبتعُ وأبصعُ)؛ فلو قلتَ «مرَرْتُ بالقومِ أجمعينَ» يجوزُ أن يُتبِعَها: أكتعينَ وأبتعَ وأبصعَ — في المعنى.</li>
+    <li><b>التوكيدُ تابعٌ للمؤكدِ في الإعرابِ</b> (رفعًا ونصبًا وخفضًا) <b>وفي التعريفِ</b>: فلا بدَّ أن يكونَ التوكيدُ معرفةً، وكذلك بالضرورةِ يكونُ المؤكدُ معرفةً — <b>لا أؤكدُ النكرةَ</b>: فالنكرةُ شيءٌ مجهولٌ غيرُ معروفٍ، والمجهولُ لا يُؤكَّدُ؛ إنما أؤكدُ المعروفَ توكيدًا معنويًّا.</li>
+    <li>أضفتُ إلى ألفاظِ التوكيدِ المعنويِّ لفظَينِ: <b>«كلا» و«كلتا» مضافَينِ إلى الضميرِ</b>، بشرطَيهما: أن تُضافا إلى الضميرِ وأن تأتيَا تابعتَينِ لما قبلَهما — وحينئذٍ تُلحقانِ بالمثنَّى؛ وإذا لم تُضفْا إلى الضميرِ عُرِّفتا إعرابَ الاسمِ المقصورِ ولم تصحَّا توكيدًا (﴿كلتا الجنتَينِ آتتْ أُكُلَها﴾ بالإفرادِ باعتبارِ اللفظِ، ويجوزُ التثنيةُ في غيرِ القرآنِ باعتبارِ المعنى).</li>
+    <li><b>يجوزُ تعدُّدُ المؤكِّدِ</b> لزيادةِ التوكيدِ: ﴿فسجدَ الملائكةُ كلُّهم أجمعونَ﴾، وتُوكَّدُ الضمائرُ أيضًا: ﴿فبعزَّتِكَ لأغوينَّهم أجمعينَ﴾.</li>
+    <li>وفي «دكًّا دكًّا» و«صفًّا صفًّا» <b>خلافٌ</b>: قيلَ توكيدٌ لفظيٌّ، والراجحُ عندَ ابنِ هشامٍ أنها <b>تكريرٌ</b> لأنَّ الثانيَ غيرُ الأولِ؛ فتُؤوَّلُ «دكًّا» الثانيةُ مفعولًا مطلقًا لفعلٍ محذوفٍ و«صفًّا» الثانيةُ حالًا من عاملٍ محذوفٍ.</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>اللفظُ</th><th>موضعُه</th><th>شروطُه وملاحظاتُه</th><th>مثالُه</th></tr></thead>
+      <tbody>
+        <tr><td><b>النفسُ والعينُ</b></td><td>توكيدُ الذاتِ</td><td>مضافتانِ إلى ضميرٍ عائدٍ على المؤكدِ</td><td>«قامَ زيدٌ نفسُه»، «سلَّمتُ على العالمِ عينِه»</td></tr>
+        <tr><td><b>كلٌّ</b></td><td>توكيدُ الشمولِ</td><td>—</td><td>«رأيتُ القومَ كلَّهم»</td></tr>
+        <tr><td><b>أجمعُ وتوابعُه</b> (أكتعُ وأبتعُ وأبصعُ)</td><td>توكيدٌ يتبعُ «كل»</td><td>ملحقٌ بجمعِ المذكرِ السالمِ؛ ويجوزُ إعرابُ «أجمعينَ» حالًا</td><td>«جاءَ القومُ كلُّهم أجمعونَ»</td></tr>
+        <tr><td><b>كلا وكلتا</b></td><td>توكيدُ المثنَّى</td><td>بشرطِ الإضافةِ إلى الضميرِ والتبعيةِ؛ وإلا عُرِّفتا إعرابَ المقصورِ</td><td>«حضرَ الطالبانِ كلاهما»</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box note"><span class="tag">تمَّ الدرسُ</span><p style="margin:0">بهذا نكونُ قد أنهينا الكلامَ النظريَّ والتطبيقيَّ على <b>التوكيدِ</b> — وهو التابعُ الثالثُ. وبقيَ <b>الدرسُ الأخيرُ في التوابعِ</b> وهو الخاصُّ <b>بالبدلِ</b> إن شاءَ اللهُ في لقاءٍ قادمٍ بإذنِ اللهِ تعالى.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: خلاصةُ الدرس -->
+<aside class="tq-wrap" data-tq-anchor="s9">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">خلاصةُ الدرس · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما حكمُ تأكيدِ النكرةِ بالتوكيدِ المعنويِّ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لا يصحُّ؛ فلا يُؤكَّدُ بالتوكيدِ المعنويِّ إلا المعرفةُ، لأنَّ النكرةَ مجهولةٌ والمجهولَ لا يُؤكَّدُ</span>
+            <span class="tq-why">قالَ الشيخُ في خلاصةِ الدرسِ: «فالنكرةُ شيءٌ مجهولٌ غيرُ معروفٍ، والمجهولُ لا يُؤكَّدُ؛ إنما أؤكدُ المعروفَ توكيدًا معنويًّا»؛ والتوكيدُ نفسُه لا يكونُ إلا معرفةً لأنه مضافٌ إلى ضميرٍ عائدٍ على المؤكدِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">يصحُّ؛ لأنَّ «كل» و«أجمع» تفيدانِ الشمولَ فيشملانِ النكرةَ وغيرَها</span>
+            <span class="tq-why">إفادةُ الشمولِ لا تُصحِّحُ تأكيدَ المجهولِ؛ فقد قيَّدَ الدرسُ المؤكَّدَ بالمعرفةِ، فخرجتِ النكرةُ من حدِّ التوكيدِ المعنويِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا يصحُّ؛ لأنَّ النكرةَ لا موضعَ لها من الإعرابِ أصلًا</span>
+            <span class="tq-why">النكرةُ تعربُ كالمعرفةِ رفعًا ونصبًا وجرًّا؛ وعلَّةُ المنعِ عنده جهالتُها وقربُها من الإبهامِ، لا سقوطُ إعرابِها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">يصحُّ؛ لأنَّ النكرةَ تقبلُ التوابعَ كالمعرفةِ فتقبلُ التوكيدَ</span>
+            <span class="tq-why">قبولُ النكرةِ بعضَ التوابعِ — كالنعتِ والبدلِ — لا يستلزمُ قبولَها التوكيدَ المعنويَّ؛ فالتوكيدُ المعنويُّ مبنيٌّ على رفعِ توهمٍ عن معروفٍ، والمجهولُ لا يُؤكَّدُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<footer style="text-align:center;color:var(--muted);font-size:15px;margin-top:50px;border-top:1px solid var(--line);padding-top:18px">
+  صِيغَ هذا الملفُ كتابيًّا من التفريغِ الصوتيِّ للدرسِ ٢١ من سلسلةِ «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بإلقاءِ فضيلةِ الشيخِ الدكتورِ بشير الدماطي حفظه الله —
+  <a href="https://www.youtube.com/watch?v=qB6L8ylbpU8" target="_blank" rel="noopener" style="color:var(--green-700)">رابطُ الدرسِ الأصليِّ</a>
+</footer>
+
+</main>
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بابُ البَدَلِ — الدرس ٢٢ من حقيبة المشجرات والتمرينات على الآجرومية ونظمها — فضيلة الشيخ الدكتور بشير الدماطي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#faf7ef;
+  --card:#ffffff;
+  --ink:#26241d;
+  --muted:#6b6455;
+  --green-900:#0d3b2a;
+  --green-700:#175139;
+  --green-600:#1e6a4f;
+  --green-100:#e6f0e9;
+  --gold-900:#8a6414;
+  --gold-700:#b08a2e;
+  --gold-500:#c9a227;
+  --gold-200:#ead9a8;
+  --gold-050:#faf3df;
+  --blue-700:#31567d;
+  --maroon-700:#7a3040;
+  --line:#e3dbc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Amiri','Traditional Arabic','Sakkal Majalla',serif;
+  font-size:19px;
+  line-height:2.05;
+  direction:rtl;
+}
+.page{max-width:920px;margin:0 auto;padding:0 20px 70px}
+
+/* ============ الغلاف ============ */
+.cover{
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201,162,39,.20), transparent 62%),
+    linear-gradient(168deg,#10402c 0%, #175139 48%, #0a2c1f 100%);
+  color:#f3ecd8;
+  padding:64px 22px;
+  min-height:96vh;
+  display:flex;align-items:center;justify-content:center;
+}
+.cover-frame{
+  position:relative;
+  width:100%;max-width:660px;
+  text-align:center;
+  padding:60px 40px 46px;
+  border:1.5px solid rgba(201,162,39,.8);
+  border-radius:4px;
+  box-shadow:0 0 0 7px rgba(201,162,39,.12), inset 0 0 0 1px rgba(201,162,39,.35), inset 0 0 70px rgba(0,0,0,.28);
+}
+.cover-frame::before{
+  content:'';position:absolute;inset:11px;
+  border:3px double rgba(201,162,39,.55);
+  border-radius:3px;pointer-events:none;
+}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-500)}
+.corner.c1{top:20px;right:20px;border-top-width:3px;border-right-width:3px}
+.corner.c2{top:20px;left:20px;border-top-width:3px;border-left-width:3px}
+.corner.c3{bottom:20px;right:20px;border-bottom-width:3px;border-right-width:3px}
+.corner.c4{bottom:20px;left:20px;border-bottom-width:3px;border-left-width:3px}
+.cover-basmala{font-size:22px;color:var(--gold-200);margin-bottom:6px}
+.cover-series{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:15px;letter-spacing:.5px;
+  color:var(--gold-200);
+  margin:18px 0 4px;
+}
+.cover-title{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:58px;font-weight:700;
+  color:#f7ead0;
+  margin:10px 0 2px;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover-sub{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#d9e8dd;margin:6px 0 4px;
+}
+.cover-speaker{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#f7ead0;
+  margin:16px 0 2px;
+}
+.cover-speaker .by{color:var(--gold-200);font-size:14.5px;letter-spacing:.4px}
+.cover-author{font-size:18px;color:#e9dfc2;margin-top:22px;line-height:1.9}
+.cover-author b{color:#f7ead0}
+.cover-link{
+  display:inline-block;
+  margin-top:26px;
+  padding:10px 30px;
+  border:1.5px solid var(--gold-500);
+  border-radius:99px;
+  color:#f7ead0;
+  text-decoration:none;
+  font-family:'Reem Kufi',sans-serif;
+  font-size:16px;
+  background:rgba(201,162,39,.10);
+  transition:background .2s;
+}
+.cover-link:hover{background:rgba(201,162,39,.24)}
+.cover-note{margin-top:26px;font-size:14.5px;color:#c8d4c6}
+.orn{display:block;margin:14px auto}
+
+/* ============ الفهرس ============ */
+.toc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:30px 34px 24px;
+  margin:40px 0 10px;
+  box-shadow:0 1px 2px rgba(60,50,20,.05);
+}
+.toc h2{
+  font-family:'Reem Kufi',sans-serif;
+  color:var(--green-900);
+  text-align:center;
+  margin:0 0 6px;
+  font-size:29px;
+}
+.toc ol{list-style:none;padding:0;margin:14px 0 0}
+.toc li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.toc .t-num{
+  background:var(--green-700);color:#fff;
+  min-width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:none;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc a:hover{color:var(--green-700)}
+.toc .dots{flex:1;border-bottom:2px dotted var(--gold-500);opacity:.55;transform:translateY(2px)}
+.toc ul.sub{list-style:none;margin:2px 0 6px;padding-right:44px}
+.toc ul.sub li{padding:2px 0}
+.toc ul.sub a{font-weight:400;color:var(--muted);font-size:17px}
+.toc ul.sub li::before{content:'—';color:var(--gold-700);margin-left:8px}
+
+/* ============ العناوين والأقسام ============ */
+section{margin:52px 0}
+.sec-head{
+  display:flex;align-items:center;gap:15px;
+  border-bottom:3px double var(--gold-500);
+  padding-bottom:10px;margin-bottom:20px;
+}
+.sec-num{
+  width:46px;height:46px;flex:none;border-radius:13px;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-size:23px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+h2{font-family:'Reem Kufi',sans-serif;color:var(--green-900);font-size:30px;margin:0}
+h3{
+  font-family:'Reem Kufi',sans-serif;color:var(--green-700);
+  font-size:23px;margin:34px 0 10px;
+}
+h3::before{
+  content:'';display:inline-block;width:11px;height:11px;
+  background:var(--gold-500);transform:rotate(45deg);
+  margin-left:10px;vertical-align:middle;
+}
+p{margin:0 0 14px}
+b,strong{color:var(--green-900)}
+.term{color:var(--gold-900);font-weight:700}
+.mark{color:var(--gold-900);font-weight:700}
+.ayq{color:var(--green-900);font-weight:700}
+.back-top{
+  display:block;text-align:left;
+  font-size:14.5px;color:var(--muted);
+  text-decoration:none;margin-top:18px;
+}
+.back-top:hover{color:var(--green-700)}
+
+/* ============ الصناديق ============ */
+.box{border-radius:12px;padding:18px 22px 15px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.tag{
+  display:inline-block;font-size:14px;font-weight:600;
+  padding:1px 15px;border-radius:99px;margin-bottom:9px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.matn{
+  background:linear-gradient(180deg,#fdf9ee,#f9f1da);
+  border:1.5px solid var(--gold-500);border-right-width:6px;
+}
+.matn .tag{background:var(--gold-700);color:#fff}
+.matn p{font-size:22px;font-weight:700;margin:0;color:#4a3b12;line-height:2.15}
+.matn p .src{display:block;font-size:15px;font-weight:400;color:var(--gold-900);margin-top:6px}
+.poem{margin:2px 0 0;text-align:center}
+.poem .ln{font-size:21px;font-weight:700;color:#4a3b12;line-height:2.35}
+.quran{background:linear-gradient(180deg,#eff6f1,#e8f1eb);border:1px solid #bcd8c6;border-right:5px solid var(--green-700)}
+.quran .tag{background:var(--green-700);color:#fff}
+.quran .ayah{font-size:23px;font-weight:700;color:var(--green-900);margin:0;line-height:2.1}
+.quran .ref{display:block;font-size:15px;color:var(--gold-900);margin-top:7px;font-weight:700}
+.note{background:#fff8e6;border:1.5px dashed var(--gold-500)}
+.note .tag{background:#fff;color:var(--gold-900);border:1px solid var(--gold-500)}
+.example{background:#fff;border:1px dashed #cbbf9d}
+.example .tag{background:#efe5c5;color:#6b5518}
+
+/* ============ أسئلة وأجوبة ============ */
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 20px 13px;margin:20px 0}
+.q{font-weight:700;color:var(--green-900)}
+.q .q-badge{background:var(--green-700)}
+.a{margin-top:9px;border-top:1px dashed var(--line);padding-top:10px}
+.a .q-badge{background:var(--gold-700)}
+.q-badge{
+  display:inline-block;color:#fff;font-size:13.5px;font-weight:600;
+  padding:1px 13px;border-radius:99px;margin-left:9px;
+  font-family:'Reem Kufi',sans-serif;vertical-align:middle;
+}
+
+/* ============ المخططات ============ */
+.diagram{
+  background:linear-gradient(180deg,#fffdf7,#faf7ef);
+  border:1px solid var(--line);border-radius:14px;
+  padding:22px 20px 16px;margin:26px 0;
+}
+.diagram figcaption,.diagram .dcap{
+  text-align:center;font-size:15.5px;color:var(--gold-900);
+  margin-top:14px;font-weight:700;
+}
+.tree-root{
+  max-width:420px;margin:0 auto;text-align:center;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;
+  padding:11px 20px;border-radius:12px;font-size:19px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.tree-root.gold{background:var(--gold-700)}
+.tree-stem{width:3px;height:26px;background:var(--gold-500);margin:0 auto}
+.tree-row{display:flex;gap:14px;position:relative;padding-top:26px}
+.tree-row.cols-2::before{right:25%;left:25%}
+.tree-row.cols-3::before{right:16.66%;left:16.66%}
+.tree-row.cols-4::before{right:12.5%;left:12.5%}
+.tree-row.cols-5::before{right:10%;left:10%}
+.tree-row::before{
+  content:'';position:absolute;top:0;height:3px;
+  background:var(--gold-500);
+}
+.node{
+  position:relative;flex:1;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;
+  padding:13px 13px 11px;text-align:center;
+}
+.node::before{
+  content:'';position:absolute;top:-26px;right:50%;
+  transform:translateX(50%);width:3px;height:26px;
+  background:var(--gold-500);
+}
+.node .n-title{font-family:'Reem Kufi',sans-serif;font-size:18.5px;color:var(--green-900);font-weight:600;margin-bottom:5px}
+.node .n-sub{font-size:16px;color:#54503f;line-height:1.95}
+.node .n-sub ul{margin:4px 0 0;padding-right:18px;text-align:right}
+.node.green{border-color:var(--green-600);background:#f3f9f5}
+.node.blue{border-color:var(--blue-700);background:#eff5fa}
+.node.maroon{border-color:var(--maroon-700);background:#faf1f3}
+.node.goldb{border-color:var(--gold-700);background:#fdf8e9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{
+  display:inline-block;background:var(--green-700);color:#fff;
+  border-radius:99px;padding:3px 18px;font-weight:700;font-size:17px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.chip.blue{background:var(--blue-700)}
+.chip.gold{background:var(--gold-700)}
+.chip.plain{background:#fff;color:var(--green-900);border:1.5px solid var(--green-600)}
+.flow-lane{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;margin-top:14px;
+}
+.flow-lane .fa{color:var(--gold-700);font-weight:700;font-size:20px}
+.flow-lane .lane-note{flex-basis:100%;font-size:16px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+@media (max-width:720px){
+  .tree-row{flex-direction:column;gap:26px}
+  .tree-row::before,.node::before{display:none}
+}
+
+/* ============ الجداول ============ */
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th{
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-weight:500;
+  padding:9px 12px;border:1px solid #10402c;font-size:16.5px;
+}
+td{border:1px solid var(--line);padding:8px 12px;background:#fff;vertical-align:top;line-height:1.9}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+
+/* ============ الخلاصة ============ */
+.summary-points{margin:0;padding-right:22px}
+.summary-points li{margin-bottom:10px}
+
+/* ============ الطباعة ============ */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{font-size:12.5pt;background:#fff}
+  .no-print{display:none!important}
+  .cover{min-height:auto;padding:90px 20px;page-break-after:always}
+  section{margin:26pt 0}
+  .box,.diagram,.qa,.table-wrap,figure{page-break-inside:avoid}
+  h2,h3{page-break-after:avoid}
+  a{color:inherit;text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ==================== الغلاف ==================== -->
+<header class="cover" id="cover">
+  <div class="cover-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="cover-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-series">سِلْسِلَة: حقيبة المشجرات والتمرينات على الآجرومية ونظمها</div>
+    <h1 class="cover-title">بابُ البَدَلِ</h1>
+    <div class="cover-sub">الدرس ٢٢: التابعُ الأخيرُ من التوابعِ — أقسامُ البدلِ الأربعةُ وضوابطُها وإعرابُ أمثلتِها وشواهدُها القرآنيّةُ</div>
+    <div class="cover-speaker"><span class="by">إلقاءُ وشرحُ</span> فضيلةِ الشيخِ الدكتورِ بشير الدماطي <span class="by">حفظه الله</span></div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-author">
+      شرحٌ وتدريباتٌ على متنِ <b>المقدّمةِ الآجروميّةِ</b><br>
+      لصاحبِها الإمامِ <b>محمدِ بنِ محمدِ بنِ داودَ الصنهاجيِّ</b> «ابنِ آجروم» النحويِّ <b>(٦٧٢ – ٧٢٣ هـ)</b><br>
+      ومنظومتِها للعلامةِ النحويِّ <b>محمدِ بنِ آبِّه الشنقيطيِّ</b>
+    </div>
+    <a class="cover-link" href="https://www.youtube.com/watch?v=AIB_rPHjeY4" target="_blank" rel="noopener">⬥ الدرس الأصلي على يوتيوب ⬥</a>
+    <div class="cover-note">تحريرٌ كتابيٌّ مُعادُ صياغتِه من التفريغ الصوتي للدرس — للمراجعة والاستعمال الدراسي</div>
+  </div>
+</header>
+
+<main class="page">
+
+<!-- ==================== الفهرس ==================== -->
+<nav class="toc" id="toc">
+  <h2>فهرسُ المحتويات</h2>
+  <svg class="orn" width="200" height="16" viewBox="0 0 200 16" aria-hidden="true">
+    <line x1="4" y1="8" x2="76" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+    <path d="M100 1 L107 8 L100 15 L93 8 Z" fill="none" stroke="#b08a2e" stroke-width="1.4"/>
+    <line x1="124" y1="8" x2="196" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+  </svg>
+  <ol>
+    <li><span class="t-num">١</span><a href="#s1">افتتاحيةُ الدرس</a><span class="dots"></span></li>
+    <li><span class="t-num">٢</span><a href="#s2">نصُّ المتنِ ونظمُ الشنقيطيِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٣</span><a href="#s3">حكمُ البدلِ وخريطةُ أقسامِه</a><span class="dots"></span></li>
+    <li><span class="t-num">٤</span><a href="#s4">بدلُ الكلِّ من الكلِّ (المطابقِ)</a><span class="dots"></span></li>
+    <li><span class="t-num">٥</span><a href="#s5">بدلُ البعضِ من الكلِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٦</span><a href="#s6">بدلُ الاشتمالِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٧</span><a href="#s7">بدلُ الغلطِ وتنوُّعُه</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s7a">الغلطُ والنسيانُ والإضرابُ والبداءُ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٨</span><a href="#s8">تطبيقاتٌ وأسئلةٌ</a><span class="dots"></span></li>
+    <li><span class="t-num">٩</span><a href="#s9">شواهدُ قرآنيّةٌ على البدلِ</a><span class="dots"></span></li>
+    <li><span class="t-num">١٠</span><a href="#s10">خلاصةُ الدرس</a><span class="dots"></span></li>
+  </ol>
+</nav>
+
+<!-- ==================== ١: افتتاحية ==================== -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">١</span><h2>افتتاحيةُ الدرس</h2></div>
+
+  <p>بسمِ اللهِ الرحمنِ الرحيمِ، الحمدُ للهِ حمدًا كما ينبغي لجلالِهِ وكمالِهِ، وصلاتُهُ وسلامُهُ على النبيِّ المصطفى وآلِهِ، وبعدُ: فحيّاكم اللهُ جميعًا أيها الكرامُ وأيتها الكريماتُ مع <b>التابعِ الأخيرِ — أو النوعِ الأخيرِ من أنواعِ التوابعِ — وهو <span class="mark">البدلُ</span></b>.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٢: المتن والنظم ==================== -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">٢</span><h2>نصُّ المتنِ ونظمُ الشنقيطيِّ</h2></div>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«إذا أُبدِلَ اسمٌ من اسمٍ أو فعلٌ من فعلٍ تَبِعَهُ في جميعِ إعرابِهِ. وهو أربعةُ أقسامٍ: بَدَلُ الشيءِ من الشيءِ، وبَدَلُ البَعضِ من الكُلِّ، وبَدَلُ الاِشتِمَالِ، وبَدَلُ الغَلَطِ؛ نحوُ قولِكَ: "قامَ زيدٌ أخوكَ، وأكلتُ الرغيفَ ثُلُثَهُ، ونفعَني زيدٌ عِلمُهُ، ورأيتُ زيدًا الفَرَسَ"، أردتَ أن تقولَ: الفرسَ فغَلِطتَ فأبدلتَ زيدًا منه.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>وقال الناظمُ الشنقيطيُّ في بابِ البدلِ:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">إذا اسمٌ أُبدِلَ مِنْ اسمٍ يَنْحَلِ … إعرابُهُ والفعلُ أيضًا يُبدَلُ</div>
+      <div class="ln">أقسامُهُ أربعةٌ فإنْ تُرِدْ … إحصاءَها فاسْمَعْ لقولي تَسْتَفِدْ</div>
+      <div class="ln">فبدلُ الشيءِ مِنَ الشيءِ كَجَا … زيدٌ أخوكَ ذا سُرورٍ بَهَجا</div>
+      <div class="ln">وبدلُ البَعضِ مِنَ الكُلِّ كَمَنْ … يأكلُ رغيفًا نِصفَهُ يُعطِ الثَّمَنْ</div>
+      <div class="ln">وبدلُ اشتمالٍ نحوُ: راقَني … محمدٌ جمالُهُ فشاقَني</div>
+      <div class="ln">وبدلُ الغلطِ نحوُ: قد رَكِبْ … زيدٌ حمارًا فَرَسًا يَبْغي اللَّعِبْ</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٣: حكم البدل وخريطته ==================== -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">٣</span><h2>حكمُ البدلِ وخريطةُ أقسامِه</h2></div>
+
+  <p>هنا تكلمَ صاحبُ المتنِ ابنُ آجرومٍ وصاحبُ النظمِ الشنقيطيُّ — كلاهما — على أنَّ <b>البدلَ تابعٌ</b>، وذكرا نمطيه: أنه يكونُ <b>اسمًا من اسمٍ أو فعلًا من فعلٍ</b>، وأنه يكونُ <b>تابعًا في جميعِ الإعرابِ</b> — هذا هو الحكمُ. ثم ذكرا أنواعَ البدلِ وأنه على <b>أربعةِ أقسامٍ</b>:</p>
+
+  <figure class="diagram">
+    <div class="tree-root gold">البدلُ — أربعةُ أقسامٍ</div>
+    <div class="tree-stem"></div>
+    <div class="tree-row cols-4">
+      <div class="node green"><div class="n-title">بدلُ الكلِّ من الكلِّ</div><div class="n-sub">= بدلُ الشيءِ من الشيءِ<br>= <b>البدلُ المطابقُ</b><br>البدلُ هو المبدلُ منه بعينِه<br>«قامَ زيدٌ أخوك»</div></div>
+      <div class="node blue"><div class="n-title">بدلُ البعضِ من الكلِّ</div><div class="n-sub">= بدلُ الجزءِ من الكلِّ<br>ضابطُه: أن يكونَ البدلُ <b>جزءًا مما يتجزأ</b> من المبدلِ منه<br>«أكلتُ الرغيفَ ثلثَه»</div></div>
+      <div class="node maroon"><div class="n-title">بدلُ الاشتمالِ</div><div class="n-sub">ضابطُه: أن يكونَ البدلُ <b>صفةً يشتملُ عليها</b> المبدلُ منه<br>«نفعني زيدٌ عِلمُه»</div></div>
+      <div class="node goldb"><div class="n-title">بدلُ الغلطِ</div><div class="n-sub">العدولُ عن لفظٍ إلى الصوابِ<br>وينوَّعُ عندَ العلماءِ: غلطٌ، ونسيانٌ، وإضرابٌ/بداءٌ<br>«رأيتُ زيدًا الفرسَ»</div></div>
+    </div>
+    <figcaption>شكل (١): أقسامُ البدلِ الأربعةُ — والبدلُ تابعٌ للمبدلِ منه في جميعِ إعرابِه</figcaption>
+  </figure>
+
+  <p>فذكرَ ابنُ آجرومٍ أولًا <b>بدلَ الشيءِ من الشيءِ</b> — أو ما نسميه <b>بدلَ الكلِّ من الكلِّ</b>، أو <b>البدلَ المطابقَ</b> — يعني لهذه التسمياتُ كلُّها. ثم <b>بدلَ البعضِ من الكلِّ</b>، ثم <b>بدلَ الاشتمالِ</b>، ثم <b>بدلَ الغلطِ</b>.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: حكمُ البدلِ وخريطةُ أقسامِه -->
+<aside class="tq-wrap" data-tq-anchor="s3">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">حكمُ البدلِ وخريطةُ أقسامِه · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>قالَ ابنُ آجرومٍ في المتنِ: «إذا أُبدِلَ اسمٌ من اسمٍ أو فعلٌ من فعلٍ تَبِعَهُ في جميعِ إعرابِهِ» — فما حكمُ البدلِ المستفادُ من هذه العبارةِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">البدلُ تابعٌ للمبدلِ منه يتبعُهُ في جميعِ إعرابِهِ رفعًا ونصبًا وجرًّا</span>
+            <span class="tq-why">هذا نصُّ حكمِ البدلِ في المتنِ والنظمِ جميعًا: إذا أُبدِلَ اسمٌ من اسمٍ أو فعلٌ من فعلٍ تَبِعَهُ في جميعِ إعرابِهِ، فالتبعيةُ شاملةٌ لا مقيَّدةٌ بحالٍ دونَ حالٍ، كما جُرَّ لفظُ الجلالةِ «اللهِ» بدلًا من «العزيزِ» المجرورِ في الشاهدِ القرآنيِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">البدلُ يتبعُ المبدلَ منه في الرفعِ والنصبِ خاصةً دونَ الجرِّ</span>
+            <span class="tq-why">تقييدٌ بلا دليلَ؛ فقد أطلقَ المتنُ «في جميعِ إعرابِهِ» فشملَ الرفعَ والنصبَ والجرَّ معًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">البدلُ لا يتبعُ المبدلَ منه في شيءٍ من الإعرابِ بل له إعرابٌ مستقلٌّ</span>
+            <span class="tq-why">هذا ينقضُ أصلَ التبعيةِ التي بُنيَ عليها البابُ؛ فالبدلُ من التوابعِ، والتابعُ لا يستقلُّ بإعرابِهِ بل يتبعُ متبوعَهُ في جميعِ إعرابِهِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">البدلُ يتبعُ المبدلَ منه في الإعرابِ إن كانَ بدلَ كلٍّ من كلٍّ خاصةً دونَ سائرِ الأقسامِ</span>
+            <span class="tq-why">التبعيةُ في جميعِ الإعرابِ حكمٌ عامٌّ لكلِّ بدلٍ: مطابقًا كانَ أو بعضًا أو اشتمالًا أو غلطًا، لا خاصيةٌ للبدلِ المطابقِ وحده.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>أيُّ الآتي تعديدٌ صحيحٌ لأقسامِ البدلِ الأربعةِ على ترتيبِ المتنِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">بدلُ الكلِّ من الكلِّ، وبدلُ البعضِ من الكلِّ، وبدلُ الاشتمالِ، وبدلُ الغلطِ</span>
+            <span class="tq-why">هذا ترتيبُ المتنِ نفسُه: بدلُ الشيءِ من الشيءِ (الكلِّ من الكلِّ أو المطابقِ)، ثم بدلُ البعضِ من الكلِّ، ثم بدلُ الاشتمالِ، ثم بدلُ الغلطِ، وهو ما رسمَهُ الدرسُ في خريطةِ الأقسامِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلُ الغلطِ، وبدلُ النسيانِ، وبدلُ الإضرابِ، وبدلُ البداءِ</span>
+            <span class="tq-why">هذه تنويعاتٌ فرَّعَها العلماءُ لبدلِ الغلطِ وحده، وليست أقسامَ البدلِ الأربعةَ في المتنِ؛ فالنسيانُ والإضرابُ والبداءُ فروعٌ للقسمِ الرابعِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلُ المطابقِ، وبدلُ الشيءِ من الشيءِ، وبدلُ الجزءِ من الكلِّ، وبدلُ الصفةِ</span>
+            <span class="tq-why">بدلُ المطابقِ وبدلُ الشيءِ من الشيءِ اسمانِ لقسمٍ واحدٍ لا قسمانِ، ولا ذكرَ في الدرسِ لقسمٍ من أقسامِ البدلِ يسمى بدلَ الصفةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلُ الشيءِ من الشيءِ، وبدلُ الاشتمالِ، وبدلُ الغلطِ، وبدلُ الاستدراكِ</span>
+            <span class="tq-why">أسقطَ هذا التعدادُ بدلَ البعضِ من الكلِّ وأثبتَ بدلَ الاستدراكِ، ولا وجودَ لبدلِ الاستدراكِ في أقسامِ البدلِ؛ فالقسمُ الرابعُ هو بدلُ الغلطِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٤: بدل الكل من الكل ==================== -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">٤</span><h2>بدلُ الكلِّ من الكلِّ (المطابقِ)</h2></div>
+
+  <p>ذكرَ ابنُ آجرومٍ بعضَ الأمثلةِ نُعرِبُها تفصيلًا لنرى أين موقعُ البدلِ منها:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«قامَ زيدٌ أخوك»</span> — مثالُ المتنِ على النوعِ الأولِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>قامَ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ. <b>زيدٌ</b>: هو الفاعلُ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>أخوك</b>: هي بدلٌ من زيدٍ، <b>مرفوعٌ وعلامةُ رفعِه الواوُ</b> لأنه من الأسماءِ الخمسةِ، والكافُ فيه ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه.<br>
+    وهذا المثالُ مثالٌ على النوعِ الأولِ للبدلِ وهو <b>بدلُ الشيءِ من الشيءِ — أو بدلُ الكلِّ من الكلِّ — أو البدلُ المطابقُ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>مثالُ الناظمِ: <span class="mark">«فبدلُ الشيءِ منَ الشيءِ كَجَا … زيدٌ أخوكَ ذا سُرورٍ بَهَجا»</span> — عيِّنِ البدلَ وأعرِبْه.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«جاءَ زيدٌ أخوكَ ذا سرورٍ بهجا» — هو طبعًا مثالٌ أغنى في التركيبِ، ولكن عندنا البدلُ هو <b>«أخوك»</b>: بدلٌ من زيدٍ مرفوعٌ وعلامةُ رفعِه الواوُ لأنه من الأسماءِ الخمسةِ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: بدلُ الكلِّ من الكلِّ (المطابقِ) -->
+<aside class="tq-wrap" data-tq-anchor="s4">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">بدلُ الكلِّ من الكلِّ (المطابقِ) · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أعرِبْ «أخوك» في مثالِ المتنِ: «قامَ زيدٌ أخوك»، وبيِّنْ نوعَ البدلِ.</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">بدلٌ من «زيدٍ» مرفوعٌ وعلامةُ رفعِهِ الواوُ لأنه من الأسماءِ الخمسةِ، والكافُ ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه، ونوعُهُ بدلُ كلٍّ من كلٍّ (مطابقٌ)</span>
+            <span class="tq-why">هذا إعرابُ الدرسِ: «زيدٌ» فاعلٌ مرفوعٌ بالضمةِ، و«أخوك» بدلٌ منه تبعَهُ في الرفعِ، ورفعُهُ بالواوِ لأنه من الأسماءِ الخمسةِ، والمثالُ مثالُ المتنِ على النوعِ الأولِ من البدلِ وهو البدلُ المطابقُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">خبرٌ مرفوعٌ للمبتدأِ «زيدٌ» وعلامةُ رفعِهِ الواوُ</span>
+            <span class="tq-why">التركيبُ «قامَ زيدٌ» فعلٌ وفاعلٌ قد استوفى معناهُ فلا خبرَ فيه؛ و«أخوك» تابعٌ لـ«زيدٍ» على جهةِ البدليةِ كما نصَّ الدرسُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلٌ من «زيدٍ» مرفوعٌ وعلامةُ رفعِهِ الضمةُ الظاهرةُ على آخرِهِ</span>
+            <span class="tq-why">أصابَ في البدليةِ والتبعيةِ وأخطأَ في العلامةِ؛ فـ«أخو» من الأسماءِ الخمسةِ يُرفعُ بالواوِ لا بالضمةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بدلٌ منصوبٌ لأنه يقعُ موقعَ المفعولِ به للفعلِ «قامَ»</span>
+            <span class="tq-why">«قامَ» فعلٌ لازمٌ لا يتعدى إلى مفعولٍ به، والبدلُ يتبعُ المبدلَ منه وهو «زيدٌ» فاعلٌ مرفوعٌ، فيكونُ مرفوعًا مثلَهُ لا منصوبًا.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٥: بدل البعض من الكل ==================== -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">٥</span><h2>بدلُ البعضِ من الكلِّ</h2></div>
+
+  <p>ثم ذكرَ ابنُ آجرومٍ مثالًا آخرَ فقال: <span class="mark">«وأكلتُ الرغيفَ ثُلُثَه»</span> — طبعًا هذا مثالُ النوعِ الثاني من البدلِ وهو <b>بدلُ البعضِ من الكلِّ أو الجزءِ من الكلِّ</b>. وهذا النوعُ من البدلِ يكونُ فيه البدلُ <b>جزءًا من المبدلِ منه</b> — أيًّا كان هذا الجزءُ: سواءٌ كان جزءًا أقلَّ من الباقي أو مساويًا له أو أكثرَ منه، المهمُّ أن يكونَ <b>جزءًا</b> وأن يكونَ <b>مما يتجزأُ</b>:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«أكلتُ الرغيفَ ثُلُثَه»</span> — ومثلُه <span class="mark">«حفظتُ القرآنَ نِصفَه»</span>.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>أكلتُ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ المقدَّرِ أو على السكونِ لاتصالِه بتاءِ الفاعلِ، وتاءُ الفاعلِ ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>الرغيفَ</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>ثلثُه</b> (ثلثَه): هذه بدلٌ من الرغيفِ — هي <b>بدلُ بعضٍ من كلٍّ</b>؛ فالثُّلثُ جزءٌ من رغيفٍ أو بعضٌ منه، فتكونُ بدلًا منه <b>منصوبةً</b> — تابعةً له: طبعًا «الرغيفَ» منصوبةٌ فيكونُ البدلُ بعدَها «ثلثَه» منصوبًا كذلك وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، <b>والهاءُ</b> فيه ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه.<br>
+    وكذلك «حفظتُ القرآنَ نصفَه» / «قرأتُ القرآنَ نصفَه»: هنا «نصفُ» بدلٌ أيضًا من «القرآنِ»، وطبعًا هي مضافةٌ إلى ضميرٍ يعودُ على المبدلِ منه.</div>
+  </div>
+
+  <div class="box note"><span class="tag">شرطُ بدلِ البعضِ</span><p style="margin:0">الملاحَظُ في بدلِ البعضِ من كلٍّ أنه <b>لا بدَّ أن يكونَ مضافًا إلى ضميرٍ عائدٍ على المبدلِ منه</b>.</p></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>مثالُ الناظمِ: <span class="mark">«وبدلُ البَعضِ مِنَ الكُلِّ كَمَنْ … يأكلُ رغيفًا نِصفَهُ يُعطِ الثَّمَنْ»</span> — عيِّنِ البدلَ ولاحِظْ ما فيه.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا البدلُ هنا على النوعِ الثاني وهو بدلُ البعضِ من الكلِّ — أو الجزءِ من الكلِّ: <b>«نصفَه»</b> بدلٌ من «رغيفًا». <b>ونلاحظُ</b> هنا طبعًا أنَّ المبدلَ منه هنا «رغيفًا» <b>نكرةٌ</b> والبدلُ «نصفُه» <b>معرفةٌ</b>؛ لأنه مضافٌ إلى ضميرٍ يعودُ على المبدلِ منه.</div>
+  </div>
+
+  <div class="box note"><span class="tag">تنبيهٌ — المطابقةُ غيرُ لازمةٍ في البدلِ</span><p style="margin:0">وهذا جائزٌ: يعني في قضيةِ المطابقةِ بينَ البدلِ والمبدلِ منه في بابِ البدلِ <b>ليست لازمةً</b> — يمكنُ أن يُبدَلَ <b>النكرةُ من المعرفةِ والعكسُ</b> — كما رأينا — أو المعرفةُ من المعرفةِ أو النكرةُ من النكرةِ: لا بأسَ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: بدلُ البعضِ من الكلِّ -->
+<aside class="tq-wrap" data-tq-anchor="s5">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">بدلُ البعضِ من الكلِّ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>مِمَّ يتميَّزُ بدلُ البعضِ من الكلِّ عن سائرِ أقسامِ البدلِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">بأن يكونَ البدلُ جزءًا مما يتجزأُ من المبدلِ منه، سواءٌ كان أقلَّ من الباقي أو مساويًا له أو أكثرَ منه، ولا بدَّ أن يكونَ مضافًا إلى ضميرٍ عائدٍ على المبدلِ منه</span>
+            <span class="tq-why">هذا ضابطُ الدرسِ: المهمُّ أن يكونَ البدلُ جزءًا وأن يكونَ مما يتجزأُ، مع إضافتِهِ إلى ضميرٍ يعودُ على المبدلِ منه، كما في «أكلتُ الرغيفَ ثُلثَه» و«حفظتُ القرآنَ نصفَه».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بأن يكونَ البدلُ هو المبدلَ منه بعينِهِ لا زيادةَ عليه ولا نقصَ منه</span>
+            <span class="tq-why">هذا ضابطُ بدلِ الكلِّ من الكلِّ (المطابقِ) كـ«قامَ زيدٌ أخوك»؛ فـ«أخوك» هو «زيدٌ» بعينِهِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بأن يكونَ البدلُ صفةً يشتملُ عليها المبدلُ منه من صفاتِهِ</span>
+            <span class="tq-why">هذا ضابطُ بدلِ الاشتمالِ كـ«نفعَني زيدٌ عِلمُه»؛ فالعلمُ صفةٌ يشتملُ عليها زيدٌ لا جزءٌ يتجزأُ منه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بأن يكونَ البدلُ عدولًا عن لفظٍ قيلَ خطأً إلى لفظٍ هو الصوابُ</span>
+            <span class="tq-why">هذا وصفُ بدلِ الغلطِ كـ«رأيتُ زيدًا الفرسَ»، ولا تعلقَ له بضابطِ بدلِ البعضِ من الكلِّ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>قالَ الناظمُ: «وبدلُ البَعضِ مِنَ الكُلِّ كَمَنْ … يأكلُ رغيفًا نِصفَهُ يُعطِ الثَّمَنْ» — فما وجهُ جوازِ كونِ البدلِ «نصفَهُ» معرفةً والمبدلِ منه «رغيفًا» نكرةً؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">المطابقةُ بينَ البدلِ والمبدلِ منه في بابِ البدلِ ليست لازمةً، فيجوزُ إبدالُ النكرةِ من المعرفةِ والعكسُ</span>
+            <span class="tq-why">هذا تنبيهُ الدرسِ: جوَّزَ إبدالَ النكرةِ من المعرفةِ والعكسِ والمعرفةِ من المعرفةِ والنكرةِ من النكرةِ، و«نصفُهُ» إنما تعرَّفتْ بإضافتِها إلى الضميرِ العائدِ على المبدلِ منه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">هذا سهوٌ من الناظمِ لأنَّ البدلَ يجبُ أن يطابقَ المبدلَ منه تعريفًا وتنكيرًا</span>
+            <span class="tq-why">لا وجوبَ للمطابقةِ في بابِ البدلِ؛ فقد صرَّحَ الدرسُ بأنها غيرُ لازمةٍ، فليس في بيتِ الناظمِ سهوٌ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«نصفَهُ» نكرةٌ أيضًا لأنَّ النِّصفَ نكرةٌ في أصلِهِ</span>
+            <span class="tq-why">وهمٌ؛ فإنَّ «نصفًا» وإن كانَ نكرةً في أصلِهِ فقد تعرَّفَ بالإضافةِ إلى الضميرِ، ولهذا عدَّهُ الدرسُ معرفةً والمبدلَ منه نكرةً.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ البدلَ هنا بدلُ غلطٍ فيتسامحُ فيه في عدمِ المطابقةِ</span>
+            <span class="tq-why">البدلُ في المثالِ بدلُ بعضٍ من كلٍّ لا بدلُ غلطٍ، وعدمُ وجوبِ المطابقةِ حكمٌ عامٌّ في البدلِ كلِّهِ لا خاصيةٌ للغلطِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٦: بدل الاشتمال ==================== -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">٦</span><h2>بدلُ الاشتمالِ</h2></div>
+
+  <p>ثم ذكرَ ابنُ آجرومٍ مثالًا ثالثًا فقال: <span class="mark">«ونفعَني زيدٌ عِلمُه»</span> — وهذا دليلٌ أو مثالٌ على النوعِ الثالثِ من البدلِ وهو ما سمَّاه <b>بدلَ الاشتمالِ</b>. وبدلُ الاشتمالِ يعني يكونُ بينَه وبينَ المبدلِ منه <b>رابطٌ أو ارتباطٌ بغيرِ الكليّةِ والجزئيّةِ</b>:</p>
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li>فلو كان البدلُ كالًّا للمبدلِ منه فهو <b>بدلُ كلٍّ من كلٍّ</b>.</li>
+    <li>ولو كان جزءًا منه فهو <b>بدلُ بعضٍ من كلٍّ</b>.</li>
+    <li>أما هنا فيمكنُ أن يكونَ <b>صفةً يشتملُ عليها المبدلُ منه</b>: المبدلُ منه يشتملُ على عدةِ صفاتٍ. يعني مثلًا أقولُ: <span class="mark">«أعجبني زيدٌ خُلُقُه»</span> — زيدٌ (الخُلقُ) — زيدٌ يشتملُ على أمورٍ كثيرةٍ: منها الخُلقُ، منها العلمُ، منها الجمالُ: <span class="mark">«أعجبني زيدٌ جمالُه»</span> مثلًا. فهذه كلُّها أشياءُ <b>لا تتجزأُ</b>: يعني ليست جزءًا من زيدٍ، وإنما زيدٌ <b>يشتملُ عليها</b> — صفاتٍ يشتملُ عليها أو يتضمنُها شخصُ زيدٍ.</li>
+  </ul>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«نفعَني زيدٌ عِلمُه»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>نفعني</b>: هذا فعلٌ ماضٍ مبنيٌّ على الفتحِ، <b>والنونُ</b> بعدَه <b>نونُ الوقايةِ</b>: حرفٌ مبنيٌّ على الكسرِ لا محلَّ له من الإعرابِ، <b>وياءُ المتكلمِ</b> بعدَها: ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ <b>مفعولٌ به</b>. أين الفاعلُ؟ الفاعلُ هو <b>زيدٌ</b>: نفعني زيدٌ — «زيدٌ» فاعلٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>عِلمُه</b>: بدلٌ من زيدٍ — <b>بدلُ اشتمالٍ</b> من زيدٍ — مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، والهاءُ فيه ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه.<br>
+    <b>وطبعًا نلاحظُ</b> أنه مثلُ بدلِ البعضِ من كلٍّ: <b>لا بدَّ في بدلِ الاشتمالِ أيضًا أن يشتملَ على ضميرٍ يعودُ على المبدلِ منه</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>مثالُ الناظمِ: <span class="mark">«وبدلُ اشتمالٍ نحوُ: راقَني … محمدٌ جمالُهُ فشاقَني»</span> — أعرِبْه.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>راقني</b>: فعلٌ ماضٍ، <b>والياءُ</b> المتكلمِ فيه مفعولٌ به. <b>محمدٌ</b>: هي الفاعلُ مرفوعٌ. <b>جمالُه</b>: «راقني محمدٌ جمالُه» — <b>بدلُ اشتمالٍ من محمدٍ</b> مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، والهاءُ فيه طبعًا ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: بدلُ الاشتمالِ -->
+<aside class="tq-wrap" data-tq-anchor="s6">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">بدلُ الاشتمالِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما الفرقُ بين بدلِ الاشتمالِ وبدلِ البعضِ من الكلِّ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">البدلُ في الاشتمالِ صفةٌ يشتملُ عليها المبدلُ منه ولا تتجزأُ كـ«نفعَني زيدٌ عِلمُه»، والبدلُ في البعضِ جزءٌ مما يتجزأُ من المبدلِ منه كـ«أكلتُ الرغيفَ ثُلثَه»، وكلاهما لا بدَّ فيه من ضميرٍ يعودُ على المبدلِ منه</span>
+            <span class="tq-why">هذا فرقُ الدرسِ: لو كانَ البدلُ جزءًا من المبدلِ منه فهو بدلُ بعضٍ من كلٍّ، ولو كانَ صفةً يشتملُ عليها المبدلُ منه فهو بدلُ اشتمالٍ، وشرطُ الضميرِ العائدِ على المبدلِ منه جارٍ فيهما جميعًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الاشتمالُ يكونُ في المجروراتِ والبعضُ يكونُ في المنصوباتِ</span>
+            <span class="tq-why">لا تعلقَ لنوعِ البدلِ بحالتِهِ الإعرابيةِ؛ فكلاهما يقعُ مرفوعًا ومنصوبًا ومجرورًا تبعًا للمبدلِ منه في جميعِ إعرابِهِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الاشتمالُ لا يحتاجُ إلى ضميرٍ عائدٍ والبعضُ يحتاجُهُ</span>
+            <span class="tq-why">عكسُ ما قرَّرَهُ الدرسُ؛ فقد نصَّ على أنَّ بدلَ الاشتمالِ مثلُ بدلِ البعضِ لا بدَّ فيه من ضميرٍ يعودُ على المبدلِ منه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">البعضُ لا يكونُ إلا من المعارفِ والاشتمالُ لا يكونُ إلا من النكراتِ</span>
+            <span class="tq-why">المطابقةُ بينَ البدلِ والمبدلِ منه غيرُ لازمةٍ أصلًا، فيجوزُ في البابِ إبدالُ النكرةِ من المعرفةِ والعكسُ، فلا يصحُّ هذا الحصرُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٧: بدل الغلط ==================== -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">٧</span><h2>بدلُ الغلطِ وتنوُّعُه</h2></div>
+
+  <p>النوعُ الرابعُ من أنواعِ البدلِ هو <b>بدلُ الغلطِ</b>، وضربَ له ابنُ آجرومٍ مثالًا بقولِه: <span class="mark">«ورأيتُ زيدًا الفرسَ»</span> — يعني كأنك <b>أردتَ الفرسَ أصلًا</b> لكنك غلطتَ في البدايةِ فقلتَ «زيدًا»، ثم بعد ذلك عَدلتَ فقلتَ: رأيتُ زيدًا الفرسَ. <b>فالفرسُ هي بدلٌ من زيدًا وهي بدلُ غلطٍ</b>.</p>
+
+  <h3 id="s7a">الغلطُ والنسيانُ والإضرابُ والبداءُ</h3>
+
+  <div class="box note"><span class="tag">الحقُّ أنَّ هذا النوعَ قسَّمَه العلماءُ ثلاثةَ أقسامٍ</span><p style="margin:0">١. <b>بدلُ الغلطِ</b> — كما ذكرَ مثالًا عليه ابنُ آجرومٍ.<br>
+  ٢. <b>بدلُ النسيانِ</b>: أن تبنيَ كلامَك في الأولِ على <b>ظنٍّ</b> لا على يقينٍ، ثم يثبتُ خطأُ هذا الظنِّ فتعدلُ عنه.<br>
+  ٣. <b>بدلُ الإضرابِ</b> — أو ما يسمونه <b>بدلَ البداءِ</b>: أن تقصدَ إلى قولِ شيءٍ، ثم يبدو لك بعدَ ذلك شيءٌ أفضلُ منه أو غيرُه أفضلُ منه فتعدلُ إليه.</p></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>مثِّلْ لبدلِ النسيانِ ولبدلِ الإضرابِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>بدلُ النسيانِ</b>: لو رأيتَ مثلًا شخصًا قادمًا من بعيدٍ — شيئًا قادمًا من بعيدٍ — وأنت لا تعرفُ: هل هو إنسانٌ أم غيرُ إنسانٍ، فقلتَ: <span class="mark">«رأيتُ إنسانًا»</span>، ثم قربَ منك فوجدتَه فرسًا فقلتَ: <span class="mark">«فرسًا»</span> — «رأيتُ إنسانًا فرسًا»؛ هنا الكلامُ في البدايةِ كان مبنيًّا على <b>ظنٍّ</b>، ثم تيقنتَ عكسَ ما ظننتَ فذكرتَه — فهذا اسمُه بدلَ النسيانِ.<br>
+    <b>بدلُ الإضرابِ (البداءِ)</b>: تقولُ مثلًا: <span class="mark">«هذه الجاريةُ قمرٌ»</span> ثم تقولُ: <span class="mark">«شمسٌ»</span> — أو العكسُ: «هذه الجاريةُ شمسٌ … قمرٌ» — هذا بدلُ إضرابٍ: تعضُضُ عن الأولِ لأنه بدا لك شيءٌ آخرُ أفضلُ منه فتقولُه.<br>
+    فكلُّها تدورُ في إطارِ <b>العدولِ عن بدلٍ</b> — عن شيءٍ — إلى شيءٍ آخرَ أصبحَ هو البدلَ من الشيءِ المعدولِ عنه، سواءٌ كان على البداءِ أو الإضرابِ أو على النسيانِ أو على الغلطِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>مثالُ الناظمِ: <span class="mark">«وبدلُ الغلطِ نحوُ: قد رَكِبْ … زيدٌ حمارًا فَرَسًا يَبْغي اللَّعِبْ»</span> — أعرِبْه.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«قد ركبَ زيدٌ حمارًا فرسًا» — كأنه أرادَ <b>الفرسَ</b> فغلطَ فقالَ «حمارًا»، فعدلَ فقالَ: «قد ركبَ زيدٌ حمارًا فرسًا». فـ<b>«الفرسُ»</b> (فرسًا) هنا <b>بدلُ غلطٍ من «حمارًا»</b> منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: الغلطُ والنسيانُ والإضرابُ والبداءُ -->
+<aside class="tq-wrap" data-tq-anchor="s7a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الغلطُ والنسيانُ والإضرابُ والبداءُ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ذكرَ ابنُ آجرومٍ بدلَ الغلطِ ومثَّلَ لهُ بـ«رأيتُ زيدًا الفَرَسَ»، ثم إنَّ العلماءَ قسَّموا هذا النوعَ عند التنويعِ — فكم قسمًا قسمَّوهُ وما هي؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">ثلاثةٌ: بدلُ الغلطِ، وبدلُ النسيانِ، وبدلُ الإضرابِ (أو البداءِ)</span>
+            <span class="tq-why">هذا نصُّ الدرسِ: قسَّمَ العلماءُ هذا النوعَ ثلاثةَ أقسامٍ: بدلُ الغلطِ كـ«رأيتُ زيدًا الفرسَ»، وبدلُ النسيانِ وهو المبنيُّ على الظنِّ، وبدلُ الإضرابِ وهو المسمى بالبداءِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أربعةٌ: بدلُ الغلطِ، وبدلُ النسيانِ، وبدلُ الإضرابِ، وبدلُ البداءِ</span>
+            <span class="tq-why">الإضرابُ والبداءُ اسمانِ لقسمٍ واحدٍ كما في الدرسِ: «بدلُ الإضرابِ — أو ما يسمونه بدلَ البداءِ»، فالأقسامُ ثلاثةٌ لا أربعةٌ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">قسمانِ فقط: بدلُ الغلطِ وبدلُ النسيانِ</span>
+            <span class="tq-why">أسقطَ هذا القولُ بدلَ الإضرابِ (البداءِ) الذي ذكرَهُ الدرسُ قسمًا ثالثًا، وهو أن تقصدَ إلى قولِ شيءٍ ثم يبدو لك ما هو أفضلُ منه فتعدلَ إليه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ثلاثةٌ: بدلُ الغلطِ، وبدلُ النسيانِ، وبدلُ الاشتمالِ</span>
+            <span class="tq-why">بدلُ الاشتمالِ قسمٌ مستقلٌّ ثالثٌ من أقسامِ البدلِ الأربعةِ عند ابنِ آجرومٍ، لا فرعٌ من فروعِ بدلِ الغلطِ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>قالَ قائلٌ: «رأيتُ إنسانًا فرسًا» بعدما ظنَّ القادمَ من بعيدٍ إنسانًا فتبيَّنَ له أنَّهُ فرسٌ، وقالَ آخرُ: «هذه الجاريةُ قمرٌ … شمسٌ» — فما نوعُ البدلِ في كلٍّ من المثالينِ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">الأولُ بدلُ نسيانٍ لأنَّ كلامَهُ بُنيَ على ظنٍّ ثم تبيَّنَ خلافُهُ، والثاني بدلُ إضرابٍ (بداءٍ) لأنه بدا له وصفٌ آخرُ أفضلُ فعدلَ عن الأولِ</span>
+            <span class="tq-why">هذا تفصيلُ الدرسِ: من رأى شيئًا من بعيدٍ فظنَّهُ إنسانًا ثم تبيَّنَ فرسًا فقد بنى كلامَهُ على الظنِّ فذلك بدلُ النسيانِ، ومن قالَ «قمرٌ» ثم بدا له «شمسٌ» أفضلُ فقد عدلَ عن الأولِ فذلك بدلُ الإضرابِ أو البداءِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الأولُ بدلُ غلطٍ لأنه أخطأ في لفظِهِ، والثاني بدلُ نسيانٍ لأنه نسي الوصفَ الأولَ</span>
+            <span class="tq-why">الأولُ لم يُخطئ في اللفظِ ابتداءً بل حكمَ بالظنِّ ثم تيقنَ خلافَهُ فهو نسيانٌ لا غلطٌ؛ والثاني لم ينسَ شيئًا بل بدا له الثاني أفضلُ من الأولِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الأولُ بدلُ إضرابٍ والثاني بدلُ نسيانٍ</span>
+            <span class="tq-why">قلبٌ للترتيبِ؛ فالإضرابُ عدولٌ لبداوةِ ما هو أفضلُ وهو صورةُ المثالِ الثاني، والنسيانُ مبنيٌّ على الظنِّ وهو صورةُ المثالِ الأولِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلاهما بدلُ غلطٍ ولا فرقَ بين هذه الأنواعِ في المعنى</span>
+            <span class="tq-why">فرَّقَ العلماءُ بينها: فالغلطُ خطأٌ في اللفظِ ابتداءً كـ«رأيتُ زيدًا الفرسَ»، والنسيانُ مبنيٌّ على الظنِّ، والإضرابُ عدولٌ لاختيارِ الأفضلِ؛ فليست في المعنى سواءً.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٨: تطبيقات وأسئلة ==================== -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">٨</span><h2>تطبيقاتٌ وأسئلةٌ</h2></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>ما عددُ أقسامِ البدلِ وما هي هذه الأقسامُ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>نحن ذكرنا أنَّ البدلَ ينقسمُ إلى <b>أربعةِ أقسامٍ</b>: القسمُ الأولُ هو بدلُ الكلِّ من الكلِّ — أو الشيءِ من الشيءِ — أو البدلُ المطابقُ. ثم النوعُ الثاني هو بدلُ البعضِ من الكلِّ — أو الجزءِ من الكلِّ. ثم النوعُ الثالثُ هو بدلُ الاشتمالِ. ثم النوعُ الرابعُ هو بدلُ الغلطِ — <b>وحدلُ الغلطِ يتنوعُ إلى بدلِ الإضرابِ أو البداءِ، وبدلِ النسيانِ، وبدلِ الغلطِ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«رأيتُ محمدًا …»</span> — <b>أباكَ أم أبوكَ أم أبيكَ؟</b></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«رأيتُ محمدًا أباك»</b>: «أباك» ستكونُ بدلًا من «محمدٍ» — يعني تابعةً لها. فالتابعُ يتبعُ المتبوعَ في الإعرابِ: «محمدًا» هنا هي المتبوعُ وهي منصوبةٌ، فيكونُ التابعُ بعدَها — وهو البدلُ «أباك» — <b>منصوبًا كمثلِها</b>: «محمدًا» منصوبٌ وعلامةُ نصبِه الفتحةُ، و«أباك» منصوبٌ وعلامةُ نصبِه <b>الألفُ</b> لأنه من الأسماءِ الخمسةِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿إِلَى صِرَاطِ الْعَزِيزِ الْحَمِيدِ * اللَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ﴾</span> [إبراهيم: ١–٢] — «اللهِ» بدلٌ: فهل هو بدلُ كلٍّ من كلٍّ، أم بدلُ بعضٍ من كلٍّ، أم بدلُ اشتمالٍ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>لفظُ الجلالةِ هنا «اللهِ» طبعًا <b>بدلٌ من «العزيزِ»</b>، وطبعًا هي <b>مجرورةٌ</b> فجَرَّتْ؛ وهي هنا <b>بدلُ كلٍّ من كلٍّ</b>؛ لأنَّ العزيزَ هو اللهُ، واللهُ هو العزيزُ — وهكذا. فهي بدلُ كلٍّ من كلٍّ — أو شيءٍ من شيءٍ — أو بدلٌ مطابقٌ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلتُ: <span class="mark">«قرأتُ الكتابَ نصفَه»</span> — فما نوعُ البدلِ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا واضحٌ أنها <b>بدلُ بعضٍ من كلٍّ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«بهرني الرجلُ عِلمُه»</span> — هل «علمُه» بدلُ بعضٍ من كلٍّ أم بدلُ اشتمالٍ أم بدلُ شيءٍ من شيءٍ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا هي <b>بدلُ اشتمالٍ</b>، وليستْ بدلَ بعضٍ من كلٍّ؛ لأنَّ العلمَ <b>ليس جزءًا من الرجلِ لا يتجزأُ</b> — يعني ليس جزءًا بائنًا في الرجلِ — وإنما هو <b>صفةٌ يشتملُ عليها الرجلُ</b>؛ فلذلك هو بدلُ اشتمالٍ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تطبيقاتٌ وأسئلةٌ -->
+<aside class="tq-wrap" data-tq-anchor="s8">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تطبيقاتٌ وأسئلةٌ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>إذا قلتَ: «رأيتُ محمدًا …» وأردتَ أن تُتبِعَهُ بدلًا منهُ — فأيُّ الآتي صوابٌ: أباكَ أمْ أبوكَ أمْ أبيكَ؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">«أباك»؛ لأنَّ البدلَ يتبعُ «محمدًا» في النصبِ، وعلامةُ نصبِهِ الألفُ لأنه من الأسماءِ الخمسةِ</span>
+            <span class="tq-why">هذا جوابُ الدرسِ: التابعُ يتبعُ المتبوعَ في الإعرابِ، و«محمدًا» مفعولٌ به منصوبٌ بالفتحةِ، فيكونُ البدلُ «أباك» منصوبًا مثلَهُ وعلامةُ نصبِهِ الألفُ لأنه من الأسماءِ الخمسةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«أبوك»؛ لأنَّ البدلَ يُرفعُ دائمًا إذا أُضيفَ إلى ضميرٍ</span>
+            <span class="tq-why">الإضافةُ إلى الضميرِ لا توجبُ الرفعَ؛ فالبدلُ تابعٌ للمبدلِ منه في جميعِ إعرابِهِ، والمبدلُ منه «محمدًا» منصوبٌ، فيتعينُ نصبُ البدلِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«أبيك»؛ لأنَّ الكافَ تجرُّ ما قبلَها فيكونُ البدلُ مجرورًا</span>
+            <span class="tq-why">كونُ الكافِ مضافًا إليه يجرُّ الضميرَ نفسَهُ ولا يستلزمُ جرَّ المضافِ «أبٍ»؛ فإعرابُ البدلِ تبعٌ لإعرابِ المبدلِ منه المنصوبِ، فيتعينُ «أباك».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">يجوزُ «أباك» و«أبوك» معًا لأنَّ للبدلِ إعرابًا مستقلًّا عن المبدلِ منه</span>
+            <span class="tq-why">لا استقلالَ للبدلِ في إعرابِهِ؛ فهو تابعٌ للمبدلِ منه في جميعِ الإعرابِ، فيتعينُ النصبُ في قولِكَ: «رأيتُ محمدًا أباك».</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٩: شواهد قرآنية ==================== -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">٩</span><h2>شواهدُ قرآنيّةٌ على البدلِ</h2></div>
+
+  <p>نتأملُ الآن بعضَ الآياتِ القرآنيّةِ — الشواهدِ القرآنيّةِ — التي فيها بدلٌ، ونبيِّنُ البدلَ فيها ونرى ما نوعُه:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿يَسْأَلُونَكَ عَنِ الشَّهْرِ الْحَرَامِ قِتَالٍ فِيهِ﴾</span> [البقرة: ٢١٧] — أين البدلُ وما نوعُه؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>«قتالٍ»</b> (فيه) بدلُ اشتمالٍ من «الشهرِ»، وهي طبعًا <b>مجرورةٌ</b>؛ لأنَّ «الشهرَ» (الشهرِ) مجرورٌ كذلك يعني: «عنِ الشهرِ الحرامِ قتالٍ فيه».</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿إِنَّ هَذَا لَفِي الصُّحُفِ الْأُولَى * صُحُفِ إِبْرَاهِيمَ وَمُوسَى﴾</span> [الأعلى: ١٨–١٩] — أين البدلُ وما نوعُه؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«إنَّ هذا لفي الصحفِ الأولى» — <b>الصحفِ</b> اسمٌ مجرورٌ، <b>«صُحُفِ»</b> إبراهيمَ وموسى <b>بدلٌ من «الصحفِ»</b>؛ إذًا كلمةُ «صُحُفِ» بدلٌ من الصحفِ <b>مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ</b>، تابعٌ له في الإعرابِ. وهي <b>بدلُ كلٍّ من كلٍّ</b>؛ لأنَّ الصحفَ الأولى هي صحفُ إبراهيمَ وموسى، لذلك هي بدلُ كلٍّ من كلٍّ كما هو واضحٌ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا﴾</span> [آل عمران: ٩٧] — أين البدلُ وما نوعُه؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>«للهِ»</b>: شبهُ الجملةِ <b>خبرٌ مقدَّمٌ</b>، و<b>«حجُّ»</b> (حجُّ البيتِ) هي <b>المبتدأُ المؤخَّرُ</b>، و<b>«على الناسِ»</b> جارٌّ ومجرورٌ: «الناسِ» اسمٌ مجرورٌ بـ«على». ثم قال: «وللهِ على الناسِ حجُّ البيتِ <b>مَنِ استطاعَ إليهِ سبيلًا</b>» — يعني كان أصلُ التركيبِ: «وللهِ حجُّ البيتِ على الناسِ مَنِ استطاعَ إليهِ سبيلًا» — هل كلُّ الناسِ؟ لا: <b>من استطاعَ إليهِ سبيلًا</b>. إذًا واضحٌ أنَّ البدلَ هنا هو <b>اسمُ الموصولِ «مَن»</b>، والمبدلُ منه هو «الناسِ» وهو مجرورٌ، ومن ثَمَّ «مَن» — طبعًا لأنها اسمُ موصولٍ سيكونُ <b>مبنيًّا على السكونِ المحرَّكِ بالكسرِ</b> (لأنَّ بعدَه ساكنًا) <b>في محلِّ جرٍّ بدلٌ من «الناسِ»</b>. وهو نوعُ البدلِ هنا <b>بدلُ بعضٍ من كلٍّ — أو جزءٍ من كلٍّ</b>؛ لأنَّ «مَنِ استطاعَ إليهِ سبيلًا» هو بعضُ الناسِ — بعضُ الناسِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ * صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ﴾</span> [الفاتحة: ٦–٧] — أين البدلُ وما نوعُه؟ وأعرِبِ الجملةَ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«اهدِنا»</b> هذا فعلٌ ينصبُ مفعولَينِ، فاعلُه ضميرٌ مستترٌ تقديرُه «أنتَ». و«اهدِ» فعلُ دعاءٍ — أو أمرٌ يفيدُ الدعاءَ — مبنيٌّ على <b>حذفِ حرفِ العلةِ</b> لأنه معتلُّ الآخرِ، و<b>«نا»</b> ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ <b>مفعولٌ به أولُ</b>، و<b>«الصراطَ»</b> مفعولٌ به ثانٍ، إذ هو منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، و<b>«المستقيمَ»</b> هي نعتٌ للصراطِ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. ثم قال: «صراطَ الذينَ أنعمتَ عليهم» — إذًا <b>«صراطَ»</b> الثانيةُ هذه <b>بدلٌ من «الصراطِ» الأولى</b>، منصوبٌ طبعًا وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، وهي هنا <b>بدلٌ مطابقٌ — أو بدلُ كلٍّ من كلٍّ — أو بدلُ شيءٍ من شيءٍ</b>؛ لأنَّ الصراطَ المستقيمَ هو صراطُ الذينَ أنعمَ اللهُ عليهم.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿قُتِلَ أَصْحَابُ الْأُخْدُودِ * النَّارِ ذَاتِ الْوَقُودِ﴾</span> [البروج: ٤–٥] — أعرِبْ وبيِّنِ البدلَ ونوعَه.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>هنا طبعًا <b>«قُتِلَ»</b> فعلٌ ماضٍ مبنيٌّ على الفتحِ <b>هو مبنيٌّ لما لم يُسمَّ فاعلُه</b>، و<b>«أصحابُ»</b> هي نائبُ الفاعلِ للفعلِ «قُتِلَ» وهو مرفوعٌ، و<b>«الأخدودِ»</b> مضافٌ إليه مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ على آخرِه. والأخدودُ: شيءٌ يُنبَشُ أو يُحفَرُ في الأرضِ وتوضعُ فيه النارُ وما يُشعلُ فيه النارُ وما تشتعلُ فيه — يعني هو <b>يشتملُ على أمورٍ عديدةٍ</b>. ثم قال: «قُتِلَ أصحابُ الأخدودِ <b>النارِ</b>» — فالنارُ <b>بدلٌ من «الأخدودِ»</b>، ولكنها <b>بدلُ اشتمالٍ</b>؛ لأنَّ الأخدودَ كما ذكرنا يشتملُ على أمورٍ عدةٍ <b>منها النارُ</b>. فالنارُ بدلٌ من الأخدودِ <b>مجرورٌ</b> طبعًا لأنَّ الأخدودَ مجرورٌ مضافٌ إليه، فهي بدلٌ منه مجرورٌ وعلامةُ جرِّها الكسرةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿إِنَّ لِلْمُتَّقِينَ مَفَازًا * حَدَائِقَ وَأَعْنَابًا﴾</span> [النبأ: ٣١–٣٢] — أين البدلُ وما نوعُه؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«إنَّ»</b> حرفُ توكيدٍ ناسخٌ ناصبٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ، <b>«للمتقينَ»</b>: اللامُ حرفُ جرٍّ مبنيٌّ على الكسرِ لا محلَّ له من الإعرابِ، و«المتقينَ» اسمٌ مجرورٌ باللامِ وعلامةُ جرِّه <b>الياءُ</b> لأنه جمعُ مذكرٍ سالمٌ. وشبهُ الجملةِ «للمتقينَ» هو <b>خبرُ «إنَّ» المقدَّمُ</b> — أو في محلِّ رفعٍ خبرُ «إنَّ» مقدمٌ — <b>واسمُها «مفازًا»</b> وهو مؤخرٌ، طبعًا منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. ثم قال: «حدائقَ وأعنابًا» — طبعًا المفازُ للمتقينَ يعني <b>أمورٌ عدةٌ</b>: حدائقُ، أعنابُ، <span class="ayq">﴿وَكَوَاعِبَ أَتْرَابًا﴾</span> إلى آخرِه. فنستطيعُ القولَ إنَّ «مفازًا» هنا <b>أجزاءٌ عدةٌ منها الحدائقُ ومنها الأعنابُ ومنها الكواعبُ</b>؛ فمن ثَمَّ تكونُ <b>«حدائقَ» بدلًا من «مفازًا»</b>، وهي <b>بدلُ بعضٍ من كلٍّ — أو جزءٍ من كلٍّ</b>.</div>
+  </div>
+
+  <h3>جدولُ الشواهدِ</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>الشاهدُ</th><th>البدلُ</th><th>المبدلُ منه</th><th>نوعُ البدلِ</th></tr></thead>
+      <tbody>
+        <tr><td>«قامَ زيدٌ أخوك»</td><td>أخوك — مرفوعٌ بالواوِ</td><td>زيدٌ (فاعلٌ)</td><td>كلٌّ من كلٍّ (مطابقٌ)</td></tr>
+        <tr><td>«أكلتُ الرغيفَ ثلثَه»</td><td>ثلثَه — منصوبٌ بالفتحةِ</td><td>الرغيفَ (مفعولٌ به)</td><td>بعضٌ من كلٍّ</td></tr>
+        <tr><td>«نفعني زيدٌ عِلمُه»</td><td>علمُه — مرفوعٌ بالضمةِ</td><td>زيدٌ (فاعلٌ)</td><td>اشتمالٌ</td></tr>
+        <tr><td>«رأيتُ زيدًا الفرسَ»</td><td>الفرسَ — منصوبٌ بالفتحةِ</td><td>زيدًا (مفعولٌ به)</td><td>غلطٌ</td></tr>
+        <tr><td>﴿…العزيزِ الحميدِ * اللهِ﴾</td><td>اللهِ — مجرورٌ</td><td>العزيزِ</td><td>كلٌّ من كلٍّ (مطابقٌ)</td></tr>
+        <tr><td>﴿…الصحفِ الأولى * صُحُفِ إبراهيمَ وموسى﴾</td><td>صُحُفِ — مجرورٌ بالكسرةِ</td><td>الصحفِ</td><td>كلٌّ من كلٍّ</td></tr>
+        <tr><td>﴿…على الناسِ حجُّ البيتِ منِ استطاعَ إليهِ سبيلا﴾</td><td>«مَن» — مبنى على السكونِ المحرَّكِ بالكسرِ في محلِّ جرٍّ</td><td>الناسِ</td><td>بعضٌ من كلٍّ</td></tr>
+        <tr><td>﴿اهدنا الصراطَ المستقيمَ * صراطَ الذينَ أنعمتَ عليهم﴾</td><td>صراطَ (الثانية) — منصوبٌ بالفتحةِ</td><td>الصراطَ (الأولى)</td><td>كلٌّ من كلٍّ (مطابقٌ)</td></tr>
+        <tr><td>﴿…الشهرِ الحرامِ قتالٍ فيه﴾</td><td>قتالٍ — مجرورٌ</td><td>الشهرِ</td><td>اشتمالٌ</td></tr>
+        <tr><td>﴿قُتِلَ أصحابُ الأخدودِ * النارِ ذاتِ الوقودِ﴾</td><td>النارِ — مجرورٌ</td><td>الأخدودِ</td><td>اشتمالٌ</td></tr>
+        <tr><td>﴿إنَّ للمتقينَ مفازًا * حدائقَ وأعنابا﴾</td><td>حدائقَ — منصوبٌ بالفتحةِ</td><td>مفازًا</td><td>بعضٌ من كلٍّ</td></tr>
+        <tr><td>﴿قمِ الليلَ إلا قليلًا * نصفَه﴾</td><td>نصفَه — منصوبٌ بالفتحةِ</td><td>الليلَ</td><td>بعضٌ من كلٍّ</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: شواهدُ قرآنيّةٌ على البدلِ -->
+<aside class="tq-wrap" data-tq-anchor="s9">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">شواهدُ قرآنيّةٌ على البدلِ · ٣ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِهِ تعالى: ﴿اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ * صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ﴾ [الفاتحة: ٦–٧] — عيِّنِ البدلَ وبيِّنْ نوعَهُ وإعرابَهُ.</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">«صراطَ» الثانيةُ بدلٌ من «الصراطِ» الأولى منصوبٌ وعلامةُ نصبِهِ الفتحةُ الظاهرةُ، وهو بدلُ كلٍّ من كلٍّ (مطابقٌ) لأنَّ الصراطَ المستقيمَ هو صراطُ الذينَ أنعمَ اللهُ عليهم</span>
+            <span class="tq-why">هذا بيانُ الدرسِ: «اهدِنا» فعلُ دعاءٍ ينصبُ مفعولينِ، و«الصراطَ» الأولى مفعولٌ به ثانٍ منصوبٌ، و«صراطَ» الثانيةُ بدلٌ منها تبعَها في النصبِ، وهي بدلُ كلٍّ من كلٍّ — أو بدلٌ مطابقٌ — أو بدلُ شيءٍ من شيءٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«صراطَ» الثانيةُ بدلُ بعضٍ من كلٍّ لأنها بعضُ الصراطِ المستقيمِ</span>
+            <span class="tq-why">ليست بعضًا من الصراطِ؛ فإنَّ صراطَ الذينَ أنعمَ اللهُ عليهم هو الصراطُ المستقيمُ نفسُهُ لا بعضُهُ، ولهذا جعلَهُ الدرسُ بدلًا مطابقًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«صراطَ» الثانيةُ نعتٌ لـ«الصراطِ» الأولى لإعادتِها بلفظِها</span>
+            <span class="tq-why">إعادةُ اللفظِ هنا ليست نعتًا؛ فالنعتُ يكشفُ صفةً في المنعوتِ، وهنا إعادةُ المسمى بعينِهِ على جهةِ البدليةِ كما حكمَ الدرسُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«الذينَ» هي البدلُ لأنها اسمُ موصولٍ تابعٌ لما قبلَهُ</span>
+            <span class="tq-why">«الذينَ» اسمٌ موصولٌ مضافٌ إليه وصلتُهُ جملةُ «أنعمتَ عليهم»، فليست بدلًا؛ البدلُ هو «صراطَ» الثانيةُ كما فصَّلَ الدرسُ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>في قولِهِ تعالى: ﴿وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا﴾ [آل عمران: ٩٧] — لماذا كانَ «مَنِ استطاعَ» بدلَ بعضٍ من كلٍّ من «الناسِ»؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ المرادَ بعضُ الناسِ وهم المستطيعونَ دونَ سائرِهم، فـ«مَن» اسمُ موصولٍ مبنيٌّ على السكونِ المحرَّكِ بالكسرِ في محلِّ جرٍّ بدلٌ من «الناسِ»</span>
+            <span class="tq-why">هذا استدلالُ الدرسِ: كانَ أصلُ التركيبِ «وللهِ حجُّ البيتِ على الناسِ»، ثم قالَ «مَنِ استطاعَ إليهِ سبيلًا»، فليس الحجُّ على كلِّ الناسِ بل على بعضِهم، فنابَ البدلُ عن بعضِ المبدلِ منه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «مَن» حرفُ شرطٍ لا اسمُ موصولٍ، فلا تقعُ بدلًا من «الناسِ»</span>
+            <span class="tq-why">«مَن» هنا اسمُ موصولٍ لا حرفُ شرطٍ، بدليلِ أنها بدلٌ من «الناسِ» المجرورِ، فهي مبنيَّةٌ على السكونِ المحرَّكِ بالكسرِ في محلِّ جرٍّ كما نصَّ الدرسُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ الحجَّ فرضٌ على كلِّ الناسِ فكانَ بدلَ كلٍّ من كلٍّ</span>
+            <span class="tq-why">لو كانَ كلُّ الناسِ مرادًا لكانَ بدلَ كلٍّ من كلٍّ، لكنَّ الآيةَ قيَّدتِ الفريضةَ بالاستطاعةِ، فالمرادُ بعضُ الناسِ وحدَهم.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ الاستطاعةَ صفةٌ يشتملُ عليها الناسُ فكانَ بدلَ اشتمالٍ</span>
+            <span class="tq-why">البدلُ ليس صفةً يشتملُ عليها الناسُ، بل «مَنِ استطاعَ إليهِ سبيلًا» طائفةٌ من الناسِ أنفسِهم، ولهذا كانَ بدلَ بعضٍ لا بدلَ اشتمالٍ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٣</span>بمَ فسَّرَ الشيخُ كونَ «النارِ» في قولِهِ تعالى: ﴿قُتِلَ أَصْحَابُ الْأُخْدُودِ * النَّارِ ذَاتِ الْوَقُودِ﴾ [البروج: ٤–٥] بدلَ اشتمالٍ من «الأخدودِ»؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">بأنَّ الأخدودَ يشتملُ على أمورٍ عدةٍ منها النارُ، فالنارُ بدلٌ منه مجرورٌ بالكسرةِ الظاهرةِ</span>
+            <span class="tq-why">هذا توجيهُ الدرسِ: الأخدودُ شيءٌ يُنبَشُ في الأرضِ وتوضعُ فيهِ النارُ ويشتملُ على أمورٍ عدةٍ منها النارُ، فكانتِ النارُ بدلَ اشتمالٍ من «الأخدودِ» المضافِ إليه المجرورِ، فتبعَتْهُ في الجرِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بأنَّ النارَ هي الأخدودُ بعينِهِ فيكونُ بدلَ كلٍّ من كلٍّ</span>
+            <span class="tq-why">النارُ غيرُ الأخدودِ؛ فالأخدودُ شيءٌ يُنبَشُ أو يُحفَرُ في الأرضِ، وما النارُ إلا واحدٌ مما يوضعُ فيهِ، فلذلك لم يكنْ بدلَ كلٍّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بأنَّ النارَ جزءٌ متجزئٌ منه كالثلثِ من الرغيفِ فيكونُ بدلَ بعضٍ</span>
+            <span class="tq-why">جعلَهُ الدرسُ بدلَ اشتمالٍ لا بدلَ بعضٍ؛ لأنَّ النارَ مما يشتملُ عليه الأخدودُ ضمنَ أمورٍ عدةٍ، لا جزءًا بائنًا يتجزأُ منه كما يتجزأُ الرغيفُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بأنَّ «النارِ» بدلٌ من «أصحابُ» نائبِ الفاعلِ فتكونُ مرفوعةً</span>
+            <span class="tq-why">«أصحابُ» نائبُ فاعلٍ مرفوعٌ حقًّا، لكنَّ البدلَ ليس منه؛ فـ«النارِ» بدلٌ من «الأخدودِ» المضافِ إليه المجرورِ، فتبعَتْهُ في الجرِّ لا في الرفعِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ١٠: الخلاصة ==================== -->
+<section id="s10">
+  <div class="sec-head"><span class="sec-num">١٠</span><h2>خلاصةُ الدرس</h2></div>
+
+  <ul class="summary-points">
+    <li><b>البدلُ في اللغةِ العربيةِ تابعٌ للمبدلِ منه</b> — اسمٌ من اسمٍ أو فعلٌ من فعلٍ — <b>يتبعُه في جميعِ إعرابِه</b>.</li>
+    <li>وهو على <b>أربعةِ أنواعٍ</b>: بدلُ <b>الكلِّ من الكلِّ</b> (أو الشيءِ من الشيءِ أو البدلِ المطابقِ: «قامَ زيدٌ أخوك»)، وبدلُ <b>البعضِ من الكلِّ</b>، وبدلُ <b>الاشتمالِ</b>، وبدلُ <b>الغلطِ</b>.</li>
+    <li><b>ضابطُ بدلِ البعضِ من الكلِّ</b>: أن يكونَ البدلُ <b>جزءًا مما يتجزأُ</b> من المبدلِ منه، ولا بدَّ أن يكونَ مضافًا إلى ضميرٍ عائدٍ على المبدلِ منه — كما في قولِه تعالى: <span class="ayq">﴿قُمِ اللَّيْلَ إِلَّا قَلِيلًا * نِصْفَهُ أَوِ انْقُصْ مِنْهُ قَلِيلًا﴾</span> [المزمل: ٢–٣]: «نصفَه» هنا بدلُ بعضٍ من كلٍّ من «الليلِ».</li>
+    <li><b>ضابطُ بدلِ الاشتمالِ</b>: أن يكونَ البدلُ <b>صفةً يشتملُ عليها المبدلُ منه</b> — ولا بدَّ فيه أيضًا من ضميرٍ يعودُ على المبدلِ منه (نفعني زيدٌ عِلمُه، بهرني الرجلُ عِلمُه).</li>
+    <li><b>المطابقةُ بينَ البدلِ والمبدلِ منه ليست لازمةً</b>: يُبدَلُ النكرةُ من المعرفةِ («يأكلُ رغيفًا نصفَهُ») والعكسُ والمعرفةُ من المعرفةِ والنكرةُ من النكرةِ.</li>
+    <li><b>بدلُ الغلطِ</b> ذكرَه ابنُ آجرومٍ وحدَه، ولكن عندَ العلماءِ نوعانِ آخرانِ يندرجانِ تحتَ عنوانِ بدلِ الغلطِ: <b>بدلُ البداءِ (الإضرابِ)</b> — تقولُ شيئًا ثم يبدو لك أفضلُ منه فتعْضُضُ عن الأولِ وتثبِتُ الثاني — <b>وبدلُ النسيانِ</b> — تبني كلامَك على ظنٍّ ثم تتيقنُ عكسَه فتعدلُ عن المظنونِ إلى اليقينِ فتذكرَه بدلًا منه.</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>النوعُ</th><th>ضابطُه</th><th>مثالُه</th></tr></thead>
+      <tbody>
+        <tr><td>بدلُ الكلِّ من الكلِّ (المطابقُ)</td><td>البدلُ هو المبدلُ منه بعينِه</td><td>«قامَ زيدٌ أخوك»، ﴿إلى صراطِ العزيزِ الحميدِ * اللهِ﴾</td></tr>
+        <tr><td>بدلُ البعضِ من الكلِّ</td><td>البدلُ جزءٌ مما يتجزأُ + ضميرٌ عائدٌ</td><td>«أكلتُ الرغيفَ ثلثَه»، ﴿حدائقَ وأعنابا﴾</td></tr>
+        <tr><td>بدلُ الاشتمالِ</td><td>البدلُ صفةٌ يشتملُ عليها المبدلُ منه + ضميرٌ عائدٌ</td><td>«نفعني زيدٌ عِلمُه»، ﴿النارِ ذاتِ الوقودِ﴾</td></tr>
+        <tr><td>بدلُ الغلطِ (ومعه النسيانُ والبداءُ)</td><td>قولُ الشيءِ خطأً أو ظنًّا أو عدولًا ثم استدراكُه بالصوابِ</td><td>«رأيتُ زيدًا الفرسَ»، «رأيتُ إنسانًا فرسًا»، «هذه الجاريةُ شمسٌ قمرٌ»</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box note"><span class="tag">تمَّ الدرسُ</span><p style="margin:0">بهذا نكونُ قد أنهينا <b>البدلَ</b> — وهو آخرُ التوابعِ — <b>تفصيلًا نظريًّا وتطبيقيًّا</b>، وبه تمَّتِ التوابعُ الأربعةُ: النعتُ والعطفُ والتوكيدُ والبدلُ. وسيكونُ لقاؤُنا القادمُ بإذنِ اللهِ تعالى في الكلامِ على <b>المنصوباتِ</b> — وهي متعددةٌ سنشرعُ فيها واحدًا تلوَ الآخرِ في الدروسِ القادمةِ إن شاءَ اللهُ تعالى، والسلامُ عليكم ورحمةُ اللهِ وبركاتُه.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<footer style="text-align:center;color:var(--muted);font-size:15px;margin-top:50px;border-top:1px solid var(--line);padding-top:18px">
+  صِيغَ هذا الملفُ كتابيًّا من التفريغِ الصوتيِّ للدرسِ ٢٢ من سلسلةِ «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بإلقاءِ فضيلةِ الشيخِ الدكتورِ بشير الدماطي حفظه الله —
+  <a href="https://www.youtube.com/watch?v=AIB_rPHjeY4" target="_blank" rel="noopener" style="color:var(--green-700)">رابطُ الدرسِ الأصليِّ</a>
+</footer>
+
+</main>
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+
+</body>
+</html>

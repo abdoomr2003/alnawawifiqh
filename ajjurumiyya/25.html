@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بابُ المَصدرِ — الدرس ٢٥ من حقيبة المشجرات والتمرينات على الآجرومية ونظمها — فضيلة الشيخ الدكتور بشير الدماطي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#faf7ef;
+  --card:#ffffff;
+  --ink:#26241d;
+  --muted:#6b6455;
+  --green-900:#0d3b2a;
+  --green-700:#175139;
+  --green-600:#1e6a4f;
+  --green-100:#e6f0e9;
+  --gold-900:#8a6414;
+  --gold-700:#b08a2e;
+  --gold-500:#c9a227;
+  --gold-200:#ead9a8;
+  --gold-050:#faf3df;
+  --blue-700:#31567d;
+  --maroon-700:#7a3040;
+  --line:#e3dbc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Amiri','Traditional Arabic','Sakkal Majalla',serif;
+  font-size:19px;
+  line-height:2.05;
+  direction:rtl;
+}
+.page{max-width:920px;margin:0 auto;padding:0 20px 70px}
+
+/* ============ الغلاف ============ */
+.cover{
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201,162,39,.20), transparent 62%),
+    linear-gradient(168deg,#10402c 0%, #175139 48%, #0a2c1f 100%);
+  color:#f3ecd8;
+  padding:64px 22px;
+  min-height:96vh;
+  display:flex;align-items:center;justify-content:center;
+}
+.cover-frame{
+  position:relative;
+  width:100%;max-width:660px;
+  text-align:center;
+  padding:60px 40px 46px;
+  border:1.5px solid rgba(201,162,39,.8);
+  border-radius:4px;
+  box-shadow:0 0 0 7px rgba(201,162,39,.12), inset 0 0 0 1px rgba(201,162,39,.35), inset 0 0 70px rgba(0,0,0,.28);
+}
+.cover-frame::before{
+  content:'';position:absolute;inset:11px;
+  border:3px double rgba(201,162,39,.55);
+  border-radius:3px;pointer-events:none;
+}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-500)}
+.corner.c1{top:20px;right:20px;border-top-width:3px;border-right-width:3px}
+.corner.c2{top:20px;left:20px;border-top-width:3px;border-left-width:3px}
+.corner.c3{bottom:20px;right:20px;border-bottom-width:3px;border-right-width:3px}
+.corner.c4{bottom:20px;left:20px;border-bottom-width:3px;border-left-width:3px}
+.cover-basmala{font-size:22px;color:var(--gold-200);margin-bottom:6px}
+.cover-series{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:15px;letter-spacing:.5px;
+  color:var(--gold-200);
+  margin:18px 0 4px;
+}
+.cover-title{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:58px;font-weight:700;
+  color:#f7ead0;
+  margin:10px 0 2px;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover-sub{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#d9e8dd;margin:6px 0 4px;
+}
+.cover-speaker{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#f7ead0;
+  margin:16px 0 2px;
+}
+.cover-speaker .by{color:var(--gold-200);font-size:14.5px;letter-spacing:.4px}
+.cover-author{font-size:18px;color:#e9dfc2;margin-top:22px;line-height:1.9}
+.cover-author b{color:#f7ead0}
+.cover-link{
+  display:inline-block;
+  margin-top:26px;
+  padding:10px 30px;
+  border:1.5px solid var(--gold-500);
+  border-radius:99px;
+  color:#f7ead0;
+  text-decoration:none;
+  font-family:'Reem Kufi',sans-serif;
+  font-size:16px;
+  background:rgba(201,162,39,.10);
+  transition:background .2s;
+}
+.cover-link:hover{background:rgba(201,162,39,.24)}
+.cover-note{margin-top:26px;font-size:14.5px;color:#c8d4c6}
+.orn{display:block;margin:14px auto}
+
+/* ============ الفهرس ============ */
+.toc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:30px 34px 24px;
+  margin:40px 0 10px;
+  box-shadow:0 1px 2px rgba(60,50,20,.05);
+}
+.toc h2{
+  font-family:'Reem Kufi',sans-serif;
+  color:var(--green-900);
+  text-align:center;
+  margin:0 0 6px;
+  font-size:29px;
+}
+.toc ol{list-style:none;padding:0;margin:14px 0 0}
+.toc li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.toc .t-num{
+  background:var(--green-700);color:#fff;
+  min-width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:none;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc a:hover{color:var(--green-700)}
+.toc .dots{flex:1;border-bottom:2px dotted var(--gold-500);opacity:.55;transform:translateY(2px)}
+.toc ul.sub{list-style:none;margin:2px 0 6px;padding-right:44px}
+.toc ul.sub li{padding:2px 0}
+.toc ul.sub a{font-weight:400;color:var(--muted);font-size:17px}
+.toc ul.sub li::before{content:'—';color:var(--gold-700);margin-left:8px}
+
+/* ============ العناوين والأقسام ============ */
+section{margin:52px 0}
+.sec-head{
+  display:flex;align-items:center;gap:15px;
+  border-bottom:3px double var(--gold-500);
+  padding-bottom:10px;margin-bottom:20px;
+}
+.sec-num{
+  width:46px;height:46px;flex:none;border-radius:13px;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-size:23px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+h2{font-family:'Reem Kufi',sans-serif;color:var(--green-900);font-size:30px;margin:0}
+h3{
+  font-family:'Reem Kufi',sans-serif;color:var(--green-700);
+  font-size:23px;margin:34px 0 10px;
+}
+h3::before{
+  content:'';display:inline-block;width:11px;height:11px;
+  background:var(--gold-500);transform:rotate(45deg);
+  margin-left:10px;vertical-align:middle;
+}
+p{margin:0 0 14px}
+b,strong{color:var(--green-900)}
+.term{color:var(--gold-900);font-weight:700}
+.mark{color:var(--gold-900);font-weight:700}
+.ayq{color:var(--green-900);font-weight:700}
+.back-top{
+  display:block;text-align:left;
+  font-size:14.5px;color:var(--muted);
+  text-decoration:none;margin-top:18px;
+}
+.back-top:hover{color:var(--green-700)}
+
+/* ============ الصناديق ============ */
+.box{border-radius:12px;padding:18px 22px 15px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.tag{
+  display:inline-block;font-size:14px;font-weight:600;
+  padding:1px 15px;border-radius:99px;margin-bottom:9px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.matn{
+  background:linear-gradient(180deg,#fdf9ee,#f9f1da);
+  border:1.5px solid var(--gold-500);border-right-width:6px;
+}
+.matn .tag{background:var(--gold-700);color:#fff}
+.matn p{font-size:22px;font-weight:700;margin:0;color:#4a3b12;line-height:2.15}
+.matn p .src{display:block;font-size:15px;font-weight:400;color:var(--gold-900);margin-top:6px}
+.poem{margin:2px 0 0;text-align:center}
+.poem .ln{font-size:21px;font-weight:700;color:#4a3b12;line-height:2.35}
+.quran{background:linear-gradient(180deg,#eff6f1,#e8f1eb);border:1px solid #bcd8c6;border-right:5px solid var(--green-700)}
+.quran .tag{background:var(--green-700);color:#fff}
+.quran .ayah{font-size:23px;font-weight:700;color:var(--green-900);margin:0;line-height:2.1}
+.quran .ref{display:block;font-size:15px;color:var(--gold-900);margin-top:7px;font-weight:700}
+.note{background:#fff8e6;border:1.5px dashed var(--gold-500)}
+.note .tag{background:#fff;color:var(--gold-900);border:1px solid var(--gold-500)}
+.example{background:#fff;border:1px dashed #cbbf9d}
+.example .tag{background:#efe5c5;color:#6b5518}
+
+/* ============ أسئلة وأجوبة ============ */
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 20px 13px;margin:20px 0}
+.q{font-weight:700;color:var(--green-900)}
+.q .q-badge{background:var(--green-700)}
+.a{margin-top:9px;border-top:1px dashed var(--line);padding-top:10px}
+.a .q-badge{background:var(--gold-700)}
+.q-badge{
+  display:inline-block;color:#fff;font-size:13.5px;font-weight:600;
+  padding:1px 13px;border-radius:99px;margin-left:9px;
+  font-family:'Reem Kufi',sans-serif;vertical-align:middle;
+}
+
+/* ============ المخططات ============ */
+.diagram{
+  background:linear-gradient(180deg,#fffdf7,#faf7ef);
+  border:1px solid var(--line);border-radius:14px;
+  padding:22px 20px 16px;margin:26px 0;
+}
+.diagram figcaption,.diagram .dcap{
+  text-align:center;font-size:15.5px;color:var(--gold-900);
+  margin-top:14px;font-weight:700;
+}
+.tree-root{
+  max-width:420px;margin:0 auto;text-align:center;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;
+  padding:11px 20px;border-radius:12px;font-size:19px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.tree-root.gold{background:var(--gold-700)}
+.tree-stem{width:3px;height:26px;background:var(--gold-500);margin:0 auto}
+.tree-row{display:flex;gap:14px;position:relative;padding-top:26px}
+.tree-row.cols-2::before{right:25%;left:25%}
+.tree-row.cols-3::before{right:16.66%;left:16.66%}
+.tree-row.cols-4::before{right:12.5%;left:12.5%}
+.tree-row.cols-5::before{right:10%;left:10%}
+.tree-row::before{
+  content:'';position:absolute;top:0;height:3px;
+  background:var(--gold-500);
+}
+.node{
+  position:relative;flex:1;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;
+  padding:13px 13px 11px;text-align:center;
+}
+.node::before{
+  content:'';position:absolute;top:-26px;right:50%;
+  transform:translateX(50%);width:3px;height:26px;
+  background:var(--gold-500);
+}
+.node .n-title{font-family:'Reem Kufi',sans-serif;font-size:18.5px;color:var(--green-900);font-weight:600;margin-bottom:5px}
+.node .n-sub{font-size:16px;color:#54503f;line-height:1.95}
+.node .n-sub ul{margin:4px 0 0;padding-right:18px;text-align:right}
+.node.green{border-color:var(--green-600);background:#f3f9f5}
+.node.blue{border-color:var(--blue-700);background:#eff5fa}
+.node.maroon{border-color:var(--maroon-700);background:#faf1f3}
+.node.goldb{border-color:var(--gold-700);background:#fdf8e9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{
+  display:inline-block;background:var(--green-700);color:#fff;
+  border-radius:99px;padding:3px 18px;font-weight:700;font-size:17px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.chip.blue{background:var(--blue-700)}
+.chip.gold{background:var(--gold-700)}
+.chip.plain{background:#fff;color:var(--green-900);border:1.5px solid var(--green-600)}
+.flow-lane{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;margin-top:14px;
+}
+.flow-lane .fa{color:var(--gold-700);font-weight:700;font-size:20px}
+.flow-lane .lane-note{flex-basis:100%;font-size:16px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+@media (max-width:720px){
+  .tree-row{flex-direction:column;gap:26px}
+  .tree-row::before,.node::before{display:none}
+}
+
+/* ============ الجداول ============ */
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th{
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-weight:500;
+  padding:9px 12px;border:1px solid #10402c;font-size:16.5px;
+}
+td{border:1px solid var(--line);padding:8px 12px;background:#fff;vertical-align:top;line-height:1.9}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+
+/* ============ الخلاصة ============ */
+.summary-points{margin:0;padding-right:22px}
+.summary-points li{margin-bottom:10px}
+
+/* ============ الطباعة ============ */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{font-size:12.5pt;background:#fff}
+  .no-print{display:none!important}
+  .cover{min-height:auto;padding:90px 20px;page-break-after:always}
+  section{margin:26pt 0}
+  .box,.diagram,.qa,.table-wrap,figure{page-break-inside:avoid}
+  h2,h3{page-break-after:avoid}
+  a{color:inherit;text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ==================== الغلاف ==================== -->
+<header class="cover" id="cover">
+  <div class="cover-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="cover-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-series">سِلْسِلَة: حقيبة المشجرات والتمرينات على الآجرومية ونظمها</div>
+    <h1 class="cover-title">بابُ المَصدرِ</h1>
+    <div class="cover-sub">الدرس ٢٥: المفعولُ المطلقُ — لفظيُّه ومعنويُّه، ووظائفُه الثلاثُ، والنوائبُ عن المصدرِ، ومصادرُ لا تكونُ إلا مفعولًا مطلقًا</div>
+    <div class="cover-speaker"><span class="by">إلقاءُ وشرحُ</span> فضيلةِ الشيخِ الدكتورِ بشير الدماطي <span class="by">حفظه الله</span></div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-author">
+      شرحٌ وتدريباتٌ على متنِ <b>المقدّمةِ الآجروميّةِ</b><br>
+      لصاحبِها الإمامِ <b>محمدِ بنِ محمدِ بنِ داودَ الصنهاجيِّ</b> «ابنِ آجروم» النحويِّ <b>(٦٧٢ – ٧٢٣ هـ)</b><br>
+      ومنظومتِها للعلامةِ النحويِّ <b>محمدِ بنِ آبِّه الشنقيطيِّ</b>
+    </div>
+    <a class="cover-link" href="https://www.youtube.com/watch?v=M8Obwe7T79A" target="_blank" rel="noopener">⬥ الدرس الأصلي على يوتيوب ⬥</a>
+    <div class="cover-note">تحريرٌ كتابيٌّ مُعادُ صياغتِه من التفريغ الصوتي للدرس — للمراجعة والاستعمال الدراسي</div>
+  </div>
+</header>
+
+<main class="page">
+
+<!-- ==================== الفهرس ==================== -->
+<nav class="toc" id="toc">
+  <h2>فهرسُ المحتويات</h2>
+  <svg class="orn" width="200" height="16" viewBox="0 0 200 16" aria-hidden="true">
+    <line x1="4" y1="8" x2="76" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+    <path d="M100 1 L107 8 L100 15 L93 8 Z" fill="none" stroke="#b08a2e" stroke-width="1.4"/>
+    <line x1="124" y1="8" x2="196" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+  </svg>
+  <ol>
+    <li><span class="t-num">١</span><a href="#s1">افتتاحيةُ الدرس</a><span class="dots"></span></li>
+    <li><span class="t-num">٢</span><a href="#s2">نصُّ المتنِ ونظمُ الشنقيطيِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٣</span><a href="#s3">مفهومُ المصدرِ وقسماه</a><span class="dots"></span></li>
+    <li><span class="t-num">٤</span><a href="#s4">وظائفُ المصدرِ المنصوبِ: التأكيدُ وبيانُ النوعِ وبيانُ العددِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٥</span><a href="#s5">النوائبُ عن المصدرِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٦</span><a href="#s6">مصادرُ لا تكونُ إلا مفعولًا مطلقًا</a><span class="dots"></span></li>
+    <li><span class="t-num">٧</span><a href="#s7">تطبيقاتٌ قرآنيّةٌ ونحويّةٌ</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s7a">نوابُ المصدرِ في القرآنِ</a></li>
+        <li><a href="#s7b">حذفُ الفعلِ وبقاءُ المفعولِ المطلقِ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٨</span><a href="#s8">أسئلةٌ وتقويمٌ</a><span class="dots"></span></li>
+    <li><span class="t-num">٩</span><a href="#s9">خلاصةُ الدرس</a><span class="dots"></span></li>
+  </ol>
+</nav>
+
+<!-- ==================== ١: افتتاحية ==================== -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">١</span><h2>افتتاحيةُ الدرس</h2></div>
+
+  <p>بسمِ اللهِ الرحمنِ الرحيمِ، الحمدُ للهِ حمدًا كما ينبغي لجلالِهِ وكمالِهِ، وصلاتُهُ وسلامُهُ على النبيِّ المصطفى وآلِهِ، وبعدُ: فحيّاكم اللهُ أيها الإخوةُ الكرامُ وأيتها الأخواتُ الفضلياتُ مع درسٍ جديدٍ من دروسِ متنِ الآجروميّةِ، وهو <b>بابُ المصدرِ — أو <span class="mark">المفعولُ المطلقُ</span></b>. ونقرأُ أولًا كلامَ ابنِ آجرومٍ، ثم نقرأُ أبياتَ الناظمِ الشنقيطيِّ، ثم نشرعُ في تفصيلِ وبيانِ الدرسِ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٢: المتن والنظم ==================== -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">٢</span><h2>نصُّ المتنِ ونظمُ الشنقيطيِّ</h2></div>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«بابُ المَصدَرِ: المَصدَرُ هو الاسمُ المنصوبُ، الذي يجيءُ ثالثًا في تصريفِ الفعلِ، نحوُ: ضربَ يَضرِبُ ضربًا. وهو قسمانِ: لَفظِيٌّ ومَعنَوِيٌّ. فإنْ وافَقَ لفظُهُ لفظَ فعلِهِ فهو لفظيٌّ، نحوُ: قَتَلتُهُ قتلا. وإنْ وافَقَ مَعنَى فعلِهِ دونَ لفظِهِ فهو معنويٌّ، نحوُ: جلستُ قُعودًا، وقُمتُ وقوفًا، وما أشبَهَ ذلك.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>وقال الناظمُ الشنقيطيُّ في بابِ المصدرِ:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">المَصدَرُ اسمٌ جاءَ ثالثًا لَدى … تصريفِ فعلٍ وانتصابُهُ بَدا</div>
+      <div class="ln">وهوَ لَدى كلِّ فَتًى نَحويِّ … ما بينَ لَفظِيٍّ ومَعنَويِّ</div>
+      <div class="ln">فذاكَ ما وافَقَ لفظَ فِعلِهِ … كزُرْتَهُ زِيارةً لِفَضْلِهِ</div>
+      <div class="ln">وذا مُوافِقٌ لِمَعناهُ بِلا … وِفاقِ لفظٍ كَفَرِحتُ جَذَلا</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٣: مفهوم المصدر ==================== -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">٣</span><h2>مفهومُ المصدرِ وقسماه</h2></div>
+
+  <p><b>المفعولُ المطلقُ هو مصدرٌ منصوبٌ</b>، ولا يكونُ إلا مصدرًا: <b>إما أن يكونَ من لفظِ الفعلِ المذكورِ، وإما أن يكونَ بمعناه</b>؛ كما مثَّلَ ابنُ آجرومِ: «جلستُ قعودًا» و«قمتُ وقوفًا» — فـ<span class="mark">«قعودًا»</span> موافقٌ في المعنى للجلوسِ، و<span class="mark">«وقوفًا»</span> موافقٌ في المعنى للقيامِ. أو أقولُ: <span class="mark">«تبسَّمتُ ضحكًا»</span> — فالضحكُ في معنى التبسُّمِ فيكونُ مصدرًا للفعلِ المذكورِ لكن موافقًا <b>لمعناه لا للفظِهِ</b>.</p>
+
+  <figure class="diagram">
+    <div class="cards">
+      <div class="node green"><div class="n-title">المصدرُ اللفظيُّ</div><div class="n-sub">وافَقَ <b>لفظُه لفظَ فعلِهِ</b><br>«قتلتُهُ قتلًا»<br>«زرتُهُ زيارةً»<br>«فرحَ فرحًا»</div></div>
+      <div class="node blue"><div class="n-title">المصدرُ المعنويُّ</div><div class="n-sub">وافَقَ <b>معنَى فعلِه دونَ لفظِهِ</b><br>«جلستُ قعودًا»<br>«قمتُ وقوفًا»<br>«تبسَّمتُ ضحكًا» — «فرحتُ جذلًا»</div></div>
+    </div>
+    <div class="dcap">شكل (١): قسما المصدرِ — ويعرَبُ المصدرُ في التركيبِ مفعولًا مطلقًا، وهو النوعُ الثاني من المفاعيلِ بعدَ المفعولِ به</div>
+  </figure>
+
+  <div class="box note"><span class="tag">موضعُه من المفاعيلِ</span><p style="margin:0">ويعرَبُ المصدرُ — كما قلنا — <b>مفعولًا مطلقًا</b> في التركيبِ، وهو <b>النوعُ الثاني من المفاعيلِ بعدَ المفعولِ به</b>.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: مفهومُ المصدرِ وقسماه -->
+<aside class="tq-wrap" data-tq-anchor="s3">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">مفهومُ المصدرِ وقسماه · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما المرادُ بالمصدرِ كما حَدَّهُ ابنُ آجرومٍ في المتنِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">الاسمُ المنصوبُ الذي يجيءُ ثالثًا في تصريفِ الفعلِ، نحوُ: ضربَ يضربُ ضربًا</span>
+            <span class="tq-why">هذا نصُّ المتنِ؛ فالمصدرُ اسمٌ منصوبٌ يجيءُ ثالثًا في تصريفِ الفعلِ: ماضٍ ثم مضارعٌ ثم مصدرٌ، وهو الذي يُعرَبُ في التركيبِ مفعولًا مطلقًا، وهو النوعُ الثاني من المفاعيلِ بعدَ المفعولِ به</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الاسمُ المرفوعُ الذي يجيءُ ثالثًا في تصريفِ الفعلِ</span>
+            <span class="tq-why">المصدرُ منصوبٌ لا مرفوعٌ؛ فإعرابُهُ المذكورُ في هذا البابِ المفعولُ المطلقُ بالنصبِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الاسمُ المنصوبُ الذي يجيءُ ثانيًا في تصريفِ الفعلِ</span>
+            <span class="tq-why">الذي يجيءُ ثانيًا في التصريفِ هو الفعلُ المضارعُ (يضربُ)، وأما المصدرُ فيجيءُ ثالثًا بعدَ الماضي والمضارعِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلُّ اسمٍ منصوبٍ يقعُ في الجملةِ بعدَ الفعلِ</span>
+            <span class="tq-why">هذا يعمُّ المفعولَ به وغيرَه من المنصوباتِ، والمصدرُ خاصٌّ بالاسمِ الجائي ثالثًا في تصريفِ الفعلِ من جنسِ الحدثِ</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>ما الفرقُ بين المصدرِ اللفظيِّ والمصدرِ المعنويِّ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">اللفظيُّ وافقَ لفظُهُ لفظَ فعلِهِ نحوُ: قتلتُهُ قتلًا، والمعنويُّ وافقَ معنَى فعلِهِ دونَ لفظِهِ نحوُ: جلستُ قعودًا</span>
+            <span class="tq-why">نصَّ المتنُ: فإنْ وافقَ لفظُهُ لفظَ فعلِهِ فهو لفظيٌّ، نحوُ: قتلتُهُ قتلًا، وزرتُهُ زيارةً؛ وإنْ وافقَ معنَى فعلِهِ دونَ لفظِهِ فهو معنويٌّ، نحوُ: جلستُ قعودًا، وقمتُ وقوفًا، وفرحتُ جذلًا</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اللفظيُّ وافقَ معنَى فعلِهِ دونَ لفظِهِ، والمعنويُّ وافقَ لفظَ فعلِهِ</span>
+            <span class="tq-why">هذا عكسُ تحديدِ المتنِ؛ فالموافقةُ في اللفظِ تجعلُهُ لفظيًّا، والموافقةُ في المعنى وحدهُ تجعلُهُ معنويًّا</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اللفظيُّ ما نُصِبَ بالفتحةِ، والمعنويُّ ما نُصِبَ بالياءِ أو الكسرةِ</span>
+            <span class="tq-why">علامةُ النصبِ ترجعُ إلى بنيةِ المصدرِ: المفردُ فبالفتحةِ، والمثنَّى فبالياءِ نحوُ ضربتينِ، وجمعُ المؤنثِ السالمُ فبالكسرةِ نحوُ ضرباتٍ؛ ولا تعلُّقَ لها بالقسمةِ إلى لفظيٍّ ومعنويٍّ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اللفظيُّ ما دلَّ على عددِ الحدثِ، والمعنويُّ ما دلَّ على نوعِهِ</span>
+            <span class="tq-why">دلالةُ العددِ والنوعِ من وظائفِ المصدرِ المنصوبِ، وأما اللفظيُّ والمعنويُّ فقسماهُ من جهةِ موافقتِهِ للفعلِ لفظًا أو معنًى</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٤: وظائف المصدر ==================== -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">٤</span><h2>وظائفُ المصدرِ المنصوبِ: التأكيدُ وبيانُ النوعِ وبيانُ العددِ</h2></div>
+
+  <p>وهذا المصدرُ المنصوبُ يأتي <b>بعدَ فعلِهِ</b>: إما <b>ليؤكِّدَ هذا الفعلَ</b> — يؤكدُ المعنى في هذا الفعلِ — وإما <b>ليبيِّنَ نوعَهُ</b> وإما <b>ليبيِّنَ عددَهُ</b>:</p>
+
+  <figure class="diagram">
+    <div class="tree-root gold">وظائفُ المصدرِ المنصوبِ</div>
+    <div class="tree-stem"></div>
+    <div class="tree-row cols-3">
+      <div class="node green"><div class="n-title">تأكيدُ الفعلِ</div><div class="n-sub">«ضربتُ زيدًا ضربًا»<br>أكَّدتَ الحدثَ بالمصدرِ مرةً أخرى<br>المصدرُ مؤكِّدٌ <b>لعاملِهِ</b> (لفعلِهِ)</div></div>
+      <div class="node blue"><div class="n-title">بيانُ النوعِ</div><div class="n-sub">«ضربتُهُ ضربًا شديدًا»<br>«ضربتُهُ ضربَ المحبِّ»<br>إذا أتى المصدرُ <b>منعوتًا</b> أو <b>مضافًا</b> كان مبينًا لنوعِ الحدثِ</div></div>
+      <div class="node maroon"><div class="n-title">بيانُ العددِ</div><div class="n-sub">«ضربتُهُ ضربتَينِ» — منصوبٌ بالياءِ لأنه مثنًّى<br>«ضربتُهُ ضرباتٍ» — منصوبٌ بالكسرةِ لأنه جمعُ مؤنثٍ سالمٍ</div></div>
+    </div>
+    <figcaption>شكل (٢): المصدرُ مؤكِّدٌ لعاملِه أو مبيِّنٌ لنوعِه أو مبيِّنٌ لعددِه</figcaption>
+  </figure>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«ضربتُ زيدًا ضربًا»</span> ثم <span class="mark">«ضربتُهُ ضربًا شديدًا»</span> و<span class="mark">«ضربتُهُ ضربَ المحبِّ»</span>.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>«ضربتُ زيدًا ضربًا»</b>: هنا أكدتَ الفعلَ «ضربتُ» — الحدثَ فيه «الضربَ» — بالمصدرِ مرةً أخرى: ضربتُهُ ضربًا؛ فالمصدرُ أتى منصوبًا <b>مفعولًا مطلقًا مؤكدًا للفعلِ</b> — أو مؤكدًا <b>لعاملِهِ</b> (لفعلِهِ).<br>
+    <b>ويجوزُ أن يكونَ مبينًا لنوعِهِ</b>: فلو قلتُ <span class="mark">«ضربتُهُ ضربًا شديدًا»</span> أو <span class="mark">«ضربتُهُ ضربَ المحبِّ»</span> — إذا أتى المصدرُ <b>منعوتًا</b> (بعده نعتٌ) أو <b>مضافًا</b> (بعده مضافٌ إليه) فيكونُ ساعةَئذٍ <b>مبينًا لنوعِ الفعلِ</b> أو نوعِ الحدثِ في الفعلِ: «ضربًا شديدًا» يعني نوعَ الضربِ أنه شديدٌ، و«ضربَ المحبِّ» بيَّنتَ نوعَ المصدرِ أو نوعَ الحدثِ.<br>
+    <b>ويمكنُ أن يدلَّ على العددِ</b>: لو قلتُ <span class="mark">«ضربتُ زيدًا ضربتَينِ»</span> — فضربتينَ هنا مفعولٌ مطلقٌ — مصدرٌ منصوبٌ وعلامةُ نصبِه <b>الياءُ لأنه مثنًّى</b>. ولو قلتُ أيضًا <span class="mark">«ضربتُ زيدًا ضرباتٍ»</span> — فـ«ضرباتٍ» تدلُّ على معنى العددِ، وهي مفعولٌ مطلقٌ — مصدرٌ منصوبٌ وعلامةُ نصبِه <b>الكسرةُ الظاهرةُ</b> لأنه طبعًا جمعُ مؤنثٍ سالمٍ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: وظائفُ المصدرِ المنصوبِ: التأكيدُ وبيانُ النوعِ وبيانُ العددِ -->
+<aside class="tq-wrap" data-tq-anchor="s4">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">وظائفُ المصدرِ المنصوبِ: التأكيدُ وبيانُ النوعِ وبيانُ العددِ · ٣ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ الآتي وظائفُ المصدرِ المنصوبِ الثلاثُ كما فصَّلَها الدرسُ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">تأكيدُ الفعلِ، وبيانُ النوعِ، وبيانُ العددِ</span>
+            <span class="tq-why">قرَّرَ الدرسُ أنَّ المصدرَ المنصوبَ يأتي بعدَ فعلِهِ إما ليؤكِّدَهُ نحوُ: ضربتُ زيدًا ضربًا، وإما ليبينَ نوعَهُ نحوُ: ضربًا شديدًا، وضربَ المحبِّ، وإما ليبينَ عددَهُ نحوُ: ضربتينِ، وضرباتٍ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تأكيدُ الفعلِ، وبيانُ الزمانِ، وبيانُ المكانِ</span>
+            <span class="tq-why">بيانُ الزمانِ والمكانِ وظيفةُ الظرفِ — المفعولِ فيهِ — وهو الدرسُ القادمُ، وليس من وظائفِ المصدرِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بيانُ الفاعلِ، وبيانُ المفعولِ بهِ، وبيانُ الحالِ</span>
+            <span class="tq-why">الفاعلُ والمفعولُ بهِ والحالُ معمولاتٌ مستقلةٌ للفعلِ، وليست من وظائفِ المصدرِ المنصوبِ التي حصرَها الدرسُ في التأكيدِ وبيانِ النوعِ وبيانِ العددِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">التوكيدُ وحدهُ، فليس للمصدرِ وظيفةٌ سواهُ</span>
+            <span class="tq-why">التوكيدُ وظيفةٌ واحدةٌ منها فقط؛ فقد بيَّنَ الدرسُ أنَّ المصدرَ يأتي مبيِّنًا للنوعِ إذا نُعِتَ أو أُضيفَ، ومبيِّنًا للعددِ إذا ثُنِّيَ أو جُمِعَ</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>لماذا كان المصدرُ في «ضربتُهُ ضربًا شديدًا» و«ضربتُهُ ضربَ المحبِّ» مبيِّنًا للنوعِ لا مؤكِّدًا للفعلِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنه أتى منعوتًا (بعده نعتٌ) أو مضافًا (بعده مضافٌ إليهِ)، فبيَّنَ نوعَ الحدثِ في الفعلِ</span>
+            <span class="tq-why">نصَّ الدرسُ: إذا أتى المصدرُ منعوتًا أو مضافًا كان مبينًا لنوعِ الحدثِ؛ فالنعتُ «شديدًا» بيَّنَ أنَّ الضربَ شديدٌ، والمضافُ إليهِ «المحبِّ» بيَّنَ نوعَهُ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنه أتى مجرَّدًا من النعتِ والإضافةِ بعدَ فعلِهِ</span>
+            <span class="tq-why">عكسُ الواقعِ؛ فالمصدرُ في المثالينِ منعوتٌ في الأولِ ومضافٌ في الثاني، والمجرَّدُ إنما يكونُ مؤكِّدًا لعاملِهِ نحوُ: ضربتُ زيدًا ضربًا</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنه أتى مثنًّى أو مجموعًا فدلَّ على عددِ الحدثِ</span>
+            <span class="tq-why">التثنيةُ والجمعُ طريقُ دلالةِ العددِ نحوُ: ضربتينِ، وضرباتٍ؛ و«ضربًا» في المثالينِ مفردٌ إنما نُعِتَ مرةً وأُضيفَ أخرى فبيَّنَ النوعَ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ المصدرَ متى أتى بعدَ فعلِهِ فهو مبيِّنٌ لنوعِهِ دائمًا</span>
+            <span class="tq-why">ليس كلُّ مصدرٍ بعدَ فعلِهِ مبيِّنًا للنوعِ؛ فالمجرَّدُ منه مؤكِّدٌ لعاملِهِ نحوُ: ضربتُ زيدًا ضربًا، وإنما يصيرُ مبيِّنًا للنوعِ إذا لحِقَهُ نعتٌ أو مضافٌ إليهِ</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٣</span>أعرِبْ «ضربتَينِ» في: «ضربتُ زيدًا ضربتَينِ».</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">مفعولٌ مطلقٌ مبيِّنٌ للعددِ، منصوبٌ وعلامةُ نصبِهِ الياءُ لأنه مثنًّى</span>
+            <span class="tq-why">جوابُ الدرسِ: «ضربتينِ» مفعولٌ مطلقٌ — مصدرٌ منصوبٌ — دلَّ على معنى العددِ، وعلامةُ نصبِهِ الياءُ لأنه مثنًّى</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">مفعولٌ مطلقٌ مبيِّنٌ للعددِ، منصوبٌ وعلامةُ نصبِهِ الكسرةُ الظاهرةُ لأنه جمعُ مؤنثٍ سالمٍ</span>
+            <span class="tq-why">الكسرةُ علامةُ نصبِ جمعِ المؤنثِ السالمِ نحوُ ضرباتٍ، وأما المثنَّى فيُنصبُ بالياءِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">مفعولٌ بهِ منصوبٌ وعلامةُ نصبِهِ الفتحةُ الظاهرةُ على آخرِهِ</span>
+            <span class="tq-why">المفعولُ بهِ في الجملةِ هو «زيدًا»؛ و«ضربتينِ» مصدرٌ من جنسِ الفعلِ فيُعرَبُ مفعولًا مطلقًا لا مفعولًا بهِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">مفعولٌ مطلقٌ مؤكِّدٌ لعاملِهِ، منصوبٌ وعلامةُ نصبِهِ الفتحةُ الظاهرةُ على آخرِهِ</span>
+            <span class="tq-why">التوكيدُ يكونُ بالمصدرِ المفردِ المجرَّدِ نحوُ: ضربتُهُ ضربًا؛ فإذا ثُنِّيَ المصدرُ دلَّ على العددِ وكانت علامةُ نصبِهِ الياءَ لا الفتحةَ</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٥: النوائب عن المصدر ==================== -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">٥</span><h2>النوائبُ عن المصدرِ</h2></div>
+
+  <p>كما يمكنُ أن تُستعمَلَ <b>كلماتٌ أُخرى غيرُ المصدرِ وتنوبُ عنه</b> في بابِ المفعولِ المطلقِ — مثلُ كلمةِ <span class="mark">«كل»</span> وكلمةِ <span class="mark">«بعض»</span> و<span class="mark">اسمِ الإشارةِ</span> و<span class="mark">العددِ</span>:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَلَنْ تَسْتَطِيعُوا أَنْ تَعْدِلُوا بَيْنَ النِّسَاءِ وَلَوْ حَرَصْتُمْ فَلَا تَمِيلُوا كُلَّ الْمَيْلِ﴾</span> [النساء: ١٢٩] — كيف نُوجِّهُ «كلَّ الميلِ»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>هنا <b>«كلَّ»</b> وقعتْ <b>نائبةً عن المصدرِ</b> في بابِ المفعولِ المطلقِ. طبعًا «كل» لا تكونُ كذلك <b>إلا إذا أضيفتْ إلى المصدرِ</b>: يعني لا بدَّ أن يكونَ المضافُ إليه بعدَها مصدرًا من جنسِ الفعلِ المذكورِ — ويعرَبُ هذا المصدرُ هنا («الميلِ») <b>مضافًا إليه</b>، و«كلُّ» تأخذُ هي إعرابَ المصدرِ الأصليِّ في أنه مفعولٌ مطلقٌ — فهي نائبةٌ عن المصدرِ هنا فكانتْ <b>مفعولًا مطلقًا نيابةً عن المصدرِ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«أكرمتُ المحسنَ ذلك الإكرامَ»</span> — نيابةُ اسمِ الإشارةِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>أكرمتُ</b>: فعلٌ ماضٍ مبنيٌّ على السكونِ لاتصالِه بتاءِ الفاعلِ — أو مبنيٌّ على الفتحِ المقدَّرِ — والتاءُ ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ رفعٍ فاعلٌ. <b>والمحسنَ</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>و«ذلك»</b>: اسمُ إشارةٍ مبنيٌّ على الفتحِ <b>في محلِّ نصبٍ مفعولٌ مطلقٌ</b> — اسمُ الإشارةِ هنا نابَ عن المصدرِ في بابِ المفعولِ المطلقِ — ويعني أيضًا يكونُ بعدَ اسمِ الإشارةِ شيءٌ <b>بدلٌ منه</b> يكونُ هو المصدرَ للفعلِ المذكورِ: <b>«الإكرامَ»</b> بدلٌ من اسمِ الإشارةِ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَالَّذِينَ يَرْمُونَ الْمُحْصَنَاتِ ثُمَّ لَمْ يَأْتُوا بِأَرْبَعَةِ شُهَدَاءَ فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً﴾</span> [النور: ٤] — كيف نُوجِّهُ «ثمانين جلدة»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>أيضًا يمكنُ أن <b>ينوبَ العددُ عن المصدرِ</b> فيكونَ منصوبًا، ولكن لا بدَّ أن يكونَ بعدَه أيضًا <b>ما يدلُّ على هذا المصدرِ أو المصدرُ ذاتُه</b> — ويكونُ من جنسِ الفعلِ المذكورِ: فـ<b>«ثمانينَ»</b> أتى بعدَها <b>تمييزٌ مصدرٌ</b> («جلدةً») للفعلِ «اجلدوا» وهي مصدرٌ لهذا الفعلِ، فيكونُ «ثمانينَ» منصوبًا على أنه <b>مفعولٌ مطلقٌ</b> — ينوبُ عن المصدرِ في بابِ المفعولِ المطلقِ — وعلامةُ النصبِ هنا طبعًا <b>الياءُ</b> لأنه ملحقٌ بجمعِ المذكرِ السالمِ. <b>و«جلدةً»</b> بعدَ العددِ تكونُ <b>تمييزًا منصوبًا</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«ضربتُهُ صوتًا»</span> — نيابةُ آلِيةِ المصدرِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>يمكنُ أن ينوبَ عن المصدرِ <b>آلةُ المصدرِ</b>؛ يعني لو قلتُ أنا مثلًا: «ضربتُهُ صوتًا» — أصلُه «ضربتُهُ ضربًا <b>بالصوتِ</b>»: نابتْ <b>الآلةُ</b> هنا — التي هي أداةُ الضربِ: الصوتُ — عن المصدرِ في بابِ المفعولِ المطلقِ، فكانتْ هي نائبةً عن المصدرِ في بابِ المفعولِ المطلقِ <b>منصوبةً</b> وعلامةُ نصبِها الفتحةُ الظاهرةُ على آخرِها.</div>
+  </div>
+
+  <h3>جدولُ النوائبِ</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>النائبُ عن المصدرِ</th><th>شرطُه</th><th>مثالُه</th></tr></thead>
+      <tbody>
+        <tr><td><b>كلٌّ</b></td><td>لا تكونُ نائبةً إلا إذا أُضيفتْ إلى المصدرِ</td><td>﴿فلا تميلوا كلَّ الميلِ﴾ [النساء: ١٢٩]</td></tr>
+        <tr><td><b>بعضٌ</b></td><td>كذلك تُضافُ إلى المصدرِ</td><td>—</td></tr>
+        <tr><td><b>اسمُ الإشارةِ</b></td><td>يكونُ بعدَه بدلٌ منه هو المصدرُ</td><td>«أكرمتُ المحسنَ ذلك الإكرامَ»</td></tr>
+        <tr><td><b>العددُ</b></td><td>بعده تمييزُ المصدرِ من جنسِ الفعلِ</td><td>﴿فاجلدوهم ثمانينَ جلدةً﴾ [النور: ٤]</td></tr>
+        <tr><td><b>آلةُ المصدرِ</b></td><td>—</td><td>«ضربتُهُ صوتًا» — أصلُه: ضربتُهُ ضربًا بالصوتِ</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: النوائبُ عن المصدرِ -->
+<aside class="tq-wrap" data-tq-anchor="s5">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">النوائبُ عن المصدرِ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ الآتي مجموعُ الكلماتِ النائبةِ عن المصدرِ في بابِ المفعولِ المطلقِ كما ذكرَ الشيخُ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">كلٌّ، وبعضٌ، واسمُ الإشارةِ، والعددُ، وآلةُ المصدرِ</span>
+            <span class="tq-why">قرَّرَ الدرسُ أنَّ كلماتٍ تنوبُ عن المصدرِ وتكونُ منصوبةً: «كلٌّ» نحوُ ﴿فلا تميلوا كلَّ الميلِ﴾، و«بعضٌ»، واسمُ الإشارةِ نحوُ: ذلك الإكرامَ، والعددُ نحوُ ﴿فاجلدوهم ثمانينَ جلدةً﴾، وآلةُ المصدرِ نحوُ: ضربتُهُ صوتًا</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">سبحانَ، ومعاذَ، وقطعًا، ويقينًا، وحقًّا، والبتةَ</span>
+            <span class="tq-why">هذه مصادرُ استعمالُها في التركيبِ العربيِّ لا يكونُ إلا مفعولًا مطلقًا — وهي النقطةُ الثالثةُ في الدرسِ — وليست من النوائبِ عن المصدرِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الفاعلُ، ونائبُ الفاعلِ، والمفعولُ بهِ، والحالُ</span>
+            <span class="tq-why">هذه معمولاتٌ مستقلةٌ للفعلِ، والدرسُ لم يذكرْ منها شيئًا في نوائبِ المصدرِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلٌّ، وبعضٌ، والظرفُ، والجارُّ والمجرورُ</span>
+            <span class="tq-why">الظرفُ هو المفعولُ فيهِ — موضوعُ الدرسِ القادمِ — والجارُّ والمجرورُ من المتعلقاتِ، وليسا من نوائبِ المصدرِ التي عدَّدها الدرسُ</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>لماذا نُصِبَتْ كلمةُ «كلَّ» في قولِهِ تعالى ﴿فَلَا تَمِيلُوا كُلَّ الْمَيْلِ﴾ [النساء: ١٢٩] على أنها مفعولٌ مطلقٌ مع أنها ليست مصدرًا؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنها أُضيفتْ إلى المصدرِ «الميلِ» فنابتْ عن المصدرِ في بابِ المفعولِ المطلقِ وأخذتْ إعرابَهُ، ويُعرَبُ «الميلِ» مضافًا إليهِ</span>
+            <span class="tq-why">جوابُ الدرسِ: «كلَّ» وقعتْ نائبةً عن المصدرِ، ولا تكونُ كذلك إلا إذا أُضيفتْ إلى مصدرٍ من جنسِ الفعلِ؛ فيُعرَبُ المضافُ إليهِ («الميلِ») مضافًا إليهِ، وتأخذُ «كلُّ» إعرابَ المصدرِ الأصليِّ فتكونُ مفعولًا مطلقًا نيابةً عن المصدرِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها مفعولٌ بهِ للفعلِ «تميلوا» إذ وقعَ عليها الفعلُ</span>
+            <span class="tq-why">المفعولُ بهِ اسمٌ وقعَ عليهِ فعلُ الفاعلِ، و«كلَّ» هنا دالَّةٌ على جنسِ الحدثِ لا على من وقعَ عليهِ الفعلُ، فليست مفعولًا بهِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها مصدرٌ مؤكِّدٌ للفعلِ «تميلوا» موافقٌ لهُ في اللفظِ والمعنى</span>
+            <span class="tq-why">«كلَّ» ليست مصدرًا أصلًا حتى توافقَ الفعلَ لفظًا؛ وإنما نابتْ عن المصدرِ المذكورِ بعدها وهو «الميلِ»</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنها حالٌ منصوبةٌ تبيِّنُ هيئةَ المائلينَ</span>
+            <span class="tq-why">الحالُ تبيِّنُ هيئةَ صاحبِها وقتَ وقوعِ الفعلِ، وشأنُ «كلَّ» في الآيةِ نيابةُ المصدرِ المضافِ إليهِ لا بيانُ الهيئةِ</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٦: مصادر لا تكون إلا مفعولا مطلقا ==================== -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">٦</span><h2>مصادرُ لا تكونُ إلا مفعولًا مطلقًا</h2></div>
+
+  <div class="box note"><span class="tag">نقطةٌ ثالثةٌ مهمّةٌ</span><p style="margin:0">نُشيرُ إلى نقطةٍ مهمةٍ في هذا البابِ: وهي أنَّ هناك <b>كلماتٍ مصادرَ لا تأتي إلا مفعولًا مطلقًا</b> — يعني استعمالُها في التركيبِ العربيِّ لا يكونُ إلا مفعولًا مطلقًا:</p></div>
+
+  <figure class="diagram">
+    <div class="flow-lane">
+      <span class="chip gold">سبحانَ</span>
+      <span class="chip gold">معاذَ</span>
+      <span class="chip">قطعًا</span>
+      <span class="chip">يقينًا</span>
+      <span class="chip">حقًّا</span>
+      <span class="chip">البتةَ</span>
+      <div class="lane-note">تقولُ: «سبحانَ اللهِ»، و«معاذَ اللهِ» — وكلُّ هذه الكلماتِ دائمًا <b>منصوبةٌ وتُعرَبُ مفعولًا مطلقًا، ولا تُعرَبُ شيئًا آخرَ في التراكيبِ العربيّةِ</b>.</div>
+    </div>
+    <div class="dcap">شكل (٣): كلماتٌ لا تكونُ في الاستعمالِ العربيِّ إلا مفعولًا مطلقًا</div>
+  </figure>
+
+  <div class="box note"><span class="tag">خلاصةُ النقاطِ الثلاثِ</span><p style="margin:0">الآن تكلَّمنا في ثلاثِ نقاطٍ: <b>أولًا</b> المصدرُ نفسُه الذي يُعرَبُ مفعولًا مطلقًا ويكونُ <b>مؤكدًا لفعلِه أو مبيِّنًا لنوعِه أو مبيِّنًا لعددِه</b>. <b>والنقطةُ الثانيةُ</b>: أنَّ هناك كلماتٍ أُخرى يمكنُ أن تنوبَ عن المصدرِ في بابِ المفعولِ المطلقِ وتكونَ منصوبةً — مثلَ «كلٍّ» و«بعضٍ» واسمِ الإشارةِ والعددِ وآلةِ المصدرِ. <b>والنقطةُ الثالثةُ</b>: أنَّ هناك كلماتٍ مصادرَ <b>لا تكونُ إلا مفعولًا مطلقًا</b> كما بيَّنَّا.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: مصادرُ لا تكونُ إلا مفعولًا مطلقًا -->
+<aside class="tq-wrap" data-tq-anchor="s6">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">مصادرُ لا تكونُ إلا مفعولًا مطلقًا · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما المرادُ بالكلماتِ المصادرِ التي لا تأتي في الاستعمالِ العربيِّ إلا مفعولًا مطلقًا؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أنَّها دائمًا منصوبةٌ تُعرَبُ مفعولًا مطلقًا ولا تُعرَبُ شيئًا آخرَ في التراكيبِ العربيةِ؛ مثلُ: سبحانَ، ومعاذَ، وقطعًا، ويقينًا، وحقًّا، والبتةَ</span>
+            <span class="tq-why">نصَّ الدرسُ: كلُّ هذه الكلماتِ دائمًا منصوبةٌ وتُعرَبُ مفعولًا مطلقًا ولا تُعرَبُ شيئًا آخرَ في التراكيبِ العربيةِ؛ تقولُ: سبحانَ اللهِ، ومعاذَ اللهِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّها لا تُستعملُ في الجملةِ إلا مرفوعةً بعدَ فعلِها</span>
+            <span class="tq-why">عكسُ ما في الدرسِ؛ فهذه الكلماتُ منصوبةٌ دائمًا على المفعوليّةِ المطلقةِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّها كلماتٌ غيرُ مصدرٍ تنوبُ عن المصدرِ في بابِ المفعولِ المطلقِ كسائرِ النوائبِ</span>
+            <span class="tq-why">النوائبُ كلماتٌ غيرُ مصدرٍ تنوبُ عنهُ، مثلُ: كلٍّ، وبعضٍ، واسمِ الإشارةِ، والعددِ، والآلةِ؛ أما هذه فمصادرُ قائمةٌ بنفسِها لا تنوبُ عن غيرِها</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّها لا تُعرَبُ في التراكيبِ العربيةِ إلا مفعولًا بهِ</span>
+            <span class="tq-why">المفعولُ بهِ من وقعَ عليهِ فعلُ الفاعلِ نحوُ: ضربتُ زيدًا؛ وهذه الكلماتُ مصادرُ تُعرَبُ مفعولًا مطلقًا لا مفعولًا بهِ</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٧: تطبيقات ==================== -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">٧</span><h2>تطبيقاتٌ قرآنيّةٌ ونحويّةٌ</h2></div>
+
+  <h3 id="s7a">نوابُ المصدرِ في القرآنِ</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أعرِبْ: <span class="ayq">﴿وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا﴾</span> [النساء: ١٦٤]</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>كلَّمَ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ. <b>اللهُ</b>: لفظُ الجلالةِ هو الفاعلُ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>وموسى</b>: هي المفعولُ به منصوبٌ وعلامةُ نصبِه <b>الفتحةُ المقدَّرةُ على الألفِ للتعذُّرِ</b>. <b>و«تكليمًا»</b>: هي المصدرُ للفعلِ «كلَّمَ» ومن ثَمَّ فهي <b>مفعولٌ مطلقٌ منصوبٌ</b> وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَاللَّهُ أَنْبَتَكُمْ مِنَ الْأَرْضِ نَبَاتًا﴾</span> [نوح: ١٧] — «نباتًا» ليستِ المصدرَ المباشرَ؛ فكيف نُوجِّهُها؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>هذا أيضًا <b>مما ينوبُ عن المصدرِ</b>؛ لأنَّ «نباتًا» <b>ليس مصدرًا مباشرًا للفعلِ «أنبتَ»</b>: مصدرُ «أنبتَ» هو «<b>إنباتٌ</b>» — كإكرامٍ إكرامًا — لكنه قالَ: «أنبتكم من الأرضِ <b>نباتًا</b>»؛ فهنا نقولُ: «نباتًا» <b>نائبٌ عن المصدرِ في بابِ المفعولِ المطلقِ</b>، وهو منصوبٌ كمثلِه. وهذا نسميه من الناحيةِ الصرفيّةِ <b>اسمَ مصدرٍ</b>؛ لأنه ليس موافقًا للمصدرِ الأصليِّ للفعلِ — المصدرِ الأصليِّ للفعلِ «أنبتَ» هو «إنباتٌ».</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نَكَحْتُمُ الْمُؤْمِنَاتِ ثُمَّ طَلَّقْتُمُوهُنَّ مِنْ قَبْلِ أَنْ تَمَسُّوهُنَّ فَمَا لَكُمْ عَلَيْهِنَّ مِنْ عِدَّةٍ تَعْتَدُّونَهَا فَمَتِّعُوهُنَّ وَسَرِّحُوهُنَّ سَرَاحًا جَمِيلًا﴾</span> [الأحزاب: ٤٩] — كيف نُوجِّهُ «سراحًا جميلًا»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>المصدرُ الأصليُّ للفعلِ «سرِّحوا» هو «<b>تسريحٌ</b>» — فسرِّحوهُنَّ تسريحًا جميلًا — لكنه قالَ: «وسرِّحوهُنَّ <b>سراحًا</b> جميلًا»؛ فهنا «سراحًا» <b>نابتْ عن المصدرِ الأصليِّ في بابِ المفعولِ المطلقِ</b>، وهي منصوبةٌ على أنها مفعولٌ مطلقٌ كما رأينا.</div>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: نوابُ المصدرِ في القرآنِ -->
+<aside class="tq-wrap" data-tq-anchor="s7a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">نوابُ المصدرِ في القرآنِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أعرِبْ «نَبَاتًا» في قولِهِ تعالى: ﴿وَاللَّهُ أَنْبَتَكُمْ مِنَ الْأَرْضِ نَبَاتًا﴾ [نوح: ١٧].</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">نائبٌ عن المصدرِ في بابِ المفعولِ المطلقِ منصوبٌ؛ لأنه ليس مصدرًا مباشرًا للفعلِ «أنبتَ» — فالمصدرُ الأصليُّ «إنباتٌ» — وهو من الناحيةِ الصرفيّةِ اسمُ مصدرٍ</span>
+            <span class="tq-why">جوابُ الدرسِ: مصدرُ «أنبتَ» هو «إنباتٌ»، لكنه قالَ «نباتًا»؛ فهي نائبٌ عن المصدرِ في بابِ المفعولِ المطلقِ منصوبٌ، ونسميهِ من الناحيةِ الصرفيّةِ اسمَ مصدرٍ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">مفعولٌ مطلقٌ مؤكِّدٌ لعاملِهِ؛ لأنه وافقَ الفعلَ «أنبتَ» لفظًا ومعنًى</span>
+            <span class="tq-why">لو وافقَ الفعلَ لفظًا لجاءَ المصدرُ الأصليُّ «إنباتًا»، و«نباتًا» ليس من لفظِ «أنبتَ»؛ فعدَّها الدرسُ نائبًا عن المصدرِ لا مؤكِّدًا لفظيًّا</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">مفعولٌ بهِ ثانٍ للفعلِ «أنبتَ» منصوبٌ بالفتحةِ الظاهرةِ</span>
+            <span class="tq-why">المفعولُ بهِ في الآيةِ هو الضميرُ «كم» في «أنبتكم»، و«نباتًا» ليس مفعولًا بهِ بل نائبٌ عن المصدرِ منصوبٌ على المفعوليّةِ المطلقةِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تمييزٌ منصوبٌ يبيِّنُ جنسَ المنبَتِينَ من الأرضِ</span>
+            <span class="tq-why">التمييزُ في هذا البابِ يقعُ بعدَ العددِ نحوُ «جلدةً» في ﴿فاجلدوهم ثمانينَ جلدةً﴾، وأما «نباتًا» فنائبٌ عن المصدرِ منصوبٌ على المفعوليّةِ المطلقةِ</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s7b">حذفُ الفعلِ وبقاءُ المفعولِ المطلقِ</h3>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>في قولِنا للذي عادَ من الحجِّ: <span class="mark">«حجًّا مبرورًا»</span> — كيف نُوجِّهُ هذا التعبيرَ الشائعَ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>أحيانًا <b>يُحذفُ الفعلُ ويكونُ بعدَه المفعولُ المطلقُ — المصدرُ — موجودًا منصوبًا على أنه مفعولٌ مطلقٌ</b>، وهذا شائعٌ في بعضِ التعابيرِ كقولِنا «حجًّا مبرورًا»: فكلمةُ <b>«حجًّا»</b> هنا هي مفعولٌ مطلقٌ، وهي مصدرٌ <b>لفعلٍ محذوفٍ</b> تقديرُه «حججتَ»: حججتَ حجًّا مبرورًا. فـ«حجًّا» هي مصدرٌ وهي مفعولٌ مطلقٌ <b>منصوبٌ</b> وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، و<b>«مبرورًا»</b> نعتٌ لها — ومن ثَمَّ فهي هنا المصدرُ <b>مبيِّنٌ لنوعِ الفعلِ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«قرأتُ الكتابَ قراءتَينِ»</span></div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>«الكتابَ»</b>: مفعولٌ به منصوبٌ طبعًا وعلامةُ نصبِه الفتحةُ الظاهرةُ. <b>و«قراءتينَ»</b>: مفعولٌ مطلقٌ — مصدرٌ — ولكنه مثنًّى <b>دلَّ على العددِ</b>، منصوبٌ وعلامةُ نصبِه الياءُ؛ طبعًا لأنه هنا مثنًّى.</div>
+  </div>
+
+  <div class="box note"><span class="tag">تنبيهٌ</span><p style="margin:0">طبعًا المصدرُ <b>قد يأتي بغيرِ إعرابِ المفعولِ المطلقِ</b> — يعني يمكنُ أن يأتيَ له إعرابٌ آخرُ — لكنَّ <b>الأصلَ</b> فيه أنه إذا أتى بعدَ فعلِهِ وكان هو من جنسِ الفعلِ المذكورِ <b>لفظًا ومعنًى أو معنًى فقط</b> فيُعرَبُ على أنه مفعولٌ مطلقٌ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: حذفُ الفعلِ وبقاءُ المفعولِ المطلقِ -->
+<aside class="tq-wrap" data-tq-anchor="s7b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">حذفُ الفعلِ وبقاءُ المفعولِ المطلقِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>كيف نُوجِّهُ قولَنا للعائدِ من الحجِّ: «حجًّا مبرورًا»؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">حُذِفَ الفعلُ وبقيَ المفعولُ المطلقُ؛ فتقديرُ الجملةِ: حججتَ حجًّا مبرورًا، و«حجًّا» مفعولٌ مطلقٌ منصوبٌ بالفتحةِ الظاهرةِ، و«مبرورًا» نعتٌ لها، ومن ثَمَّ كانَ المصدرُ مبيِّنًا لنوعِ الفعلِ</span>
+            <span class="tq-why">جوابُ الدرسِ: «حجًّا» مصدرٌ لفعلٍ محذوفٍ تقديرُهُ «حججتَ»: حججتَ حجًّا مبرورًا؛ فهي مفعولٌ مطلقٌ منصوبٌ وعلامةُ نصبِهِ الفتحةُ الظاهرةُ، و«مبرورًا» نعتٌ لها، ومن ثَمَّ كانَ المصدرُ مبيِّنًا لنوعِ الفعلِ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«حجًّا» مفعولٌ بهِ لفعلٍ محذوفٍ، و«مبرورًا» حالٌ منصوبةٌ</span>
+            <span class="tq-why">المفعولُ بهِ اسمٌ يدلُّ على من وقعَ عليهِ الفعلُ، و«حجًّا» مصدرٌ يدلُّ على الحدثِ نفسِهِ؛ و«مبرورًا» نعتٌ للمصدرِ لا حالٌ</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«حجًّا» منادى منصوبٌ، و«مبرورًا» نعتٌ لهُ</span>
+            <span class="tq-why">لا نداءَ في التركيبِ؛ والدرسُ نصَّ على أنَّ «حجًّا» مفعولٌ مطلقٌ لفعلٍ محذوفٍ تقديرُهُ «حججتَ»</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تركيبٌ ناقصٌ لا محلَّ لهُ من الإعرابِ لعدمِ تمامِ الجملةِ</span>
+            <span class="tq-why">بل هو من التعابيرِ الشائعةِ التي يُحذفُ فيها الفعلُ ويبقى المفعولُ المطلقُ منصوبًا كما قرَّرَ الدرسُ</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٨: أسئلة وتقويم ==================== -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">٨</span><h2>أسئلةٌ وتقويمٌ</h2></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أيُّ التصريفاتِ التاليةِ هو المصدرُ: <span class="mark">«دحرجَ — يدحرجُ — دحرجةً»</span>؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا المصدرُ هو <b>«دحرجةً»</b>؛ لأنَّ «دحرجَ» فعلٌ ماضٍ و«يدحرجُ» فعلٌ مضارعٌ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>ما نوعُ المفعولِ المطلقِ في قولِنا: <span class="mark">«أكرمتُ الضيفَ إكرامًا»</span> — لفظيٌّ أم معنويٌّ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>يعني النوعُ هنا من حيثُ موافقتُه للفعلِ: هل هو وافقَ الفعلَ في اللفظِ والمعنى أم وافقَه في المعنى فقط؟ إن كان موافقًا له في اللفظِ والمعنى فهو <b>لفظيٌّ</b>، وإن كان موافقًا له في المعنى فقط فهو <b>معنويٌّ</b>. وطبعًا «أكرمتُ الضيفَ إكرامًا» موافقٌ للفعلِ <b>لفظًا ومعنًى فهو لفظيٌّ</b>. وطبعًا من حيثُ الدلالةِ وتأثيرُه في معنى الفعلِ نقولُ هنا: هو <b>مؤكدٌ للحدثِ — مؤكدٌ لعاملِهِ</b> — وليس مبيِّنًا لنوعِهِ أو لعددِهِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«جلستُ قعودًا»</span> — ما نوعُ المفعولِ المطلقِ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا هو هنا <b>معنويٌّ</b>؛ لأنَّ «قعودًا» ليس من لفظِ الفعلِ «جلستُ» وإنما هو <b>بمعناه</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِ اللهِ تعالى: <span class="ayq">﴿هُنَالِكَ ابْتُلِيَ الْمُؤْمِنُونَ وَزُلْزِلُوا زِلْزَالًا شَدِيدًا﴾</span> [الأحزاب: ١١] — أعرِبِ الجملةَ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>«زلزلوا»</b>: هذا فعلٌ ماضٍ مبنيٌّ على الفتحِ المقدَّرِ — أو مبنيٌّ على <b>الضمِّ</b> لاتصالِه بواوِ الجماعةِ — وهو <b>مبنيٌّ لما لم يُسمَّ فاعلُه</b> كما نرى، <b>وواوُ الجماعةِ</b> فيه ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ رفعٍ <b>نائبُ فاعلٍ</b> — نائبٌ عن الفاعلِ. وبعدَ ذلك عندنا <b>«زلزالًا»</b>: هي مصدرٌ هنا كما نرى، وهي <b>مفعولٌ مطلقٌ</b> للفعلِ «زلزلوا» — منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه — وبعدَها نعتٌ لها: <b>«شديدًا»</b> منصوبٌ. <b>فمن ثَمَّ</b> هي تكونُ من المصادرِ <b>المبيِّنةِ لنوعِ الفعلِ أو العاملِ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِ اللهِ تعالى: <span class="ayq">﴿إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا﴾</span> [الفتح: ١] — أين المفعولُ المطلقُ هنا: هل هي «فتحًا» أم «مبينًا» أم الاثنانِ معًا؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا هي كلمةُ <b>«فتحًا» فقط</b>: «إنا فتحنا لك فتحًا» — فـ<b>«فتحًا»</b> هي مصدرٌ منصوبٌ على أنه <b>مفعولٌ مطلقٌ</b> للفعلِ «فتحنا»، <b>و«مبينًا» نعتٌ لها</b>.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٩: الخلاصة ==================== -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">٩</span><h2>خلاصةُ الدرس</h2></div>
+
+  <ul class="summary-points">
+    <li><b>المفعولُ المطلقُ هو مصدرٌ يأتي منصوبًا</b>، وهو <b>يجيءُ ثالثًا في تصريفِ الفعلِ</b> («ضربَ يضربُ ضربًا»)، يكونُ بعدَ فعلِهِ، وهو من جنسِ الفعلِ المذكورِ <b>في اللفظِ والمعنى أو في المعنى فقط</b>، ويعرَبُ مفعولًا مطلقًا — وهو النوعُ الثاني من المفاعيلِ بعدَ المفعولِ به.</li>
+    <li>المصدرُ <b>قسمانِ: لفظيٌّ</b> إن وافقَ لفظُه لفظَ فعلِهِ («قتلتُهُ قتلًا»، «زرتُهُ زيارةً»)، <b>ومعنويٌّ</b> إن وافقَ معنَى فعلِهِ دونَ لفظِهِ («جلستُ قعودًا»، «قمتُ وقوفًا»، «تبسَّمتُ ضحكًا»، «فرحتُ جذلًا»).</li>
+    <li>وظائفُ المصدرِ المنصوبِ ثلاثٌ: <b>مؤكدٌ لعاملِهِ</b> («ضربتُهُ ضربًا»)، <b>ومبيِّنٌ لنوعِهِ</b> (إذا نُعِتَ أو أُضيفَ: «ضربًا شديدًا»، «ضربَ المحبِّ»)، <b>ومبيِّنٌ لعددِهِ</b> («ضربتَينِ» منصوبٌ بالياءِ، «ضرباتٍ» منصوبٌ بالكسرةِ) — والعاملُ هنا هو الفعلُ الذي سبقَه.</li>
+    <li>هناك كلماتٌ أُخرى تنوبُ عن المصدرِ في بابِ المفعولِ المطلقِ: <b>كلٌّ</b> (﴿فلا تميلوا كلَّ الميلِ﴾)، <b>وبعضٌ</b>، <b>واسمُ الإشارةِ</b> («ذلك الإكرامَ»)، <b>والعددُ</b> (﴿فاجلدوهم ثمانينَ جلدةً﴾)، <b>وآلةُ المصدرِ</b> («ضربتُهُ صوتًا»).</li>
+    <li>ومن النوائبِ في القرآنِ: <b>«نباتًا»</b> في ﴿واللهُ أنبتكم من الأرضِ نباتًا﴾ (المصدرُ الأصليُّ «إنباتٌ» — وهو من الناحيةِ الصرفيّةِ <b>اسمُ مصدرٍ</b>)، و<b>«سراحًا»</b> في ﴿وسرِّحوهُنَّ سراحًا جميلًا﴾ (المصدرُ الأصليُّ «تسريحٌ»).</li>
+    <li>وقد <b>يُحذفُ الفعلُ ويبقى المفعولُ المطلقُ</b> في التعابيرِ الشائعةِ: «حجًّا مبرورًا» — أي: حججتَ حجًّا مبرورًا (و«مبرورًا» نعتٌ جعلَ المصدرَ مبيِّنًا للنوعِ).</li>
+    <li>وهناك كلماتٌ في الاستعمالِ العربيِّ <b>لا تكونُ إلا مفعولًا مطلقًا</b>: <b>سبحانَ</b> (سبحانَ اللهِ)، <b>ومعاذَ</b> (معاذَ اللهِ)، و<b>قطعًا</b>، و<b>يقينًا</b>، و<b>حقًّا</b>، و<b>البتةَ</b>.</li>
+  </ul>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>الوجهُ</th><th>ضابطُه</th><th>مثالُه</th></tr></thead>
+      <tbody>
+        <tr><td>المصدرُ اللفظيُّ</td><td>وافقَ لفظُه لفظَ فعلِهِ</td><td>«قتلتُهُ قتلًا»، ﴿وكلمَ اللهُ موسى تكليمًا﴾</td></tr>
+        <tr><td>المصدرُ المعنويُّ</td><td>وافقَ معنَى فعلِهِ دونَ لفظِهِ</td><td>«جلستُ قعودًا»، «قمتُ وقوفًا»</td></tr>
+        <tr><td>المؤكِّدُ للعاملِ</td><td>المصدرُ مجرَّدٌ بعدَ فعلِهِ</td><td>«ضربتُ زيدًا ضربًا»، ﴿إنا فتحنا لك فتحًا﴾</td></tr>
+        <tr><td>المبيِّنُ للنوعِ</td><td>المصدرُ منعوتٌ أو مضافٌ</td><td>«ضربًا شديدًا»، ﴿وزلزلوا زلزالًا شديدًا﴾، «حجًّا مبرورًا»</td></tr>
+        <tr><td>المبيِّنُ للعددِ</td><td>المصدرُ مثنًّى أو مجموعٌ</td><td>«ضربتَينِ» بالياءِ، «ضرباتٍ» بالكسرةِ، «قرأتُ الكتابَ قراءتَينِ»</td></tr>
+        <tr><td>النوائبُ عن المصدرِ</td><td>كلٌّ وبعضٌ واسمُ إشارةٍ وعددٌ وآلةُ مصدرٍ</td><td>﴿كلَّ الميلِ﴾، «ذلك الإكرامَ»، ﴿ثمانينَ جلدةً﴾، «صوتًا»</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box note"><span class="tag">تمَّ الدرسُ</span><p style="margin:0">بهذا نكونُ قد أنهينا الحديثَ تمامًا عن <b>المصدرِ — أو المفعولِ المطلقِ</b>. وإن شاءَ اللهُ تعالى مع لقاءٍ آخرَ في درسٍ جديدٍ، وسيكونُ <b>الدرسُ القادمُ هو الظرفَ — أو المفعولَ فيه</b>، فلْنلْقَ على خيرٍ إن شاءَ اللهُ تعالى.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<footer style="text-align:center;color:var(--muted);font-size:15px;margin-top:50px;border-top:1px solid var(--line);padding-top:18px">
+  صِيغَ هذا الملفُ كتابيًّا من التفريغِ الصوتيِّ للدرسِ ٢٥ من سلسلةِ «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بإلقاءِ فضيلةِ الشيخِ الدكتورِ بشير الدماطي حفظه الله —
+  <a href="https://www.youtube.com/watch?v=M8Obwe7T79A" target="_blank" rel="noopener" style="color:var(--green-700)">رابطُ الدرسِ الأصليِّ</a>
+</footer>
+
+</main>
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+
+</body>
+</html>

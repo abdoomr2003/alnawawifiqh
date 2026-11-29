@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بابُ المفعولِ به — الدرس ٢٤ من حقيبة المشجرات والتمرينات على الآجرومية ونظمها — فضيلة الشيخ الدكتور بشير الدماطي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#faf7ef;
+  --card:#ffffff;
+  --ink:#26241d;
+  --muted:#6b6455;
+  --green-900:#0d3b2a;
+  --green-700:#175139;
+  --green-600:#1e6a4f;
+  --green-100:#e6f0e9;
+  --gold-900:#8a6414;
+  --gold-700:#b08a2e;
+  --gold-500:#c9a227;
+  --gold-200:#ead9a8;
+  --gold-050:#faf3df;
+  --blue-700:#31567d;
+  --maroon-700:#7a3040;
+  --line:#e3dbc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Amiri','Traditional Arabic','Sakkal Majalla',serif;
+  font-size:19px;
+  line-height:2.05;
+  direction:rtl;
+}
+.page{max-width:920px;margin:0 auto;padding:0 20px 70px}
+
+/* ============ الغلاف ============ */
+.cover{
+  background:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201,162,39,.20), transparent 62%),
+    linear-gradient(168deg,#10402c 0%, #175139 48%, #0a2c1f 100%);
+  color:#f3ecd8;
+  padding:64px 22px;
+  min-height:96vh;
+  display:flex;align-items:center;justify-content:center;
+}
+.cover-frame{
+  position:relative;
+  width:100%;max-width:660px;
+  text-align:center;
+  padding:60px 40px 46px;
+  border:1.5px solid rgba(201,162,39,.8);
+  border-radius:4px;
+  box-shadow:0 0 0 7px rgba(201,162,39,.12), inset 0 0 0 1px rgba(201,162,39,.35), inset 0 0 70px rgba(0,0,0,.28);
+}
+.cover-frame::before{
+  content:'';position:absolute;inset:11px;
+  border:3px double rgba(201,162,39,.55);
+  border-radius:3px;pointer-events:none;
+}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--gold-500)}
+.corner.c1{top:20px;right:20px;border-top-width:3px;border-right-width:3px}
+.corner.c2{top:20px;left:20px;border-top-width:3px;border-left-width:3px}
+.corner.c3{bottom:20px;right:20px;border-bottom-width:3px;border-right-width:3px}
+.corner.c4{bottom:20px;left:20px;border-bottom-width:3px;border-left-width:3px}
+.cover-basmala{font-size:22px;color:var(--gold-200);margin-bottom:6px}
+.cover-series{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:15px;letter-spacing:.5px;
+  color:var(--gold-200);
+  margin:18px 0 4px;
+}
+.cover-title{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:58px;font-weight:700;
+  color:#f7ead0;
+  margin:10px 0 2px;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover-sub{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#d9e8dd;margin:6px 0 4px;
+}
+.cover-speaker{
+  font-family:'Reem Kufi',sans-serif;
+  font-size:19px;color:#f7ead0;
+  margin:16px 0 2px;
+}
+.cover-speaker .by{color:var(--gold-200);font-size:14.5px;letter-spacing:.4px}
+.cover-author{font-size:18px;color:#e9dfc2;margin-top:22px;line-height:1.9}
+.cover-author b{color:#f7ead0}
+.cover-link{
+  display:inline-block;
+  margin-top:26px;
+  padding:10px 30px;
+  border:1.5px solid var(--gold-500);
+  border-radius:99px;
+  color:#f7ead0;
+  text-decoration:none;
+  font-family:'Reem Kufi',sans-serif;
+  font-size:16px;
+  background:rgba(201,162,39,.10);
+  transition:background .2s;
+}
+.cover-link:hover{background:rgba(201,162,39,.24)}
+.cover-note{margin-top:26px;font-size:14.5px;color:#c8d4c6}
+.orn{display:block;margin:14px auto}
+
+/* ============ الفهرس ============ */
+.toc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:30px 34px 24px;
+  margin:40px 0 10px;
+  box-shadow:0 1px 2px rgba(60,50,20,.05);
+}
+.toc h2{
+  font-family:'Reem Kufi',sans-serif;
+  color:var(--green-900);
+  text-align:center;
+  margin:0 0 6px;
+  font-size:29px;
+}
+.toc ol{list-style:none;padding:0;margin:14px 0 0}
+.toc li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.toc .t-num{
+  background:var(--green-700);color:#fff;
+  min-width:32px;height:32px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:none;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.toc a{color:var(--ink);text-decoration:none;font-weight:700}
+.toc a:hover{color:var(--green-700)}
+.toc .dots{flex:1;border-bottom:2px dotted var(--gold-500);opacity:.55;transform:translateY(2px)}
+.toc ul.sub{list-style:none;margin:2px 0 6px;padding-right:44px}
+.toc ul.sub li{padding:2px 0}
+.toc ul.sub a{font-weight:400;color:var(--muted);font-size:17px}
+.toc ul.sub li::before{content:'—';color:var(--gold-700);margin-left:8px}
+
+/* ============ العناوين والأقسام ============ */
+section{margin:52px 0}
+.sec-head{
+  display:flex;align-items:center;gap:15px;
+  border-bottom:3px double var(--gold-500);
+  padding-bottom:10px;margin-bottom:20px;
+}
+.sec-num{
+  width:46px;height:46px;flex:none;border-radius:13px;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-size:23px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);
+}
+h2{font-family:'Reem Kufi',sans-serif;color:var(--green-900);font-size:30px;margin:0}
+h3{
+  font-family:'Reem Kufi',sans-serif;color:var(--green-700);
+  font-size:23px;margin:34px 0 10px;
+}
+h3::before{
+  content:'';display:inline-block;width:11px;height:11px;
+  background:var(--gold-500);transform:rotate(45deg);
+  margin-left:10px;vertical-align:middle;
+}
+p{margin:0 0 14px}
+b,strong{color:var(--green-900)}
+.term{color:var(--gold-900);font-weight:700}
+.mark{color:var(--gold-900);font-weight:700}
+.ayq{color:var(--green-900);font-weight:700}
+.back-top{
+  display:block;text-align:left;
+  font-size:14.5px;color:var(--muted);
+  text-decoration:none;margin-top:18px;
+}
+.back-top:hover{color:var(--green-700)}
+
+/* ============ الصناديق ============ */
+.box{border-radius:12px;padding:18px 22px 15px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.tag{
+  display:inline-block;font-size:14px;font-weight:600;
+  padding:1px 15px;border-radius:99px;margin-bottom:9px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.matn{
+  background:linear-gradient(180deg,#fdf9ee,#f9f1da);
+  border:1.5px solid var(--gold-500);border-right-width:6px;
+}
+.matn .tag{background:var(--gold-700);color:#fff}
+.matn p{font-size:22px;font-weight:700;margin:0;color:#4a3b12;line-height:2.15}
+.matn p .src{display:block;font-size:15px;font-weight:400;color:var(--gold-900);margin-top:6px}
+.poem{margin:2px 0 0;text-align:center}
+.poem .ln{font-size:21px;font-weight:700;color:#4a3b12;line-height:2.35}
+.quran{background:linear-gradient(180deg,#eff6f1,#e8f1eb);border:1px solid #bcd8c6;border-right:5px solid var(--green-700)}
+.quran .tag{background:var(--green-700);color:#fff}
+.quran .ayah{font-size:23px;font-weight:700;color:var(--green-900);margin:0;line-height:2.1}
+.quran .ref{display:block;font-size:15px;color:var(--gold-900);margin-top:7px;font-weight:700}
+.note{background:#fff8e6;border:1.5px dashed var(--gold-500)}
+.note .tag{background:#fff;color:var(--gold-900);border:1px solid var(--gold-500)}
+.example{background:#fff;border:1px dashed #cbbf9d}
+.example .tag{background:#efe5c5;color:#6b5518}
+
+/* ============ أسئلة وأجوبة ============ */
+.qa{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 20px 13px;margin:20px 0}
+.q{font-weight:700;color:var(--green-900)}
+.q .q-badge{background:var(--green-700)}
+.a{margin-top:9px;border-top:1px dashed var(--line);padding-top:10px}
+.a .q-badge{background:var(--gold-700)}
+.q-badge{
+  display:inline-block;color:#fff;font-size:13.5px;font-weight:600;
+  padding:1px 13px;border-radius:99px;margin-left:9px;
+  font-family:'Reem Kufi',sans-serif;vertical-align:middle;
+}
+
+/* ============ المخططات ============ */
+.diagram{
+  background:linear-gradient(180deg,#fffdf7,#faf7ef);
+  border:1px solid var(--line);border-radius:14px;
+  padding:22px 20px 16px;margin:26px 0;
+}
+.diagram figcaption,.diagram .dcap{
+  text-align:center;font-size:15.5px;color:var(--gold-900);
+  margin-top:14px;font-weight:700;
+}
+.tree-root{
+  max-width:420px;margin:0 auto;text-align:center;
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;
+  padding:11px 20px;border-radius:12px;font-size:19px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.22);
+}
+.tree-root.gold{background:var(--gold-700)}
+.tree-stem{width:3px;height:26px;background:var(--gold-500);margin:0 auto}
+.tree-row{display:flex;gap:14px;position:relative;padding-top:26px}
+.tree-row.cols-2::before{right:25%;left:25%}
+.tree-row.cols-3::before{right:16.66%;left:16.66%}
+.tree-row.cols-4::before{right:12.5%;left:12.5%}
+.tree-row.cols-5::before{right:10%;left:10%}
+.tree-row::before{
+  content:'';position:absolute;top:0;height:3px;
+  background:var(--gold-500);
+}
+.node{
+  position:relative;flex:1;background:#fff;
+  border:1.5px solid var(--line);border-radius:12px;
+  padding:13px 13px 11px;text-align:center;
+}
+.node::before{
+  content:'';position:absolute;top:-26px;right:50%;
+  transform:translateX(50%);width:3px;height:26px;
+  background:var(--gold-500);
+}
+.node .n-title{font-family:'Reem Kufi',sans-serif;font-size:18.5px;color:var(--green-900);font-weight:600;margin-bottom:5px}
+.node .n-sub{font-size:16px;color:#54503f;line-height:1.95}
+.node .n-sub ul{margin:4px 0 0;padding-right:18px;text-align:right}
+.node.green{border-color:var(--green-600);background:#f3f9f5}
+.node.blue{border-color:var(--blue-700);background:#eff5fa}
+.node.maroon{border-color:var(--maroon-700);background:#faf1f3}
+.node.goldb{border-color:var(--gold-700);background:#fdf8e9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{
+  display:inline-block;background:var(--green-700);color:#fff;
+  border-radius:99px;padding:3px 18px;font-weight:700;font-size:17px;
+  font-family:'Reem Kufi',sans-serif;
+}
+.chip.blue{background:var(--blue-700)}
+.chip.gold{background:var(--gold-700)}
+.chip.plain{background:#fff;color:var(--green-900);border:1.5px solid var(--green-600)}
+.flow-lane{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;margin-top:14px;
+}
+.flow-lane .fa{color:var(--gold-700);font-weight:700;font-size:20px}
+.flow-lane .lane-note{flex-basis:100%;font-size:16px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+@media (max-width:720px){
+  .tree-row{flex-direction:column;gap:26px}
+  .tree-row::before,.node::before{display:none}
+}
+
+/* ============ الجداول ============ */
+.table-wrap{overflow-x:auto;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th{
+  background:var(--green-700);color:#fff;
+  font-family:'Reem Kufi',sans-serif;font-weight:500;
+  padding:9px 12px;border:1px solid #10402c;font-size:16.5px;
+}
+td{border:1px solid var(--line);padding:8px 12px;background:#fff;vertical-align:top;line-height:1.9}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+
+/* ============ الخلاصة ============ */
+.summary-points{margin:0;padding-right:22px}
+.summary-points li{margin-bottom:10px}
+
+/* ============ الطباعة ============ */
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  body{font-size:12.5pt;background:#fff}
+  .no-print{display:none!important}
+  .cover{min-height:auto;padding:90px 20px;page-break-after:always}
+  section{margin:26pt 0}
+  .box,.diagram,.qa,.table-wrap,figure{page-break-inside:avoid}
+  h2,h3{page-break-after:avoid}
+  a{color:inherit;text-decoration:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body id="top">
+
+<!-- ==================== الغلاف ==================== -->
+<header class="cover" id="cover">
+  <div class="cover-frame">
+    <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+    <div class="cover-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-series">سِلْسِلَة: حقيبة المشجرات والتمرينات على الآجرومية ونظمها</div>
+    <h1 class="cover-title">بابُ المفعولِ به</h1>
+    <div class="cover-sub">الدرس ٢٤: المنصوبُ الأولُ من المنصوباتِ — الاسمُ الذي يقعُ به فعلُ الفاعلِ: ظاهرُه، ومضمَرُه المتصلُ والمنفصلُ، وإعرابُه في الشواهدِ</div>
+    <div class="cover-speaker"><span class="by">إلقاءُ وشرحُ</span> فضيلةِ الشيخِ الدكتورِ بشير الدماطي <span class="by">حفظه الله</span></div>
+    <svg class="orn" width="230" height="18" viewBox="0 0 230 18" aria-hidden="true">
+      <line x1="4" y1="9" x2="88" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+      <circle cx="99" cy="9" r="2.6" fill="#c9a227"/>
+      <path d="M115 1 L123 9 L115 17 L107 9 Z" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <circle cx="131" cy="9" r="2.6" fill="#c9a227"/>
+      <line x1="142" y1="9" x2="226" y2="9" stroke="#c9a227" stroke-width="1.4"/>
+    </svg>
+    <div class="cover-author">
+      شرحٌ وتدريباتٌ على متنِ <b>المقدّمةِ الآجروميّةِ</b><br>
+      لصاحبِها الإمامِ <b>محمدِ بنِ محمدِ بنِ داودَ الصنهاجيِّ</b> «ابنِ آجروم» النحويِّ <b>(٦٧٢ – ٧٢٣ هـ)</b><br>
+      ومنظومتِها للعلامةِ النحويِّ <b>محمدِ بنِ آبِّه الشنقيطيِّ</b>
+    </div>
+    <a class="cover-link" href="https://www.youtube.com/watch?v=0eN93B_nRG4" target="_blank" rel="noopener">⬥ الدرس الأصلي على يوتيوب ⬥</a>
+    <div class="cover-note">تحريرٌ كتابيٌّ مُعادُ صياغتِه من التفريغ الصوتي للدرس — للمراجعة والاستعمال الدراسي</div>
+  </div>
+</header>
+
+<main class="page">
+
+<!-- ==================== الفهرس ==================== -->
+<nav class="toc" id="toc">
+  <h2>فهرسُ المحتويات</h2>
+  <svg class="orn" width="200" height="16" viewBox="0 0 200 16" aria-hidden="true">
+    <line x1="4" y1="8" x2="76" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+    <path d="M100 1 L107 8 L100 15 L93 8 Z" fill="none" stroke="#b08a2e" stroke-width="1.4"/>
+    <line x1="124" y1="8" x2="196" y2="8" stroke="#b08a2e" stroke-width="1.3"/>
+  </svg>
+  <ol>
+    <li><span class="t-num">١</span><a href="#s1">افتتاحيةُ الدرس</a><span class="dots"></span></li>
+    <li><span class="t-num">٢</span><a href="#s2">نصُّ المتنِ ونظمُ الشنقيطيِّ</a><span class="dots"></span></li>
+    <li><span class="t-num">٣</span><a href="#s3">مفهومُ المفعولِ به: الحدثُ والفاعلُ والمفعولُ</a><span class="dots"></span></li>
+    <li><span class="t-num">٤</span><a href="#s4">المفعولُ به الظاهرُ</a><span class="dots"></span></li>
+    <li><span class="t-num">٥</span><a href="#s5">المضمَرُ المتصلُ — اثنا عشرَ ضميرًا</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s5a">الاثنا عشرَ وأمثلتُها</a></li>
+        <li><a href="#s5b">الإجمالُ والتفصيلُ في إعرابِ الضمائرِ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٦</span><a href="#s6">المضمَرُ المنفصلُ ووقفةٌ إعرابيّةٌ في «إياك»</a><span class="dots"></span>
+      <ul class="sub">
+        <li><a href="#s6a">ألفاظُه الاثنا عشرَ</a></li>
+        <li><a href="#s6b">كيف نُعرِبُ هذا الضميرَ؟ — وجهانِ</a></li>
+      </ul>
+    </li>
+    <li><span class="t-num">٧</span><a href="#s7">تطبيقاتٌ وأسئلةٌ</a><span class="dots"></span></li>
+    <li><span class="t-num">٨</span><a href="#s8">شواهدُ قرآنيّةٌ: تقدُّمُ المفعولِ وتعدُّدُ المفاعيلِ</a><span class="dots"></span></li>
+    <li><span class="t-num">٩</span><a href="#s9">جدولُ التطبيقاتِ</a><span class="dots"></span></li>
+    <li><span class="t-num">١٠</span><a href="#s10">خلاصةُ الدرس</a><span class="dots"></span></li>
+  </ol>
+</nav>
+
+<!-- ==================== ١: افتتاحية ==================== -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">١</span><h2>افتتاحيةُ الدرس</h2></div>
+
+  <p>بسمِ اللهِ الرحمنِ الرحيمِ، الحمدُ للهِ حمدًا كما ينبغي لجلالِهِ وكمالِهِ، وصلاتُهُ وسلامُهُ على النبيِّ المصطفى وآلِهِ، وبعدُ: فحيّا اللهُ الكرامَ والكريماتِ مع <b>الوظيفةِ الأولى من وظائفِ المنصوباتِ — أو المنصوبِ الأولِ من المنصوباتِ — وهو <span class="mark">المفعولُ به</span></b>. والمنصوباتُ كما قلنا تشملُ <b>المفاعيلَ والاستثناءَ والحالَ والتمييزَ وخبرَ «كانَ» واسمَ «إنَّ» واسمَ «لا» النافيةَ للجنسِ</b> — يعني هذه الوظائفِ التي عددناها في الدرسِ السابقِ؛ أولُها كما قلنا هو <b>المفعولُ به</b>. والمفعولُ به هو <b>الاسمُ المنصوبُ الذي يقعُ به الفعلُ</b>، كما قال ابنُ آجرومٍ: نقرأُ ما قالَه ابنُ آجرومٍ، ثم نقرأُ ما قالَه الناظمُ، ثم نشرعُ في بيانِ تفصيلِ الدرسِ.</p>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٢: المتن والنظم ==================== -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">٢</span><h2>نصُّ المتنِ ونظمُ الشنقيطيِّ</h2></div>
+
+  <div class="box matn">
+    <span class="tag">نصُّ المتن</span>
+    <p>«بابُ المفعولِ به: وهو الاسمُ المنصوبُ الذي يقَعُ بِهِ الفِعلُ، نحوُ: ضربتُ زيدًا، ورَكِبتُ الفَرَسَ. وهو قسمانِ: ظاهرٌ ومُضمَرٌ. فالظاهرُ ما تقدَّم ذِكرُهُ. والمضمَرُ قسمانِ: مُتَّصِلٌ ومُنفَصِلٌ. فالمتَّصِلُ اثنا عَشَرَ، وهي: ضربَنِي، وضَرَبَنا، وضَرَبَكَ، وضَرَبَكِ، وضَرَبَكُما، وضَرَبَكُمْ، وضَرَبَكُنَّ، وضَرَبَهُ، وضَرَبَها، وضَرَبَهُما، وضَرَبَهُمْ، وضَرَبَهُنَّ. والمُنفَصِلُ اثنا عَشَرَ، وهي: إيَّايَ، وإيَّانا، وإيَّاكَ، وإيَّاكِ، وإيَّاكُما، وإيَّاكُمْ، وإيَّاكُنَّ، وإيَّاهُ، وإيَّاها، وإيَّاهُما، وإيَّاهُمْ، وإيَّاهُنَّ.»<span class="src">— ابنُ آجرومَ، المقدّمةُ الآجروميّةُ</span></p>
+  </div>
+
+  <p>وأنشدَ الناظمُ محمدُ بنُ آبِّه الشنقيطيُّ في بابِ المفعولِ به فقال:</p>
+
+  <div class="box matn">
+    <span class="tag">من نظمِ الآجروميّةِ</span>
+    <div class="poem">
+      <div class="ln">مَهْما تَرَ اسْمًا وقَعَ الفعلُ بِهِ … فذَاكَ مَفْعولٌ فَقُلْ بنَصْبِهِ</div>
+      <div class="ln">كَمِثْلِ زُرْتُ العَالِمَ الأدَبِيا … وقَدْ رَكِبْتُ الفَرَسَ النَّجِيبا</div>
+      <div class="ln">وظاهِرًا يَأتي ويأتي مُضْمَرا … فأوَّلُ مِثالُهُ ما ذُكِرا</div>
+      <div class="ln">والثانِ قُلْ: مُتَّصِلٌ ومُنفَصِلْ … كَزارَني أخي وإيَّاهُ أصِلْ</div>
+    </div>
+    <p class="src">— من نظمِ المقدّمةِ الآجروميّةِ للعلامةِ محمدِ بنِ آبِّه الشنقيطيِّ، كما أنشدَها الشيخُ في الدرسِ</p>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ٣: مفهوم المفعول به ==================== -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">٣</span><h2>مفهومُ المفعولِ به: الحدثُ والفاعلُ والمفعولُ</h2></div>
+
+  <p>نلاحظُ هنا — كما قلنا — أنَّ المفعولَ به هو <b>الذي وقعَ عليه فعلُ الفاعلِ</b>. هنا يجبُ أن ننتبهَ إلى أنَّ الفعلَ في اللغةِ العربيةِ <b>لا بدَّ أن يدلَّ على حدثٍ وزمنٍ</b> كما هو معروفٌ:</p>
+
+  <figure class="diagram">
+    <div class="flow-lane">
+      <span class="chip plain">الفعلُ: حدثٌ + زمنٌ</span><span class="fa">←</span>
+      <span class="chip">الفاعلُ: المحدِثُ — مرفوعٌ</span><span class="fa">←</span>
+      <span class="chip gold">المفعولُ به: من وقعَ عليه الحدثُ — منصوبٌ</span>
+      <div class="lane-note">الحدثُ قد يكتفي بمرفوعِه فيتمُّ المعنى («جاءَ محمدٌ» — فعلٌ لازمٌ)، وقد يجاوزُ الفاعلَ إلى من يقعُ عليه الفعلُ فيحتاجُ إلى مفعولٍ به («ضربَ محمدٌ عليًا» — فعلٌ متعدٍّ).</div>
+    </div>
+    <div class="dcap">شكل (١): آليّةُ الفاعلِ والمفعولِ به في التركيبِ</div>
+  </figure>
+
+  <ul style="margin:0 0 14px;padding-right:26px">
+    <li><b>الحدثُ</b> يحتاجُ إلى <b>محدِثٍ</b> وهو الفاعلُ، وقد يحتاجُ الحدثُ إلى شيءٍ <b>يقعُ عليه</b> من الفاعلِ. يمكنُ أن يكتفيَ الحدثُ بمحدِثِه — بمرفوعِه — ويتمُّ المعنى: كما أقولُ: <span class="mark">«جاءَ محمدٌ»</span> — هذا فعلٌ <b>لازمٌ</b> لا يحتاجُ إلى مفعولٍ به.</li>
+    <li>لكن بعضَ الأفعالِ — لأنَّ الحدثَ فيها <b>يجاوزُ الفاعلَ</b> إلى المفعولِ به، إلى من يقعُ عليه الفعلُ — يحتاجُ إلى شيءٍ يقعُ عليه هذا الحدثُ، فيأتي المفعولُ به. ومن ثَمَّ كان المفعولُ به هو الذي يقعُ عليه فعلُ الفاعلِ، ويكونُ في التركيبِ من حيثُ الشكلُ <b>منصوبًا</b>، بخلافِ الفاعلِ الذي يقعُ منه الحدثُ فيكونُ <b>مرفوعًا</b>.</li>
+  </ul>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: مفهومُ المفعولِ به: الحدثُ والفاعلُ والمفعولُ -->
+<aside class="tq-wrap" data-tq-anchor="s3">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">مفهومُ المفعولِ به: الحدثُ والفاعلُ والمفعولُ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ الآتي هو تعريفُ المفعولِ به كما قرَّرَه ابنُ آجرومٍ في متنِه؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">الاسمُ المنصوبُ الذي يقعُ به الفعلُ</span>
+            <span class="tq-why">نصُّ المتنِ: «وهو الاسمُ المنصوبُ الذي يقَعُ بِهِ الفِعلُ»، وفسَّرَه الدرسُ بأنه الذي وقعَ عليه فعلُ الفاعلِ، فيكونُ في التركيبِ منصوبًا من حيثُ الشكلُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الاسمُ المرفوعُ الذي وقعَ منه الحدثُ</span>
+            <span class="tq-why">هذا حدُّ الفاعلِ لا المفعولِ به؛ فالدرسُ قرر أن الفاعلَ مرفوعٌ لأنه المحدِثُ الذي وقعَ منه الحدثُ، أما المفعولُ به فمنصوبٌ لأن الحدثَ واقعٌ عليه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلُّ اسمٍ منصوبٍ وردَ في التركيبِ العربيِّ</span>
+            <span class="tq-why">المنصوباتُ في الدرسِ أوسعُ من المفعولِ به؛ فهي تشملُ المفاعيلَ والاستثناءَ والحالَ والتمييزَ وخبرَ «كانَ» واسمَ «إنَّ» واسمَ «لا» النافيةَ للجنسِ، والمفعولُ به أولُ وظائفِها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ما دلَّ على حدثٍ مقترنٍ بزمنٍ</span>
+            <span class="tq-why">هذا وصفُ الفعلِ لا المفعولِ به؛ فقد قرر الدرسُ أن الفعلَ في العربيةِ لا بد أن يدلَّ على حدثٍ وزمنٍ، والمفعولُ به اسمٌ يقعُ عليه ذلك الحدثُ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>لماذا اكتفى تركيبُ «جاءَ محمدٌ» بلا مفعولٍ به، ولم يكتفِ به تركيبُ «ضربَ محمدٌ عليًّا»؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ الحدثَ في الأولى اكتفى بمحدِثِه فتمَّ المعنى فهي فعلٌ لازمٌ، وفي الثانية جاوزَ الحدثُ الفاعلَ إلى من يقعُ عليه فهي فعلٌ متعدٍّ</span>
+            <span class="tq-why">هذا نصُّ تقريرِ الدرسِ: «يمكنُ أن يكتفيَ الحدثُ بمحدِثِه — بمرفوعِه — ويتمُّ المعنى: جاءَ محمدٌ»، والفعلُ المتعدي جاوزَ الحدثُ فيه الفاعلَ إلى من يقعُ عليه الفعلُ فيأتي المفعولُ به.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «عليًّا» في المثالِ الثاني فاعلٌ ثانٍ لتعدُّدِ الفاعلينِ في الجملةِ</span>
+            <span class="tq-why">قلبٌ للإعرابِ؛ لأنَّ «عليًّا» هو المفعولُ به المنصوبُ الذي وقعَ عليه الضربُ، والفاعلُ «محمدٌ» وحده، ولا يتعددُ الفاعلُ في هذا التركيبِ أصلًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «جاءَ محمدٌ» فيه مفعولٌ به مضمرٌ مستترٌ تقديرُه «شيئًا»</span>
+            <span class="tq-why">لم يقررِ الدرسُ للفعلِ اللازمِ مفعولًا لا ظاهرَ ولا مضمرَ؛ بل نصَّ على أن الحدثَ اكتفى بمرفوعِه فتمَّ المعنى، فلا مفعولَ به في «جاءَ محمدٌ» بوجهٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ «جاءَ» فعلٌ ماضٍ لا ينصبُ مفعولًا، و«ضربَ» فعلٌ مضارعٌ ينصبُ المفعولَ به</span>
+            <span class="tq-why">الفرقُ عندَ الدرسِ ليس راجعًا إلى زمنِ الفعلِ؛ فالفعلانِ في المثالَينِ ماضيانِ، وإنما الفرقُ لزومُ الحدثِ في الأولى وتعدِّيه في الثانية.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٤: المفعول به الظاهر ==================== -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">٤</span><h2>المفعولُ به الظاهرُ</h2></div>
+
+  <p>قد قسَّمَه ابنُ آجرومٍ إلى <b>قسمَينِ</b>: قسمٍ يكونُ فيه المفعولُ به <b>اسمًا ظاهرًا</b>، والقسمُ الثاني يكونُ فيه <b>مضمَرًا</b>؛ والمضمَرُ قد يكونُ <b>متصلًا</b> وقد يكونُ <b>منفصلًا</b>. فالظاهرُ ما تقدَّم ذكرُه — والأمثلةُ على الظاهرِ كثيرةٌ:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">تطبيقٌ</span>أعرِبْ: <span class="mark">«ضربتُ زيدًا»</span> — مثالُ المتنِ، و<span class="mark">«زرتُ العالِمَ الأديبَ»</span> — مثالُ الناظمِ، و<span class="mark">«وركبتُ الفرسَ»</span> — مثالُ المتنِ والناظمِ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>ضربتُ زيدًا</b>: «زيدًا» هو المفعولُ به — مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>وزرتُ العالمَ</b>: «العالمَ» مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه («الأديبَ» نعتٌ له). <b>وركبتُ الفرسَ</b>: «الفرسَ» هو المفعولُ به — والذي وقعَ عليه الركوبُ — فهو المفعولُ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>فالمفعولُ به في كلٍّ منها اسمٌ ظاهرٌ</b>.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: المفعولُ به الظاهرُ -->
+<aside class="tq-wrap" data-tq-anchor="s4">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">المفعولُ به الظاهرُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ التراكيبِ الآتيةِ مفعولُه به اسمٌ ظاهرٌ منصوبٌ بالفتحةِ الظاهرةِ على آخرِه كما بيَّنَ الدرسُ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">«ركبتُ الفرسَ»</span>
+            <span class="tq-why">«الفرسَ» هو الذي وقعَ عليه الركوبُ، فهو مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، وهو مثالُ المتنِ والناظمِ معًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«ضربَنا زيدٌ»</span>
+            <span class="tq-why">«نا» ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به، فهي من المضمرِ لا من الأسماءِ الظاهرةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«إياكَ أعني»</span>
+            <span class="tq-why">«إياكَ» ضميرٌ منفصلٌ في محلِّ نصبٍ مفعولٌ به متقدِّمٌ على الفعلِ، وليس اسمًا ظاهرًا منصوبًا بالفتحةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«أطعْ أباك»</span>
+            <span class="tq-why">«أبا» اسمٌ ظاهرٌ حقًّا، لكنه منصوبٌ بالألفِ لأنه من الأسماءِ الخمسةِ لا بالفتحةِ الظاهرةِ، فلم يطابِقِ القيدَ الذي في السؤالِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٥: المضمر المتصل ==================== -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">٥</span><h2>المضمَرُ المتصلُ — اثنا عشرَ ضميرًا</h2></div>
+
+  <h3 id="s5a">الاثنا عشرَ وأمثلتُها</h3>
+
+  <p>ثم مثَّلَ ابنُ آجرومٍ بعدَ ذلك <b>للمضمَرِ بقسمَيه</b>. قال: «فالمتَّصِلُ اثنا عشرَ»:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>المثالُ</th><th>الضميرُ</th><th>دلالتُه</th><th>إعرابُه</th></tr></thead>
+      <tbody>
+        <tr><td>«ضربَني» (ضربني زيدٌ)</td><td>الياءُ</td><td>المتكلمُ المفردُ</td><td>ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَنا» (ضربنا زيدٌ)</td><td>(نا) المفعولينَ</td><td>المتكلمُ المثنى أو الجمعُ</td><td>ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَكَ»</td><td>الكافُ</td><td>المخاطَبُ المفردُ المذكرُ</td><td>ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَكِ»</td><td>الكافُ</td><td>المخاطَبةُ المفردةُ المؤنثةُ</td><td>ضميرٌ متصلٌ مبنيٌّ على الكسرِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَكُما»</td><td>الكافُ</td><td>المخاطَبانِ المثنَّى</td><td>ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَكُمْ»</td><td>الكافُ</td><td>المخاطَبونَ جمعُ المذكرِ</td><td>ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَكُنَّ»</td><td>الكافُ</td><td>المخاطَباتُ جمعُ المؤنثِ</td><td>ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَهُ» (ضربه زيدٌ)</td><td>الهاءُ</td><td>الغائبُ المفردُ المذكرُ</td><td>ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَها»</td><td>الهاءُ</td><td>الغائبةُ المفردةُ المؤنثةُ</td><td>ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَهُما»</td><td>«هما»</td><td>الغائبانِ — المثنَّى بنوعَيهِ</td><td>ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَهُمْ»</td><td>«هم»</td><td>الغائبونَ جمعُ المذكرِ</td><td>ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+        <tr><td>«ضربَهُنَّ»</td><td>«هنَّ»</td><td>الغائباتُ جمعُ المؤنثِ</td><td>ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ نصبٍ مفعولٌ به</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: الاثنا عشرَ وأمثلتُها -->
+<aside class="tq-wrap" data-tq-anchor="s5a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الاثنا عشرَ وأمثلتُها · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>كم عددَ ضمائرِ المضمرِ المتصلِ وكم عددَ ألفاظِ المضمرِ المنفصلِ كما عدَّدَهما ابنُ آجرومٍ في المتنِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">اثنا عشرَ للمتصلِ واثنا عشرَ للمنفصلِ</span>
+            <span class="tq-why">نصُّ المتنِ: «فالمتَّصِلُ اثنا عَشَرَ» من «ضربَني» إلى «ضربَهنَّ»، «والمُنفَصِلُ اثنا عَشَرَ» من «إيَّايَ» إلى «إيَّاهُنَّ»، فالقسمانِ سواءٌ في العددِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اثنا عشرَ للمتصلِ وعشرةٌ للمنفصلِ</span>
+            <span class="tq-why">أصابَ في المتصلِ وأخطأَ في المنفصلِ؛ فألفاظُ المنفصلِ في المتنِ اثنا عشرَ: إيايَ، وإيانا، وإياكَ، وإياكِ، وإياكما، وإياكم، وإياكنَّ، وإياه، وإياها، وإياهما، وإياهم، وإياهنَّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ستةٌ للمتصلِ وستةٌ للمنفصلِ</span>
+            <span class="tq-why">تنقيصٌ بيِّنٌ؛ فضمائرُ المتصلِ تكتنفُ المتكلمَ والمخاطبَ والغائبَ مفردًا ومثنًّى وجمعًا باثنتي عشرةَ صورةً، وضمائرُ المنفصلِ مثلُها، ولم يقتصرِ المتنُ على ستةٍ منها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">عشرةٌ للمتصلِ واثنا عشرَ للمنفصلِ</span>
+            <span class="tq-why">أخطأَ في عددِ المتصلِ؛ فصريحُ المتنِ «فالمتَّصِلُ اثنا عَشَرَ» مثلَ المنفصلِ تمامًا، وقد ساقَها الدرسُ في جدولِ الأمثلةِ اثنتي عشرةَ صورةً من «ضربَني» إلى «ضربَهنَّ».</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>أعرِبْ الضميرَ في «ضربَهُ» من أمثلةِ المتنِ (ضربَهُ زيدٌ).</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به، ودلالتُه الغائبُ المفردُ المذكرُ</span>
+            <span class="tq-why">هكذا سطَّرَه الدرسُ في جدولِ أمثلةِ المتصلِ: «ضربَهُ» — الهاءُ — الغائبُ المفردُ المذكرُ — ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ضميرٌ منفصلٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به</span>
+            <span class="tq-why">الخطأُ في النوعِ؛ فهاءُ «ضربَهُ» متصلةٌ بالفعلِ اتصالًا مباشرًا، والمنفصلُ ما كان على صيغةِ «إيا» نحوَ «إياهُ»، فلا يكونُ هذا الضميرُ منفصلًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه</span>
+            <span class="tq-why">خلطٌ بين البناءِ والموقعِ؛ فهذا إعرابُ هاءِ «ربُّه» المضافِ إليه في شاهدِ ﴿وإذِ ابتلى إبراهيمَ ربُّه بكلماتٍ﴾، أما هاءُ «ضربَهُ» فمبنيةٌ على الضمِّ في محلِّ نصبٍ مفعولٌ به.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">اسمٌ ظاهرٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به</span>
+            <span class="tq-why">الهاءُ ضميرٌ لا اسمٌ ظاهرٌ؛ والظاهرُ ما دلَّ على مسماهُ بلفظِه نحوُ «زيدًا» في «ضربتُ زيدًا»، وجميعُ ضمائرِ الدرسِ مبنيةٌ في محلِّ الإعرابِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s5b">الإجمالُ والتفصيلُ في إعرابِ الضمائرِ</h3>
+
+  <div class="box note"><span class="tag">تنبيهٌ — وجهانِ سيّانِ</span><p style="margin:0">أنا هنا أعرجتُ <b>الضميرَ كله</b> — يعني «ضربكما»: «كما» كلُّها ضميرٌ، و«ضربهم»: «هم» كلُّها ضميرٌ. لكن بعضَ الناسِ <b>يفصِّلُ في الإعرابِ</b> فيقولُ: إنَّ الكافَ وحدَها — والهاءَ وحدَها — هي الضميرُ: <b>«ضربكما»</b>: الكافُ وحدها هي الضميرُ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به، و«ما» هذه <b>علامةٌ على التثنيةِ</b>: حرفٌ مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. وكذلك يقولونَ في <b>«ضربكم»</b>: الكافُ ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ نصبٍ مفعولٌ به، والميمُ بعدَه <b>حرفٌ دالٌّ على معنى الجمعِ المذكرِ</b> مبنيٌّ على السكونِ لا محلَّ له من الإعرابِ. <b>فسيّانِ</b>: إن أردتَ التفصيلَ في الإعرابِ فلا بأسَ، وإن أردتَ أن تُجمِلَ فتقولُ: الضميرُ كله — «ضربكما» و«ضربكم» — ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: الإجمالُ والتفصيلُ في إعرابِ الضمائرِ -->
+<aside class="tq-wrap" data-tq-anchor="s5b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الإجمالُ والتفصيلُ في إعرابِ الضمائرِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما الفرقُ بين الإجمالِ والتفصيلِ في إعرابِ «ضربَكُمْ» كما ساقَه الدرسُ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">المُجمِلُ يُعرِبُ «كُمْ» كلَّها ضميرًا متصلًا مبنيًّا على السكونِ في محلِّ نصبٍ مفعولًا به، والمفصِّلُ يجعلُ الكافَ وحدها ضميرًا متصلًا مبنيًّا على الضمِّ في محلِّ نصبٍ مفعولًا به، والميمَ حرفًا دالًّا على معنى الجمعِ المذكرِ لا محلَّ له من الإعرابِ</span>
+            <span class="tq-why">هذا نصُّ تنبيهِ الدرسِ، وذيلَه بقولِه «فسيَّانِ»: إن أردتَ التفصيلَ في الإعرابِ فلا بأسَ، وإن أردتَ أن تُجمِلَ فتقولُ: الضميرُ كلُّه ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">المُجمِلُ يُعرِبُ الكافَ وحدها، والمفصِّلُ يُعرِبُ الميمَ وحدها ضميرًا في محلِّ نصبٍ</span>
+            <span class="tq-why">عكسٌ مقلوبٌ مع خطأٍ في الميمِ؛ فالإجمالُ إعرابُ الضميرِ كلِّه، والميمُ عند التفصيلِ حرفٌ دالٌّ على معنى الجمعِ لا محلَّ لها من الإعرابِ لا ضميرٌ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">المفصِّلُ يقولُ: الكافُ ضميرٌ والميمُ ضميرٌ آخرُ، وكلاهما في محلِّ نصبٍ مفعولٌ به</span>
+            <span class="tq-why">لم يجعلِ الدرسُ للميمِ ضميريةً في «ضربَكم» أصلًا؛ بل جعلَها حرفًا دالًّا على معنى الجمعِ المذكرِ مبنيًّا على السكونِ لا محلَّ له من الإعرابِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">التفصيلُ هو الواجبُ ولا يجوزُ الإجمالُ لأنه يُخفي مواقعَ الحروفِ</span>
+            <span class="tq-why">خلافُ قولِ الدرسِ «فسيَّانِ»؛ فقد سوَّى بين الطريقَينِ وجوَّزَ كلًّا منهما، فالإجمالُ طريقٌ معتبرٌ لا عيبَ فيه.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٦: المضمر المنفصل ==================== -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">٦</span><h2>المضمَرُ المنفصلُ ووقفةٌ إعرابيّةٌ في «إياك»</h2></div>
+
+  <h3 id="s6a">ألفاظُه الاثنا عشرَ</h3>
+
+  <p>ثم مثَّلَ ابنُ آجرومٍ بعدَ ذلك <b>للضمائرِ المنفصلةِ</b> بأمثلةٍ عديدةٍ — وهو الضميرُ المنفصلُ، لكنه <b>يتنوعُ بتنوعِ الحرفِ الأخيرِ الذي يتَّصلُ به بعدهُ</b>: يمكنُ أن يكونُ: <span class="mark">إيايَ، وإيانا، وإياكَ، وإياكِ، وإياكما، وإياكم، وإياكنَّ، وإياه، وإياها، وإياهما، وإياهم، وإياهنَّ</span>. فهنا نلاحظُ أنَّ هذا الضميرَ — «إيا» — <b>صيغتُه واحدةٌ</b>، لكنه يختلفُ باختلافِ آخرِ حرفٍ يتَّصلُ به:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>الضميرُ</th><th>دلالتُه</th><th>الضميرُ</th><th>دلالتُه</th></tr></thead>
+      <tbody>
+        <tr><td><b>إيايَ</b></td><td>المتكلمُ المفردُ</td><td><b>إياه</b></td><td>الغائبُ المفردُ المذكرُ</td></tr>
+        <tr><td><b>إيانا</b></td><td>المتكلمونَ — المثنى أو الجمعُ</td><td><b>إياها</b></td><td>الغائبةُ المفردةُ المؤنثةُ</td></tr>
+        <tr><td><b>إياكَ</b></td><td>المخاطَبُ المفردُ المذكرُ</td><td><b>إياهما</b></td><td>الغائبُ المثنَّى المذكرُ والمؤنثُ</td></tr>
+        <tr><td><b>إياكِ</b></td><td>المخاطَبةُ المفردةُ المؤنثةُ</td><td><b>إياهم</b></td><td>الغائبونَ جمعُ المذكرِ</td></tr>
+        <tr><td><b>إياكما</b></td><td>المخاطَبُ المثنَّى المذكرُ والمؤنثُ</td><td><b>إياهنَّ</b></td><td>الغائباتُ جمعُ المؤنثِ</td></tr>
+        <tr><td><b>إياكم</b> / <b>إياكنَّ</b></td><td>المخاطَبونَ جمعًا: مذكرًا ومؤنَّثًا</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: ألفاظُه الاثنا عشرَ -->
+<aside class="tq-wrap" data-tq-anchor="s6a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">ألفاظُه الاثنا عشرَ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>لاحظَ الدرسُ أنَّ ألفاظَ المنفصلِ اثنا عشرَ، وأنَّ صيغةَ «إيا» فيها واحدةٌ يتنوعُ معناها بتنوعِ الحرفِ الأخيرِ المتَّصلِ بها — فماذا تستنبطُ من ذلك؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أنَّ أصلَ الضميرِ المنفصلِ هو «إيا» وحدها، وأنَّ الحرفَ اللاحقَ بها إنما يميِّزُ المعنى المرادَ من الضميرِ، وهو ما يتسقُ مع الوجهِ الذي مالَ إليه الشيخُ في إعرابِ «إياكَ»</span>
+            <span class="tq-why">قرر الدرسُ أن صيغةَ «إيا» واحدةٌ وأنها تتنوعُ بتنوعِ الحرفِ الأخيرِ المتصلِ بها، ثم قال في الوجهِ الذي مالَ إليه: الضميرُ أصلًا هو «إيا» وهذه الكافُ أُلحقتْ به لتدلَّ على المعنى المرادِ من هذا الضميرِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ «إيا» حرفٌ زائدٌ، وأنَّ الكافَ أو الهاءَ اللاحقةَ هي الضميرُ الحقيقيُّ</span>
+            <span class="tq-why">قلبٌ لعكسِ المقرَّرِ؛ فالدرسُ جعلَ «إيا» أصلَ الضميرِ، والحرفَ اللاحقَ دالًّا على المعنى المرادِ منه، ولم يجعلِ الكافَ ولا الهاءَ هي الأصلَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ كلَّ لفظٍ من «إياكَ» و«إياهم» و«إياهنَّ» ضميرٌ مستقلٌّ مختلفُ الأصلِ عن نظيرِه</span>
+            <span class="tq-why">يصادمُ قولَ الدرسِ إنَّ صيغةَ «إيا» واحدةٌ في الجميعِ؛ فالاختلافُ بين الألفاظِ راجعٌ إلى الحرفِ اللاحقِ بها لا إلى اختلافِ أصولِها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">أنَّ «إيا» اسمٌ ظاهرٌ يُعرَبُ بالحركاتِ الظاهرةِ</span>
+            <span class="tq-why">«إيا» ضميرٌ منفصلٌ مبنيٌّ، وجميعُ ضمائرِ الدرسِ مبنيةٌ في محلِّ الإعرابِ؛ فليست اسمًا ظاهرًا يظهرُ عليه إعرابٌ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="s6b">كيف نُعرِبُ هذا الضميرَ؟ — وجهانِ</h3>
+
+  <p>وهنا <b>لا بدَّ من وقفةٍ: كيف نُعرِبُ هذا الضميرَ؟</b> — يعني مثلًا في قولِه تعالى: <span class="ayq">﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾</span> [الفاتحة: ٥]: طبعًا أصلُه «نعبدُك» — أو «نعبدُ إياك» — يعني <b>الضميرُ متقدَّمٌ على الفعلِ وهو ضميرٌ منفصلٌ</b>. هنا الضميرُ «إياكَ» يمكنُ أن أقولَ:</p>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>ما وجهُ إعرابِ «إياك» — و«إياكَ أعني» ونحوِهما؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>الوجهُ الأولُ</b>: «إياكَ» كلُّها <b>ضميرٌ منفصلٌ</b> مبنيٌّ على الفتحِ في محلِّ نصبٍ مفعولٌ به.<br>
+    <b>والوجهُ الثاني</b> (التفصيلُ): أن أُفصِّلَ فأُفصِلَ «إيا» عن الحرفِ الذي يليها: «<b>إيا</b>» يكونُ هو الضميرَ — مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به — <b>والكافُ</b> بعدَه: بعضُهم يُعرِبُها <b>ضميرًا آخرَ</b> مبنيًّا على الفتحِ في محلِّ جرٍّ مضافًا إليه، وبعضُهم يقولُ: <b>لا، هي حرفٌ وليست ضميرًا</b> — وليست اسمًا فليست مضافًا إليه: هي حرفٌ مجرَّدٌ للدلالةِ على المعنى المرادِ — هل هو المخاطَبُ المفردُ المذكرُ، أو المخاطَبةُ المفردةُ المؤنثةُ؟ — ولو كانَ الغائبَ سيكونُ الهاءُ: «إياهُ»، والمثنَّى «إياهما» إلى آخرِه — فهو حرفٌ دالٌّ على معنًى معيَّنٍ مبنيٌّ لا محلَّ له من الإعرابِ.<br>
+    <b>وهذا الثاني أنسبُ</b> — وأميلُ إليه: لأنَّ الضميرَ أصلًا هو «إيا»، وهذه الكافُ أُلحقتْ به لتدلَّ على المعنى المرادِ من هذا الضميرِ. والرأيُ الأولُ — على أنَّها ضميرٌ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه — يمكنُ أن يُؤخذَ به، لكنه ليس مناسبًا؛ لأنه سيكونُ عندي ضميرانِ: ضميرُ «إيا» والكافُ بعدَه أو الهاءُ بعدَه أو الياءُ وهكذا. فنرى أنَّ الضميرَ <b>واحدٌ</b> هنا — «إيا» — والحرفَ اللاحقَ به يكونُ حرفًا <b>مميِّزًا لمعنى الضميرِ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿أَمَرَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ﴾</span> [يوسف: ٤٠] — كيف نُعرِبُ «إياه»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«ألا تعبدوا إلا إياه» — «إياه» طبعًا <b>مفعولٌ به</b> — ضميرٌ منفصلٌ: «إيا» ضميرٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به — <b>والهاءُ</b> بعدَه نعتبرُها هنا <b>حرفًا</b>: حرفًا دالًّا على الغائبِ المفردِ المذكرِ مبنيًّا على الضمِّ لا محلَّ له من الإعرابِ؛ لأنه حرفٌ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+
+<!-- ✦ تدريب مدمج: كيف نُعرِبُ هذا الضميرَ؟ — وجهانِ -->
+<aside class="tq-wrap" data-tq-anchor="s6b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">كيف نُعرِبُ هذا الضميرَ؟ — وجهانِ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ذكرَ الدرسُ في إعرابِ «إياكَ» من قولِه تعالى ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾ وجهينِ — فما الوجهُ الذي مالَ إليه الشيخُ وعدَّه أنسبَ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">«إيا» هي الضميرُ: مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به، والكافُ بعدها حرفٌ مميِّزٌ لمعنى الضميرِ مبنيٌّ لا محلَّ له من الإعرابِ</span>
+            <span class="tq-why">قال الدرسُ عن هذا الوجهِ: وهذا الثاني أنسبُ وأميلُ إليه؛ لأنَّ الضميرَ أصلًا هو «إيا» وهذه الكافُ أُلحقتْ به لتدلَّ على المعنى المرادِ من هذا الضميرِ، وقررَ أن الضميرَ واحدٌ والحرفَ اللاحقَ به مميِّزٌ لمعناه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«إياكَ» كلُّها ضميرٌ منفصلٌ مبنيٌّ على الفتحِ في محلِّ نصبٍ مفعولٌ به</span>
+            <span class="tq-why">هذا هو الوجهُ الأولُ المذكورُ في الدرسِ، وهو قائمٌ في نفسِه، لكنه ليس الوجهَ الذي مالَ إليه الشيخُ؛ فقد اختارَ الوجهَ الثاني وعدَّه أنسبَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«إيا» ضميرٌ في محلِّ نصبٍ، والكافُ ضميرٌ آخرُ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه</span>
+            <span class="tq-why">هذا قِسمٌ ذكرَه الدرسُ ضمن الوجهِ الثاني وقال عنه: يمكنُ أن يُؤخذَ به لكنه ليس مناسبًا؛ لأنه يصيرُ عندي ضميرانِ: ضميرُ «إيا» والكافُ بعدَه، ولا يميلُ إليه الشيخُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الكافُ هي الضميرُ المنصوبُ على المفعوليةِ، و«إيا» حرفٌ زائدٌ لا معنى له</span>
+            <span class="tq-why">خلافُ نصِّ الدرسِ جملةً؛ فالضميرُ أصلًا «إيا» والكافُ إنما أُلحقتْ لتدلَّ على المعنى المرادِ من الضميرِ، ولم يجعلِ «إيا» حرفًا زائدًا بحيثُ تصيرَ الكافُ هي الضميرَ.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>كيف أعربَ الدرسُ «إياهُ» في قولِه تعالى ﴿أَمَرَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ﴾؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">«إيا» ضميرٌ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به، والهاءُ حرفٌ دالٌّ على الغائبِ المفردِ المذكرِ مبنيٌّ على الضمِّ لا محلَّ له من الإعرابِ</span>
+            <span class="tq-why">هذا جوابُ الدرسِ الحرفيُّ: «إياهُ» مفعولٌ به ضميرٌ منفصلٌ؛ «إيا» مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به، والهاءُ حرفٌ دالٌّ على الغائبِ المفردِ المذكرِ مبنيٌّ على الضمِّ لا محلَّ له من الإعرابِ لأنه حرفٌ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«إياهُ» كلُّها اسمٌ ظاهرٌ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه</span>
+            <span class="tq-why">«إياهُ» من ضمائرِ المنفصلِ لا من الأسماءِ الظاهرةِ، وهو مبنيٌّ فيكونُ إعرابُه في محلِّ النصبِ، فليس منصوبًا بفتحةٍ ظاهرةٍ على آخرِه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الهاءُ وحدها هي المفعولُ به، و«إيا» حرفٌ لا محلَّ له من الإعرابِ</span>
+            <span class="tq-why">مقلوبٌ منقولٌ عن الدرسِ؛ فقد جعلَ «إيا» هي الضميرَ التي وقعَ عليها النصبُ، والهاءَ حرفًا دالًّا على الغائبِ، لا أن تكونَ الهاءُ هي المفعولَ و«إيا» الحرفَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الهاءُ ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه</span>
+            <span class="tq-why">هذا إعرابُ هاءِ «ربُّه» في شاهدِ ﴿وإذِ ابتلى إبراهيمَ ربُّه بكلماتٍ﴾ لأنها مضافٌ إليه؛ أما هاءُ «إياهُ» فقد قرر الدرسُ أنها حرفٌ مبنيٌّ لا محلَّ له من الإعرابِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ==================== ٧: تطبيقات وأسئلة ==================== -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">٧</span><h2>تطبيقاتٌ وأسئلةٌ</h2></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ﴾</span> [البقرة: ١٢٤] — أين المفعولُ به هنا في هذه الآيةِ الكريمةِ؟ وأين الفاعلُ أيضًا حتى نتبينَ الفاعلَ من المفعولِ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>نلاحظُ هنا أنَّ <b>الفاعلَ هو «ربُّه»</b> — هو الذي ابتلى، ولكنه <b>أُخِّرَ</b>، و<b>«إبراهيمَ»</b> هو المبتلى — والذي وقعَ عليه الابتلاءُ فهو <b>المفعولُ به</b> — ولكنه <b>قُدِّمَ على الفاعلِ</b>. فنقولُ: «إبراهيمَ» هنا <b>مفعولٌ به مقدَّمٌ منصوبٌ</b> وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، و«ربُّه» هي <b>الفاعلُ المؤخَّرُ</b> — فاعلٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه، والهاءُ فيه ضميرٌ متصلٌ مبنيٌّ على الضمِّ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«أَطِعْ …»</span> — <b>أباكَ أم أبوكَ أم أبيكَ؟</b> وما الصوابُ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا الصوابُ <b>«أطعْ أباك»</b>؛ لأنَّ «أباك» من <b>الأسماءِ الخمسةِ</b>، وحين تُنصَبُ تكونُ علامةُ النصبِ فيها هي <b>الألفُ</b>. الإعرابُ: <b>أطعْ</b> فعلُ أمرٍ مبنيٌّ على السكونِ، والفاعلُ ضميرٌ مستترٌ تقديرُه «أنتَ»، <b>وأباك</b> هي مفعولٌ به منصوبٌ وعلامةُ نصبِه الألفُ لأنه من الأسماءِ الخمسةِ، والكافُ فيه ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>أقولُ: <span class="mark">«أدَّبَ المعلمُ …»</span> — <b>التلميذَ أم التلميذُ؟</b></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«أدَّبَ المعلمُ التلميذَ»</b>؛ لأنَّ «التلميذَ» هنا مفعولٌ به منصوبٌ: هو الذي وقعَ عليه التأديبُ، والمعلمُ هو الذي وقعَ منه التأديبُ فهو الفاعلُ، والذي وقعَ عليه هو المفعولُ به فهو «التلميذَ» — مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلنا: <span class="mark">«عاتبَنا الأستاذُ»</span> — ما نوعُ المفعولِ به هنا: هل هو ظاهرٌ أم مضمرٌ؟ وإن كان مضمرًا فهل هو متصلٌ أم منفصلٌ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا «الأستاذُ» هي <b>الفاعلُ</b> — هنا فاعلٌ مرفوعٌ وعلامةُ رفعِه الضمةُ — <b>والضميرُ «نا» هو المفعولُ به</b>: (نا) المفعولينَ — <b>ضميرٌ متصلٌ</b> مضمرٌ <b>متصلٌ</b> وليس منفصلًا — مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِنا: <span class="mark">«إياكَ أعني»</span> — ما نوعُ المفعولِ به هنا: هل هو اسمٌ ظاهرٌ أم ضميرٌ متصلٌ أم ضميرٌ منفصلٌ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«إياكَ»</b> هو المفعولُ به وهو <b>ضميرٌ منفصلٌ</b>. أما نقولُ: الضميرُ كلُّه — «إياكَ» — مبنيٌّ على الفتحِ في محلِّ نصبٍ مفعولٌ به؛ أو «إيا» وحدها هي الضميرُ مبنيٌّ على السكونِ في محلِّ نصبٍ مفعولٌ به، والكافُ بعدَه: إما أن أقولَ إنها <b>حرفٌ</b> للمخاطَبِ المفردِ المذكرِ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ لأنه حرفٌ، <b>أو</b> أنها ضميرٌ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه — وهذا الرأيُ الذي ذكرناه أيضًا <b>ولا نميلُ إليه</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿فَوَجَدَ فِيهَا رَجُلَيْنِ يَقْتَتِلَانِ﴾</span> [القصص: ١٥] — كيف نُعرِبُ كلمةَ «رجلين»؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا <b>«رجلينَ»</b> هي المفعولُ به هنا: «فوجدَ» — الفاعلُ ضميرٌ مستترٌ تقديرُه «هو»، و«رجلينَ» مفعولٌ به <b>منصوبٌ وعلامةُ نصبِه الياءُ</b> لأنه مثنَّى.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>نقولُ: <span class="mark">«اجتنبوا …»</span> — <b>السبعَ أم السبعُ أم السبعَ الموبقاتِ؟</b></div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا أقولُ <b>«اجتنبوا السبعَ الموبقاتِ»</b>: <b>«السبعَ»</b> هي مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، و<b>«الموبقاتِ»</b> هي طبعًا نعتٌ لها — <b>ومنصوبةٌ</b> — ولكن علامةُ نصبِها <b>الكسرةُ</b>؛ لأنها <b>جمعُ مؤنثٍ سالمٌ</b> — كما رأينا.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِ اللهِ تعالى: <span class="ayq">﴿اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ﴾</span> [الفاتحة: ٦] — الفعلُ «اهدِنا» من الأفعالِ التي تنصبُ مفعولَينِ لأنَّ فيه معنى <b>العطاءِ والمنحِ</b>؛ فأين المفعولانِ؟ وأعرِبِ الآيةَ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«اهدنا» هذا فعلٌ ينصبُ مفعولَينِ، فاعلُه ضميرٌ مستترٌ. <b>اهدِ</b>: فعلُ دعاءٍ — أو فعلُ أمرٍ غرضُه الدعاءُ — مبنيٌّ على <b>حذفِ حرفِ العلةِ</b> لأنه معتلُّ الآخرِ، <b>والفاعلُ ضميرٌ مستترٌ تقديرُه «أنتَ»</b> — يعودُ على اللهِ سبحانَه وتعالى: هو الذي سيهدي. <b>و«نا»</b>: ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ <b>مفعولٌ به أولُ</b>، <b>و«الصراطَ»</b> مفعولٌ به ثانٍ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، <b>و«المستقيمَ»</b> هي نعتٌ للصراطِ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>ونلاحظُ</b> هنا أنَّ المفعولَ به الأولَ أتى <b>ضميرًا متصلًا</b>، والصراطَ المفعولَ به الثاني أتى <b>اسمًا ظاهرًا</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِ اللهِ تعالى: <span class="ayq">﴿فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ﴾</span> [البقرة: ١٤٤] — أعرِبِ الآيةَ.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span><b>ولِّ</b>: فعلُ أمرٍ مبنيٌّ على حذفِ حرفِ العلةِ لأنه معتلُّ الآخرِ، <b>والفاعلُ</b> هنا ضميرٌ مستترٌ تقديرُه «أنتَ». <b>و«وجهكَ»</b>: هذا مفعولٌ به — «وجهَ» مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، والكافُ ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه — <b>وطبعًا «شطرَ»</b> هي ظرفُ مكانٍ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، <b>و«المسجدِ»</b> مضافٌ إليه مجرورٌ وعلامةُ جرِّه الكسرةُ الظاهرةُ، <b>و«الحرامِ»</b> هي نعتٌ للمسجدِ. <b>والذي يعنينا هنا هو المفعولُ به: «وجهكَ»</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾</span> [البقرة: ٣١] — أعرِبِ الآيةَ وبيِّن مفعولَي «علَّمَ».</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>أيضًا الفعلُ «علَّمَ» هنا فيه <b>معنى المنحِ أو العطاءِ</b>، فلذلك نصبَ مفعولَينِ. <b>علَّمَ</b>: فعلٌ ماضٍ مبنيٌّ على الفتحِ، <b>و«آدمَ»</b> مفعولٌ به أولُ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، <b>و«الأسماءَ»</b> مفعولٌ به ثانٍ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، <b>وطبعًا «كلَّها»</b> هي توكيدٌ معنويٌّ للأسماءِ منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، والهاءُ فيها ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ جرٍّ مضافٌ إليه. يعني هنا هذا الفعلُ نصبَ مفعولَينِ وهما هنا <b>اسمانِ ظاهرانِ</b> — وهو كمثلِ الفعلِ «أعطى» الذي ينصبُ مفعولَينِ: لو قلتُ مثلًا <span class="mark">«أعطيتُ محمدًا كتابًا»</span> و<span class="mark">«وكسوتُ الفقيرَ ثوبًا»</span>، فنجدُ أنَّ «محمدًا» و«كتابًا» و«الفقيرَ» و«ثوبًا» كلَّها مفاعيلُ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلتُ: <span class="mark">«حيَّيتُ الفائزينَ من الطلابِ»</span> — أين المفعولُ به هنا وما علامةُ إعرابِه وما نوعُه؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«الفائزينَ» هي المفعولُ به هنا في «حيَّيتُ الفائزينَ من الطلابِ»، وهي <b>اسمٌ ظاهرٌ منصوبٌ وعلامةُ نصبِه الياءُ</b> لأنه <b>جمعُ مذكرٍ سالمٌ</b> كما هو واضحٌ.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: تطبيقاتٌ وأسئلةٌ -->
+<aside class="tq-wrap" data-tq-anchor="s7">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">تطبيقاتٌ وأسئلةٌ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>في قولِنا «أَطِعْ …» — ما الصوابُ: أباكَ أم أبوكَ أم أبيكَ؟ وما علامةُ نصبِه؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">«أطعْ أباك»: مفعولٌ به منصوبٌ وعلامةُ نصبِه الألفُ لأنه من الأسماءِ الخمسةِ</span>
+            <span class="tq-why">هكذا أجابَ الدرسُ: «أباك» من الأسماءِ الخمسةِ، وحين تُنصَبُ تكونُ علامةُ النصبِ فيها الألفُ، وفاعلُ «أطعْ» ضميرٌ مستترٌ تقديرُه «أنتَ»، والكافُ في «أباك» ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ جرٍّ مضافٌ إليه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«أطعْ أبوكَ» لأنه الفاعلُ المرفوعُ بعد الأمرِ</span>
+            <span class="tq-why">«أطعْ» فعلُ أمرٍ فاعلُه ضميرٌ مستترٌ تقديرُه «أنتَ» كما قرر الدرسُ، فلا موضعَ للفاعليةِ بعده؛ وموقعُ «أبو» المفعوليةُ فيجبُ نصبُه بالألفِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«أطعْ أبيكَ» لأنه مضافٌ فيُجرُّ بالياءِ</span>
+            <span class="tq-why">الياءُ علامةُ جرٍّ في «أبو»، وموقعُه هاهنا نصبٌ على المفعوليةِ؛ فالصوابُ «أباك» منصوبًا بالألفِ لا «أبيكَ» مجرورًا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">«أطعْ أباكَ» منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه</span>
+            <span class="tq-why">أصابَ في اللفظِ وأخطأَ في العلامةِ؛ لأنَّ «أبو» من الأسماءِ الخمسةِ يُنصَبُ بالألفِ لا بالفتحةِ الظاهرةِ كما نصَّ عليه الدرسُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٨: شواهد قرآنية ==================== -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">٨</span><h2>شواهدُ قرآنيّةٌ: تقدُّمُ المفعولِ وتعدُّدُ المفاعيلِ</h2></div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ﴾</span> [هود: ١١٤] — أين المفعولُ به؟ وأعرِبِ الجملةَ كاملةً.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>نلاحظُ أنَّ الفعلَ عندنا هو <b>«يذهبنَ»</b>، وقبلَه «إنَّ» واسمُها: «الحسناتِ» منصوبةٌ بها. فإذا أردنا أن نُعرِبَ هذه الجملةَ كاملةً نقولُ: <b>إنَّ</b>: حرفُ توكيدٍ ناسخٌ ناصبٌ مبنيٌّ على الفتحِ لا محلَّ له من الإعرابِ، <b>و«الحسناتِ»</b> اسمُ «إنَّ» <b>منصوبٌ وعلامةُ نصبِه الكسرةُ</b> الظاهرةُ على آخرِه لأنه <b>جمعُ مؤنثٍ سالمٍ</b>. <b>«يذهبنَ»</b>: هذا فعلٌ مضارعٌ <b>مبنيٌّ على السكونِ في محلِّ رفعٍ</b> — وهو مبنيٌّ على السكونِ <b>لاتصالِه بنونِ النسوةِ</b>؛ وكما قلنا قبلَ ذلك: الفعلُ المضارعُ إذا كان متصلًا بنونِ النسوةِ فإنه يُبنى على السكونِ — <b>ونونُ النسوةِ نفسُها هي ضميرٌ</b>: ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ رفعٍ فاعلٌ، وهي <b>ضميرُ رفعٍ</b>. بقيتْ عندي كلمةُ <b>«السيئاتِ»</b> — إذن هي المفعولُ به للفعلِ «يذهبنَ»: وهي مفعولٌ به <b>منصوبٌ وعلامةُ نصبِه الكسرةُ</b> الظاهرةُ على آخرِه لأنه جمعُ مؤنثٍ سالمٍ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ﴾</span> [فاطر: ٢٨] — أين المفعولُ به وأين الفاعلُ؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا عندي <b>«يخشى»</b> هو الفعلُ — فعلٌ مضارعٌ مرفوعٌ وعلامةُ رفعِه الضمةُ المقدَّرةُ على الألفِ للتعذُّرِ — <b>و«اللهَ»</b> لفظُ الجلالةِ هي <b>المفعولُ به</b>: مفعولٌ به منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه، <b>والفاعلُ المؤخَّرُ هو «العلماءُ»</b> — يعني: إنما يخشى العلماءُ من عبادِه اللهَ؛ فالعلماءُ هي الفاعلُ لأنَّهم هم الذين يخشونَ اللهَ سبحانَه وتعالى: فاعلٌ مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. وهنا طبعًا <b>تقديمٌ وتأخيرٌ</b> بينَ المفعولِ به والفاعلِ: فالمفعولُ به (لفظُ الجلالةِ) مُقدَّمٌ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>لو قلتُ: <span class="mark">«اختارَ النبيُّ صلى اللهُ عليهِ وسلمَ أبا بكرٍ رضيَ اللهُ عنه ليُصلِّيَ بالناسِ»</span> — أين المفعولُ به؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>«أبا» — <b>«أبا بكرٍ»</b> — هي المفعولُ به ها هنا: مفعولٌ به <b>منصوبٌ وعلامةُ نصبِه الألفُ</b> لأنه من الأسماءِ الخمسةِ؛ طبعًا واضحٌ أنه من الأسماءِ الخمسةِ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿وَوَجَدَ مِنْ دُونِهِمُ امْرَأَتَيْنِ تَذُودَانِ﴾</span> [القصص: ٢٣] — أين المفعولُ به؟</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>طبعًا المفعولُ به هو كلمةُ <b>«امرأتينَ»</b>: مفعولٌ به للفعلِ «وجدَ» — «وجدَ» فعلٌ وفاعلُه ضميرٌ مستترٌ — و«امرأتينَ» مفعولٌ به <b>منصوبٌ وعلامةُ نصبِه الياءُ</b> لأنه مثنَّى.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿كَذَلِكَ يُرِيهِمُ اللَّهُ أَعْمَالَهُمْ حَسَرَاتٍ عَلَيْهِمْ﴾</span> [البقرة: ١٦٧] — الفعلُ «يري» من الأفعالِ التي تنصبُ <b>ثلاثةَ مفاعيلَ</b>؛ فبيِّنْها.</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>عندي هنا <b>ثلاثةُ مفاعيلَ</b> في الجملةِ: أولًا <b>«يريهم»</b>: هذا الضميرُ «هم» — ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ <b>مفعولٌ به أولُ</b>. طبعًا <b>«اللهُ»</b> لفظُ الجلالةِ هو الفاعلُ — هو الذي يري — مرفوعٌ وعلامةُ رفعِه الضمةُ الظاهرةُ على آخرِه. <b>«أعمالَهم»</b>: «أعمالَ» طبعًا <b>مفعولٌ به ثانٍ</b> منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه. <b>و«حسراتٍ»</b> هي المفعولُ به <b>الثالثُ</b>، وهي طبعًا مفعولٌ به منصوبٌ وعلامةُ نصبِه <b>الكسرةُ</b> لأنه <b>جمعُ مؤنثٍ سالمٍ</b>.</div>
+  </div>
+
+  <div class="qa">
+    <div class="q"><span class="q-badge">سؤالٌ</span>في قولِه تعالى: <span class="ayq">﴿إِذْ يُرِيكَهُمُ اللَّهُ فِي مَنَامِكَ قَلِيلًا وَلَوْ أَرَاكَهُمْ كَثِيرًا لَفَشِلْتُمْ وَلَتَنَازَعْتُمْ فِي الْأَمْرِ﴾</span> [الأنفال: ٤٣] — بيِّن مفاعيلَ «يري».</div>
+    <div class="a"><span class="q-badge">الجوابُ</span>الشاهدُ عندي في قولِه ﴿إذ يريكُمُ اللهُ في منامِك قليلًا﴾: هذا الفعلُ «يري» أيضًا نصبَ <b>ثلاثةَ مفاعيلَ</b>، وفاعلُه هنا هو لفظُ الجلالةِ «اللهُ». <b>«يريكُمُ»</b>: عندي هنا مفعولانِ — ضميرانِ متصلانِ بالفعلِ: الأولُ هو <b>الكافُ</b> والثاني هو الضميرُ <b>«هم»</b>: الكافُ ضميرٌ متصلٌ مبنيٌّ على الفتحِ في محلِّ نصبٍ <b>مفعولٌ به أولُ</b>، و«هم» ضميرٌ متصلٌ مبنيٌّ على السكونِ في محلِّ نصبٍ <b>مفعولٌ به ثانٍ</b>. أين المفعولُ به الثالثُ؟ <b>«قليلا»</b> هي المفعولُ به الثالثُ — منصوبٌ وعلامةُ نصبِه الفتحةُ الظاهرةُ على آخرِه.</div>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+<!-- ✦ تدريب مدمج: شواهدُ قرآنيّةٌ: تقدُّمُ المفعولِ وتعدُّدُ المفاعيلِ -->
+<aside class="tq-wrap" data-tq-anchor="s8">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">شواهدُ قرآنيّةٌ: تقدُّمُ المفعولِ وتعدُّدُ المفاعيلِ · ٢ أسئلة</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>بمَ جزمَ الدرسُ بأن «إبراهيمَ» في ﴿وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ﴾ مفعولٌ به مقدَّمٌ، وأن «ربَّه» فاعلٌ مؤخَّرٌ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">بالرجوعِ إلى المعنى: فالابتلاءُ وقعَ من الربِّ ووقعَ على إبراهيمَ؛ فمن وقعَ منه الحدثُ فهو الفاعلُ المرفوعُ، ومن وقعَ عليه فهو المفعولُ به المنصوبُ، ولو تقدَّمَ في اللفظِ أو تأخَّرَ</span>
+            <span class="tq-why">هذا مسلكُ الدرسِ: «إبراهيمَ» هو المبتلى والذي وقعَ عليه الابتلاءُ فهو المفعولُ به ولكنه قُدِّمَ على الفاعلِ، و«ربُّه» هو الذي ابتلى فهو الفاعلُ المؤخَّرُ، وقررَ في الخلاصةِ جوازَ تقدُّمِ المفعولِ به على الفاعلِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">بالتزامِ الترتيبِ اللفظيِّ: فما وليَ الفعلَ فهو الفاعلُ دائمًا</span>
+            <span class="tq-why">يكذِّبُه الشاهدُ نفسُه؛ فإن «إبراهيمَ» وليَّ الفعلَ مباشرةً وقد حكمَ الدرسُ بأنه مفعولٌ به مقدَّمٌ، فالعبرةُ بمن وقعَ عليه الحدثُ لا بمجردِ الترتيبِ اللفظيِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأن الأعلامَ مثل «إبراهيمَ» لا تكونُ فاعلًا في التركيبِ</span>
+            <span class="tq-why">لا أصلَ له في الدرسِ؛ ويردُّه مثالُه نفسُه «جاءَ محمدٌ»: «محمدٌ» علمٌ وقد جعلَه الدرسُ فاعلًا مرفوعًا، والتمييزُ إنما كان بالمعنى: من وقعَ منه الحدثُ ومن وقعَ عليه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأن الفاعلَ في القرآنِ لا يتقدَّمُ أبدًا فتعيَّنَ تأخيرُ «ربُّه»</span>
+            <span class="tq-why">ليست هذه علةَ الحكمِ عندَ الدرسِ؛ بل بيَّنَ أن تقديمَ المفعولِ به وتأخيرَ الفاعلِ جائزٌ في الكلامِ العربيِّ، كما في هذا الشاهدِ وفي ﴿إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ﴾.</span>
+          </button></div>
+      </div>
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">٢</span>نصبَ «علَّمَ» في ﴿وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا﴾ مفعولَينِ، ونصبَ «يري» في ﴿كَذَلِكَ يُرِيهِمُ اللَّهُ أَعْمَالَهُمْ حَسَرَاتٍ عَلَيْهِمْ﴾ ثلاثةَ مفاعيلَ — فبمَ يُفسَّرُ اختلافُ الأفعالِ في عددِ ما تنصبُه؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">بحسبِ معنى الفعلِ: فما كان فيه معنى العطاءِ والمنحِ نصبَ مفعولَينِ نحوَ «اهدِ» و«علَّمَ» و«أعطى» و«كسا»، و«يري» تعدَّى إلى ثلاثةِ مفاعيلَ، وما عدا ذلك من الأفعالِ المتعديةِ ينصبُ مفعولًا واحدًا نحوَ «ضربتُ زيدًا»</span>
+            <span class="tq-why">هذا جمعُ خلاصةِ الدرسِ: من الأفعالِ ما ينصبُ مفعولًا واحدًا، ومنها ما ينصبُ مفعولَينِ لمعنى العطاءِ والمنحِ مثل «اهدِ» و«علَّمَ» و«أعطى» و«كسا»، ومنها ما ينصبُ ثلاثةَ مفاعيلَ مثل «يري».</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كلُّ فعلٍ متعدٍّ ينصبُ مفعولَينِ اثنينِ لا زيادةَ عليهما ولا نقصَ</span>
+            <span class="tq-why">يردُّه تقريرُ الدرسِ؛ ففي «ضربتُ زيدًا» فعلٌ متعدٍّ لم ينصبْ إلا مفعولًا واحدًا، و«يري» نصبَ ثلاثةَ مفاعيلَ كما في شاهدَي البقرةِ والأنفالِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">العددُ يتحدَّدُ بتقدُّمِ المفعولِ به على الفاعلِ: فما تقدَّمَ مفعولُه كثرتْ مفاعيلُه</span>
+            <span class="tq-why">لا رابطةَ بين الأمرَينِ عندَ الدرسِ؛ فتقديمُ المفعولِ به في ﴿إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ﴾ لم يزدْ في عددِ المفاعيلِ شيئًا، وإنما الضابطُ معنى الفعلِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الأفعالُ لا تنصبُ إلا مفعولًا واحدًا، وما زادَ عليه في الآياتِ فهو المصدرُ المفعولُ المطلقُ</span>
+            <span class="tq-why">خلافُ نصِّ الدرسِ؛ فقد أعربَ «آدمَ» و«الأسماءَ» مفعولَينِ للفعلِ «علَّمَ»، و«هم» و«أعمالَهم» و«حسراتٍ» ثلاثةَ مفاعيلَ للفعلِ «يري»، وأما المصدرُ المفعولُ المطلقُ فهو موعودُ الدرسِ القادمِ لم يُشرَحْ بعدُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ==================== ٩: جدول التطبيقات ==================== -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">٩</span><h2>جدولُ التطبيقاتِ</h2></div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>التركيبُ</th><th>المفعولُ به</th><th>نوعُه وعلامتُه</th><th>ملاحظةٌ</th></tr></thead>
+      <tbody>
+        <tr><td>«ضربتُ زيدًا»</td><td>زيدًا</td><td>ظاهرٌ — منصوبٌ بالفتحةِ</td><td>مثالُ المتنِ</td></tr>
+        <tr><td>«زرتُ العالمَ الأديبَ»</td><td>العالمَ</td><td>ظاهرٌ — منصوبٌ بالفتحةِ</td><td>مثالُ الناظمِ</td></tr>
+        <tr><td>«ضربني / ضربنا»</td><td>الياءُ / (نا) المفعولينَ</td><td>مضمرٌ متصلٌ — في محلِّ نصبٍ</td><td>—</td></tr>
+        <tr><td>«ضربكَ / ضربكِ / ضربكما / ضربكم / ضربكنَّ»</td><td>الكافُ بحالاتِها</td><td>مضمرٌ متصلٌ — في محلِّ نصبٍ</td><td>يجوزُ التفصيلُ: الكافُ ضميرٌ و«ما» حرفُ تثنيةٍ والميمُ حرفُ جمعٍ</td></tr>
+        <tr><td>«إياكَ أعني»</td><td>إياكَ</td><td>مضمرٌ منفصلٌ — «إيا» في محلِّ نصبٍ والكافُ حرفٌ (أو ضميرٌ مضافٌ إليه)</td><td>الضميرُ متقدِّمٌ على الفعلِ</td></tr>
+        <tr><td>﴿إياكَ نعبدُ وإياكَ نستعينُ﴾</td><td>إياكَ</td><td>منفصلٌ — أصلُه «نعبدُك»</td><td>الفاتحةُ: ٥</td></tr>
+        <tr><td>﴿أمرَ ألّا تعبدوا إلا إياهُ﴾</td><td>إياه</td><td>منفصلٌ — والهاءُ حرفٌ دالٌّ على الغائبِ مبنيٌّ على الضمِّ</td><td>يوسفُ: ٤٠</td></tr>
+        <tr><td>﴿وإذِ ابتلى إبراهيمَ ربُّه بكلماتٍ﴾</td><td>إبراهيمَ</td><td>ظاهرٌ مُقدَّمٌ — منصوبٌ بالفتحةِ</td><td>الفاعلُ «ربُّه» مؤخَّرٌ</td></tr>
+        <tr><td>«أطعْ أباك»</td><td>أباك</td><td>ظاهرٌ — منصوبٌ بالألفِ (من الأسماءِ الخمسةِ)</td><td>لا يصحُّ «أبوكَ» ولا «أبيكَ»</td></tr>
+        <tr><td>«عاتبَنا الأستاذُ»</td><td>(نا)</td><td>مضمرٌ متصلٌ</td><td>الأستاذُ فاعلٌ</td></tr>
+        <tr><td>﴿فوجدَ فيها رجلينِ يقتتلانِ﴾</td><td>رجلينَ</td><td>ظاهرٌ — منصوبٌ بالياءِ (مثنًّى)</td><td>القصصُ: ١٥</td></tr>
+        <tr><td>«اجتنبوا السبعَ الموبقاتِ»</td><td>السبعَ</td><td>ظاهرٌ — منصوبٌ بالفتحةِ</td><td>«الموبقاتِ» نعتٌ منصوبٌ بالكسرةِ (جمعُ مؤنثٍ سالمٍ)</td></tr>
+        <tr><td>﴿اهدِنا الصراطَ المستقيمَ﴾</td><td>«نا» أولًا والصراطَ ثانيًا</td><td>مفعولانِ: الأولُ متصلٌ والثاني ظاهرٌ</td><td>في «اهدِ» معنى العطاءِ والمنحِ</td></tr>
+        <tr><td>﴿فولِّ وجهكَ شطرَ المسجدِ الحرامِ﴾</td><td>وجهكَ</td><td>ظاهرٌ — منصوبٌ بالفتحةِ</td><td>«شطرَ» ظرفُ مكانٍ</td></tr>
+        <tr><td>﴿وعلَّمَ آدمَ الأسماءَ كلَّها﴾</td><td>آدمَ أولًا والأسماءَ ثانيًا</td><td>مفعولانِ ظاهرانِ — و«كلَّها» توكيدٌ</td><td>في «علَّمَ» معنى المنحِ والعطاءِ</td></tr>
+        <tr><td>«أعطيتُ محمدًا كتابًا» و«كسوتُ الفقيرَ ثوبًا»</td><td>محمدًا وكتابًا / الفقيرَ وثوبًا</td><td>مفعولانِ ظاهرانِ</td><td>«أعطى» و«كسا» ينصبانِ مفعولَينِ</td></tr>
+        <tr><td>«حيَّيتُ الفائزينَ»</td><td>الفائزينَ</td><td>ظاهرٌ — منصوبٌ بالياءِ (جمعُ مذكرٍ سالمٍ)</td><td>—</td></tr>
+        <tr><td>﴿إنَّ الحسناتِ يذهبنَ السيئاتِ﴾</td><td>السيئاتِ</td><td>ظاهرٌ — منصوبٌ بالكسرةِ (جمعُ مؤنثٍ سالمٍ)</td><td>«يذهبنَ» مبنيٌّ على السكونِ في محلِّ رفعٍ لاتصالِه بنونِ النسوةِ، و«الحسناتِ» اسمُ إنَّ منصوبٌ بالكسرةِ</td></tr>
+        <tr><td>﴿إنما يخشى اللهَ من عبادِه العلماءُ﴾</td><td>اللهَ</td><td>ظاهرٌ مُقدَّمٌ — منصوبٌ بالفتحةِ</td><td>الفاعلُ «العلماءُ» مؤخَّرٌ</td></tr>
+        <tr><td>«اختارَ النبيُّ … أبا بكرٍ»</td><td>أبا</td><td>ظاهرٌ — منصوبٌ بالألفِ (من الأسماءِ الخمسةِ)</td><td>—</td></tr>
+        <tr><td>﴿ووجدَ من دونِهم امرأتينِ تذودانِ﴾</td><td>امرأتينَ</td><td>ظاهرٌ — منصوبٌ بالياءِ (مثنًّى)</td><td>القصصُ: ٢٣</td></tr>
+        <tr><td>﴿كذلك يريهم اللهُ أعمالَهم حسراتٍ﴾</td><td>هم + أعمالَهم + حسراتٍ</td><td>ثلاثةُ مفاعيلَ: متصلٌ، وظاهرانِ (حسراتٌ بالكسرةِ)</td><td>البقرةُ: ١٦٧</td></tr>
+        <tr><td>﴿إذ يريكُمُ اللهُ في منامِك قليلًا﴾</td><td>الكافُ + هم + قليلًا</td><td>ثلاثةُ مفاعيلَ: ضميرانِ متصلانِ وظاهرٌ</td><td>الأنفالُ: ٤٣</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<!-- ==================== ١٠: الخلاصة ==================== -->
+<section id="s10">
+  <div class="sec-head"><span class="sec-num">١٠</span><h2>خلاصةُ الدرس</h2></div>
+
+  <ul class="summary-points">
+    <li><b>المفعولُ به هو الاسمُ المنصوبُ الذي يقعُ به الفعلُ</b> — أي الذي وقعَ عليه فعلُ الفاعلِ — والفاعلُ وقعَ منه الحدثُ فهو مرفوعٌ، والمفعولُ به وقعَ عليه الحدثُ فهو منصوبٌ.</li>
+    <li><b>الفعلُ يدلُّ على حدثٍ وزمنٍ</b>؛ والحدثُ قد يكتفي بمحدِثِه (الفعلُ اللازمُ: «جاءَ محمدٌ»)، وقد يجاوزُه إلى من يقعُ عليه (الفعلُ المتعدي: «ضربَ محمدٌ عليًّا»).</li>
+    <li>المفعولُ به <b>قسمانِ: ظاهرٌ ومضمَرٌ</b>؛ والظاهرُ ما تقدَّم ذكرُه («ضربتُ زيدًا»، «زرتُ العالمَ الأديبَ»، «ركبتُ الفرسَ»).</li>
+    <li><b>المضمَرُ المتصلُ اثنا عشرَ</b>: ضربني، وضربنا، وضربكَ، وضربكِ، وضربكما، وضربكم، وضربكنَّ، وضربه، وضربها، وضربهما، وضربهم، وضربهنَّ؛ ويجوزُ في إعرابِها <b>الإجمالُ</b> (الضميرُ كلُّه ضميرٌ متصلٌ في محلِّ نصبٍ) و<b>التفصيلُ</b> (الكافُ وحدَها ضميرٌ، و«ما» حرفُ تثنيةٍ والميمُ حرفُ جمعٍ) — وهما سيّانِ.</li>
+    <li><b>المضمَرُ المنفصلُ اثنا عشرَ</b>: إياي، وإيانا، وإياكَ، وإياكِ، وإياكما، وإياكم، وإياكنَّ، وإياه، وإياها، وإياهما، وإياهم، وإياهنَّ — وصيغةُ «إيا» واحدةٌ يتنوعُ معناها بالحرفِ اللاحقِ بها؛ وفي إعرابِها وجهانِ: كلُّها ضميرٌ منفصلٌ، أو «إيا» هو الضميرُ والكافُ/الهاءُ حرفٌ مميِّزٌ لمعناه (وهذا أنسبُ) أو ضميرٌ مضافٌ إليه.</li>
+    <li><b>يجوزُ تقدُّمُ المفعولِ به على الفاعلِ</b> (﴿وإذِ ابتلى إبراهيمَ ربُّه بكلماتٍ﴾، ﴿إنما يخشى اللهَ من عبادِه العلماءُ) — كما يُنصَبُ بالعلاماتِ الفرعيّةِ: الألفُ للأسماءِ الخمسةِ، والياءُ للمثنَّى وجمعِ المذكرِ السالمِ، والكسرةُ لجمعِ المؤنثِ السالمِ.</li>
+    <li>من الأفعالِ ما ينصبُ <b>مفعولًا واحدًا</b>، ومنها ما ينصبُ <b>مفعولَينِ</b> لمعنى العطاءِ والمنحِ («اهدِ» و«علَّمَ» و«أعطى» و«كسا»)، ومنها ما ينصبُ <b>ثلاثةَ مفاعيلَ</b> («يري»: ﴿يريهم اللهُ أعمالَهم حسراتٍ﴾ و﴿يريكُمُ اللهُ في منامِك قليلًا﴾).</li>
+  </ul>
+
+  <div class="box note"><span class="tag">تمَّ الدرسُ</span><p style="margin:0">هذا هو الكلامُ بالتفصيلِ على <b>المفعولِ به</b> — وهي وظيفةٌ شائعةٌ سائرةٌ في الاستعمالِ العربيِّ وفي التراكيبِ العربيّةِ، وهو كما قلنا <b>ما وقعَ عليه فعلُ الفاعلِ</b>، ويكونُ منصوبًا من حيثُ الشكلُ — الإعرابُ — وهو <b>الوظيفةُ الأولى من الوظائفِ التي تمثلُ المنصوباتِ</b>. وبهذا نكونُ قد أنهينا الحديثَ عنه بالتفصيلِ، وإن شاءَ اللهُ تعالى في الدرسِ القادمِ نتكلمُ على <b>المصدرِ أو ما نسميه المفعولَ المطلقَ</b>، فإلى لقاءٍ، والسلامُ عليكم ورحمةُ اللهِ.</p></div>
+
+  <a class="back-top no-print" href="#toc">↩ عودة إلى الفهرس</a>
+</section>
+
+<footer style="text-align:center;color:var(--muted);font-size:15px;margin-top:50px;border-top:1px solid var(--line);padding-top:18px">
+  صِيغَ هذا الملفُ كتابيًّا من التفريغِ الصوتيِّ للدرسِ ٢٤ من سلسلةِ «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بإلقاءِ فضيلةِ الشيخِ الدكتورِ بشير الدماطي حفظه الله —
+  <a href="https://www.youtube.com/watch?v=0eN93B_nRG4" target="_blank" rel="noopener" style="color:var(--green-700)">رابطُ الدرسِ الأصليِّ</a>
+</footer>
+
+</main>
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+
+</body>
+</html>
