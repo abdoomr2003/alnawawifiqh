@@ -71,6 +71,17 @@
     margin-top:40px;background:rgba(176,141,62,.06);border:1px dashed rgba(176,141,62,.45);
     border-radius:12px;padding:16px 20px;text-align:center;
   }
+  .note a{color:var(--c-primary);font-weight:600}
+
+/* ✦ إضافات مولّد الموقع: شارة الاكتمال · آخر الأخبار · صندوق الإعلان */
+.badge-done{display:inline-block;vertical-align:middle;margin-inline-start:10px;font-family:var(--f-head,"Sakkal Majalla","Segoe UI",sans-serif);font-size:.74rem;font-weight:600;line-height:1.6;color:var(--c-primary,#1b5e4b);background:rgba(27,94,75,.08);border:1px solid rgba(27,94,75,.28);border-radius:999px;padding:2px 12px}
+header .badge-done{color:#fdfaf2;background:rgba(253,250,242,.14);border-color:rgba(253,250,242,.4)}
+.news{margin:4px 0 20px;padding:12px 18px;background:var(--c-card,#fff);border:1px solid var(--c-line,rgba(44,42,38,.09));border-inline-start:3px solid var(--c-gold,#b08d3e);border-radius:12px}
+.news h2{margin:0 0 6px;font-family:var(--f-head,"Sakkal Majalla","Segoe UI",sans-serif);font-size:.95rem;color:var(--c-primary-dark,#123f33)}
+.news ul{margin:0;padding-inline-start:18px}
+.news li{margin:3px 0;line-height:1.8}
+.announce{box-sizing:border-box;width:min(100% - 40px,780px);margin:0 auto 18px;padding:14px 18px;background:rgba(27,94,75,.05);border:1px solid rgba(27,94,75,.22);border-radius:12px;line-height:1.9}
+.announce b{color:var(--c-primary-dark,#123f33)}
 </style>
 </head>
 <body>
@@ -81,7 +92,6 @@
   <div class="divider"></div>
   <p>سلسلة «تذكرة السامع والمتكلم في أدب العالم والمتعلم» — بشرح فضيلة الشيخ حسام لطفي، من قناة تميّز</p>
 </header>
-
 <main>
 
   <div class="section-title">الأسبوع الأول — باب المتعلم</div>
@@ -96,13 +106,17 @@
     <a class="lesson" href="tadhkirat/04.html"><span class="num">٠٤</span><span class="t">الفصل الثاني — من النوع الأول إلى الرابع</span></a>
   </div>
 
+  <div class="section-title">الأسبوع الثالث</div>
+  <div class="lessons">
+    <a class="lesson" href="tadhkirat/05.html"><span class="num">٠٥</span><span class="t">الصبر على جفوة الشيخ وشكره والاستئذان عليه</span></a>
+    <a class="lesson" href="tadhkirat/06.html"><span class="num">٠٦</span><span class="t">الفصل الثاني — النوع الثامن والتاسع: جلسة الأدب وحسن الخطاب</span></a>
+  </div>
+
   <div class="note">
     سلسلةٌ مستمرةٌ بإذنِ اللهِ — تُضافُ الدروسُ الجديدةُ أسبوعيًّا كلَّما صدرتْ
   </div>
 
 </main>
-
-
 <!-- ✦ الجولة التعليمية (Tutor) -->
 <style>
 .tour-fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:9990;width:40px;height:40px;border-radius:50%;
@@ -256,6 +270,9 @@ document.addEventListener("keydown",function(e){
 });
 })();
 </script>
+
+</body>
+</html>
 
 </body>
 </html>

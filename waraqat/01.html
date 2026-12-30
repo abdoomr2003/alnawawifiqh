@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-tq-injected="1">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VXZWW4WBE2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VXZWW4WBE2');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المقدمة — شرح الورقات (١) | فضيلة الشيخ الدكتور لبيب نجيب</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+:root{
+  --font-display:'Amiri',serif;
+  --font-body:'Noto Naskh Arabic',serif;
+  --font-ui:'Noto Kufi Arabic',sans-serif;
+
+  --green-950:#07281e;
+  --green-900:#0a3527;
+  --green-800:#0d4433;
+  --green-700:#14523d;
+  --green-600:#1a6b4f;
+  --green-100:#e7f0eb;
+  --gold-600:#b28e1f;
+  --gold-500:#c9a227;
+  --gold-400:#d9b64a;
+  --gold-300:#e8d189;
+  --gold-100:#f7efd8;
+  --cream:#faf6ee;
+  --paper:#fffdf8;
+  --ink:#26302c;
+  --muted:#5c6b64;
+  --line:#e6ddc8;
+  --danger-bg:#fdf1ef;
+  --danger-border:#d9a19a;
+  --danger-ink:#7c3a30;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-body);
+  background:var(--cream);
+  color:var(--ink);
+  font-size:17.5px;
+  line-height:2.05;
+  -webkit-print-color-adjust:exact;
+  print-color-adjust:exact;
+}
+::selection{background:var(--gold-300);color:var(--green-950)}
+
+/* ============ COVER ============ */
+.cover{
+  min-height:100vh;
+  display:flex;align-items:center;justify-content:center;
+  padding:56px 18px;
+  background:
+    radial-gradient(1100px 560px at 50% -8%, rgba(201,162,39,.18), transparent 62%),
+    radial-gradient(900px 520px at 50% 112%, rgba(201,162,39,.13), transparent 62%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.016) 0 2px, transparent 2px 16px),
+    linear-gradient(160deg,#0d4433 0%, #0a3527 48%, #07281e 100%);
+  color:#f4e9c9;
+}
+.cover-frame{
+  width:min(780px,100%);
+  border:1.5px solid rgba(217,182,74,.8);
+  outline:1px solid rgba(217,182,74,.38);
+  outline-offset:9px;
+  padding:8px;
+  border-radius:4px;
+}
+.cover-inner{
+  border:1px solid rgba(217,182,74,.45);
+  padding:56px 40px 44px;
+  text-align:center;
+  border-radius:3px;
+  background:radial-gradient(600px 300px at 50% 0%, rgba(201,162,39,.07), transparent 70%);
+}
+.cover-badge{
+  display:inline-block;
+  font-family:var(--font-ui);
+  font-size:.85rem;letter-spacing:.35em;
+  border:1px solid var(--gold-400);
+  color:var(--gold-300);
+  padding:7px 26px;
+  border-radius:999px;
+  margin-bottom:34px;
+}
+.cover-title{
+  font-family:var(--font-display);
+  font-size:clamp(3.4rem,10vw,5.4rem);
+  font-weight:700;
+  color:#f6ecc9;
+  line-height:1.25;
+  text-shadow:0 2px 26px rgba(201,162,39,.28);
+}
+.cover-subtitle{
+  font-family:var(--font-display);
+  font-size:clamp(1.05rem,2.6vw,1.35rem);
+  color:#cfe0d5;
+  margin-top:14px;
+  line-height:1.9;
+}
+.cover-ornament{margin:30px auto 26px;display:block}
+.cover-speaker{
+  font-family:var(--font-ui);
+  font-size:1.2rem;font-weight:600;
+  color:var(--gold-300);
+  margin-bottom:6px;
+}
+.cover-speaker-role{font-size:.9rem;color:#9db8aa;margin-bottom:30px}
+.cover-link{
+  display:inline-block;
+  font-family:var(--font-ui);
+  font-size:.92rem;
+  color:#0a3527;
+  background:linear-gradient(180deg,var(--gold-400),var(--gold-500));
+  text-decoration:none;
+  padding:11px 30px;
+  border-radius:999px;
+  box-shadow:0 6px 22px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.35);
+  transition:transform .15s ease;
+}
+.cover-link:hover{transform:translateY(-2px)}
+.cover-note{
+  margin-top:34px;
+  font-size:.8rem;color:#8aa698;
+  border-top:1px dashed rgba(217,182,74,.35);
+  padding-top:18px;
+}
+
+/* ============ PAGE / LAYOUT ============ */
+.page{
+  max-width:900px;
+  margin:0 auto;
+  padding:58px 26px 40px;
+  background:var(--paper);
+  box-shadow:0 0 40px rgba(20,40,30,.08);
+}
+section.chapter{margin-bottom:64px;scroll-margin-top:20px}
+h2.chapter-title{
+  font-family:var(--font-display);
+  font-size:2.05rem;
+  color:var(--green-800);
+  line-height:1.6;
+  margin-bottom:6px;
+}
+.chapter-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.chapter-num{
+  flex:none;
+  width:52px;height:52px;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(160deg,var(--green-700),var(--green-900));
+  color:var(--gold-300);
+  font-family:var(--font-display);
+  font-size:1.5rem;font-weight:700;
+  border-radius:14px;
+  box-shadow:0 4px 12px rgba(10,53,39,.25);
+}
+.chapter-rule{
+  height:3px;border:0;
+  background:linear-gradient(to left,var(--gold-500) 0%,var(--gold-300) 30%,transparent 95%);
+  margin:10px 0 26px;
+  border-radius:2px;
+}
+[dir="ltr"] .chapter-rule{background:linear-gradient(to right,var(--gold-500) 0%,var(--gold-300) 30%,transparent 95%)}
+h3{
+  font-family:var(--font-display);
+  font-size:1.5rem;
+  color:var(--green-700);
+  margin:38px 0 14px;
+  padding-inline-start:14px;
+  border-inline-start:4px solid var(--gold-500);
+  line-height:1.7;
+}
+h4{
+  font-family:var(--font-ui);
+  font-size:1.05rem;
+  color:var(--green-800);
+  margin:26px 0 10px;
+}
+p{margin-bottom:16px;text-align:justify}
+p b, p strong{color:var(--green-800)}
+ul,ol{margin:0 0 18px;padding-inline-start:30px}
+li{margin-bottom:4px}
+.tiny-label{
+  font-family:var(--font-ui);
+  font-size:.78rem;
+  letter-spacing:.12em;
+  color:var(--gold-600);
+}
+
+/* ============ BOXES ============ */
+.ayah{
+  background:linear-gradient(180deg,#fbf7ec,#f6efdb);
+  border:1px solid #eadfc0;
+  border-inline-start:5px solid var(--gold-500);
+  border-radius:12px;
+  padding:20px 26px;
+  margin:24px 0;
+  font-family:var(--font-display);
+  font-size:1.4rem;
+  line-height:2.25;
+  text-align:center;
+  color:#4a3d1d;
+}
+.ayah .aya-ref{
+  display:block;
+  font-family:var(--font-ui);
+  font-size:.8rem;
+  color:var(--gold-600);
+  margin-top:10px;
+}
+.hadith{
+  background:var(--green-100);
+  border:1px solid #cfe0d5;
+  border-inline-start:5px solid var(--green-600);
+  border-radius:12px;
+  padding:18px 24px;
+  margin:24px 0;
+  font-family:var(--font-display);
+  font-size:1.3rem;
+  line-height:2.15;
+  color:#123528;
+}
+.hadith .src{
+  display:inline-block;
+  font-family:var(--font-ui);
+  font-size:.75rem;
+  background:#fff;
+  border:1px solid #bfd6c9;
+  color:var(--green-700);
+  border-radius:999px;
+  padding:3px 14px;
+  margin-top:10px;
+}
+/* متن الكتاب — صندوق نص المصنِّف */
+.matn{
+  background:linear-gradient(180deg,#fbf7ec,#f6efdb);
+  border:1px solid #eadfc0;
+  border-inline-start:5px solid var(--gold-500);
+  border-radius:12px;
+  padding:20px 26px;
+  margin:26px 0;
+  font-family:var(--font-display);
+  font-size:1.32rem;
+  line-height:2.25;
+  color:#4a3d1d;
+}
+.matn .matn-src{
+  display:inline-block;
+  font-family:var(--font-ui);
+  font-size:.75rem;
+  background:#fff;
+  border:1px solid #eadfc0;
+  color:var(--gold-600);
+  border-radius:999px;
+  padding:3px 14px;
+  margin-top:12px;
+}
+.quote{
+  background:#fff;
+  border:1px dashed var(--gold-500);
+  border-radius:12px;
+  padding:18px 26px;
+  margin:24px 0;
+  font-family:var(--font-display);
+  font-size:1.28rem;
+  line-height:2.1;
+  color:#544a25;
+  position:relative;
+  text-align:center;
+}
+.quote .by{
+  display:block;
+  font-family:var(--font-ui);
+  font-size:.82rem;
+  color:var(--muted);
+  margin-top:8px;
+}
+.quote::before{
+  content:"❝";
+  position:absolute;
+  top:-4px;inset-inline-start:14px;
+  color:var(--gold-400);
+  font-size:1.6rem;
+  font-family:var(--font-display);
+}
+.story{
+  background:#fffdf6;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px 26px 8px;
+  margin:26px 0;
+  box-shadow:0 1px 4px rgba(60,50,20,.05);
+}
+.story-label,.example-label{
+  display:inline-block;
+  font-family:var(--font-ui);
+  font-size:.76rem;font-weight:600;
+  letter-spacing:.08em;
+  border-radius:999px;
+  padding:5px 18px;
+  margin-bottom:12px;
+}
+.story-label{background:linear-gradient(180deg,var(--green-700),var(--green-800));color:var(--gold-300)}
+.example{
+  background:#f2f8f4;
+  border:1.5px dashed #9fc3ae;
+  border-radius:14px;
+  padding:20px 24px 4px;
+  margin:26px 0;
+}
+.example-label{background:#fff;border:1px solid #9fc3ae;color:var(--green-700)}
+.warn{
+  background:var(--danger-bg);
+  border:1px solid var(--danger-border);
+  border-inline-start:5px solid var(--danger-border);
+  border-radius:12px;
+  padding:18px 24px 6px;
+  margin:26px 0;
+  color:var(--danger-ink);
+}
+.warn .tiny-label{color:var(--danger-ink)}
+.dua{
+  background:linear-gradient(165deg,#0d4433,#0a3527);
+  color:#e9e2c8;
+  border-radius:16px;
+  padding:26px 30px;
+  margin:28px 0;
+  font-family:var(--font-display);
+  font-size:1.3rem;
+  line-height:2.2;
+  text-align:center;
+  border:1px solid rgba(217,182,74,.5);
+}
+.dua .tiny-label{color:var(--gold-300)}
+.dua p{margin:14px 0 0;text-align:center}
+.note-trans{
+  font-size:.85rem;color:var(--muted);
+  background:var(--gold-100);
+  border-radius:8px;
+  padding:2px 12px;
+  display:inline-block;
+}
+
+/* ============ FIGURES ============ */
+.fig{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:24px 20px 16px;
+  margin:30px 0;
+  box-shadow:0 2px 8px rgba(60,50,20,.05);
+  overflow-x:auto;
+}
+.fig figcaption{
+  text-align:center;
+  font-family:var(--font-ui);
+  font-size:.82rem;
+  color:var(--muted);
+  margin-top:14px;
+  padding-top:12px;
+  border-top:1px dashed var(--line);
+}
+.fig figcaption b{color:var(--green-700)}
+.fig svg{width:100%;height:auto;display:block}
+.fig svg text{font-family:var(--font-body)}
+.fig svg .t-display{font-family:var(--font-display);font-weight:700}
+.fig svg .t-ui{font-family:var(--font-ui)}
+.fig-cap-chip{
+  display:block;
+  text-align:center;
+  font-family:var(--font-ui);
+  font-size:.78rem;letter-spacing:.15em;
+  color:var(--gold-600);
+  margin-bottom:14px;
+}
+
+/* ============ FLOWS / CARDS ============ */
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;margin:20px 0}
+.flow .step{
+  flex:1 1 150px;
+  min-width:150px;
+  background:#fffdf6;
+  border:1px solid var(--gold-300);
+  border-top:3px solid var(--gold-500);
+  border-radius:10px;
+  padding:14px 14px 10px;
+  font-size:.92rem;line-height:1.9;
+}
+.flow .step b{
+  display:block;
+  font-family:var(--font-ui);
+  font-size:.8rem;
+  color:var(--green-700);
+  margin-bottom:4px;
+}
+.flow .sep{
+  flex:none;align-self:center;
+  width:0;height:0;margin:0 10px;
+  border-top:9px solid transparent;
+  border-bottom:9px solid transparent;
+  border-inline-start:13px solid var(--gold-500);
+}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:24px 0}
+.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:20px 18px 14px;
+  position:relative;
+  overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.card::before{
+  content:"";
+  position:absolute;inset:0 0 auto 0;height:4px;
+  background:linear-gradient(to left,var(--gold-500),var(--gold-300));
+}
+[dir="ltr"] .card::before{background:linear-gradient(to right,var(--gold-500),var(--gold-300))}
+.card.green::before{background:linear-gradient(to left,var(--green-600),var(--green-100))}
+[dir="ltr"] .card.green::before{background:linear-gradient(to right,var(--green-600),var(--green-100))}
+.card-title{
+  font-family:var(--font-display);
+  font-size:1.22rem;
+  color:var(--green-800);
+  margin-bottom:8px;
+}
+.card p{font-size:.9rem;line-height:1.95;margin-bottom:8px;color:#3d4a44}
+.card .witness{
+  font-family:var(--font-display);
+  font-size:.98rem;
+  color:var(--gold-600);
+  border-top:1px dashed var(--line);
+  padding-top:8px;
+  margin-top:auto;
+}
+.equation{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:26px 0}
+.equation .eq-box{
+  background:#fff;
+  border:1.5px solid var(--green-600);
+  border-radius:12px;
+  padding:14px 20px;
+  font-family:var(--font-ui);
+  font-size:.95rem;
+  text-align:center;
+  color:var(--green-800);
+  min-width:150px;
+  line-height:1.8;
+}
+.equation .eq-box small{display:block;font-size:.72rem;color:var(--muted)}
+.equation .eq-box.gold{border-color:var(--gold-500);color:#6b5716}
+.equation .op{font-family:var(--font-display);font-size:1.9rem;color:var(--gold-600);font-weight:700}
+.equation .eq-arrow{flex:none;width:34px;height:2px;background:var(--gold-600);position:relative}
+.equation .eq-arrow::after{
+  content:"";position:absolute;
+  top:-5px;inset-inline-end:-1px;
+  border-top:6px solid transparent;
+  border-bottom:6px solid transparent;
+  border-inline-start:9px solid var(--gold-600);
+}
+.equation .eq-result{
+  background:linear-gradient(160deg,var(--green-700),var(--green-900));
+  color:#f2ead0;
+  border:1.5px solid var(--green-900);
+  border-radius:12px;
+  padding:14px 22px;
+  font-family:var(--font-ui);
+  text-align:center;line-height:1.8;
+  min-width:190px;
+}
+.equation .eq-result small{display:block;color:var(--gold-300);font-size:.72rem}
+.mini-flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;background:var(--green-100);border-radius:12px;padding:14px;margin:18px 0}
+.mini-flow .chip{
+  flex:1 1 180px;
+  background:#fff;
+  border:1px solid #cfe0d5;
+  border-radius:10px;
+  padding:10px 14px;
+  font-size:.88rem;line-height:1.9;
+}
+.mini-flow .chip b{display:block;font-family:var(--font-ui);font-size:.78rem;color:var(--green-700)}
+.mini-flow .chip .tag{
+  display:inline-block;
+  font-size:.72rem;
+  background:var(--gold-100);
+  border:1px solid var(--gold-300);
+  border-radius:999px;
+  padding:1px 10px;
+  color:#6b5716;
+  margin-top:4px;
+}
+
+/* ============ TOC ============ */
+.toc-page{
+  max-width:900px;margin:0 auto;
+  padding:64px 26px 40px;
+  background:var(--paper);
+  box-shadow:0 0 40px rgba(20,40,30,.08);
+}
+.toc-title{font-family:var(--font-display);text-align:center;font-size:2.3rem;color:var(--green-800);margin-bottom:6px}
+.toc-sub{text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:34px}
+.toc{background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:28px 32px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{display:flex;align-items:baseline;gap:12px;padding:9px 0}
+.toc .t-num{flex:none;font-family:var(--font-display);font-weight:700;color:var(--gold-600);min-width:30px;text-align:center}
+.toc a{color:var(--green-800);text-decoration:none;font-weight:600;font-size:1.02rem}
+.toc a:hover{color:var(--gold-600);text-decoration:underline}
+.toc .dots{flex:1;border-bottom:2px dotted #cfc4a3;margin:0 6px;transform:translateY(-6px)}
+.toc .sub{padding-inline-start:44px;font-size:.92rem}
+.toc .sub a{font-weight:500;color:var(--green-700)}
+.editor-note{
+  margin-top:28px;
+  background:var(--gold-100);
+  border:1px solid var(--gold-300);
+  border-radius:12px;
+  padding:16px 22px;
+  font-size:.9rem;
+  line-height:2;
+  color:#5d5130;
+}
+
+/* ============ FOOTER ============ */
+.book-footer{
+  background:linear-gradient(160deg,var(--green-900),var(--green-950));
+  color:#c9d8ce;
+  text-align:center;
+  padding:44px 20px 36px;
+  font-size:.9rem;
+  line-height:2.1;
+  border-top:4px solid var(--gold-500);
+}
+.book-footer .fin{font-family:var(--font-display);font-size:1.6rem;color:var(--gold-300);margin-bottom:10px}
+.book-footer a{color:var(--gold-300)}
+
+/* ============ SMALL SCREENS ============ */
+@media screen and (max-width:700px){
+  .fig svg{min-width:600px}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .page,.toc-page{padding:36px 16px 28px}
+  .ayah{font-size:1.2rem}
+  .hadith{font-size:1.12rem}
+  .matn{font-size:1.16rem}
+  .cover-inner{padding:40px 20px 32px}
+}
+
+/* ============ PRINT ============ */
+@media print{
+  @page{size:A4;margin:15mm 13mm}
+  body{background:#fff;font-size:13px}
+  .cover{min-height:96vh;page-break-after:always;box-shadow:none}
+  .toc-page{page-break-after:always;box-shadow:none;padding-top:30px}
+  .page{box-shadow:none;padding-top:26px}
+  .fig,.story,.ayah,.hadith,.matn,.quote,.example,.warn,.dua,.card,.flow .step,.mini-flow,.equation{page-break-inside:avoid}
+  h2.chapter-title,h3{page-break-after:avoid}
+  a{color:inherit}
+  .cover-link{box-shadow:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+    </marker>
+  </defs>
+</svg>
+
+<!-- ════════════════════════════ COVER ════════════════════════════ -->
+<section class="cover" id="cover">
+  <div class="cover-frame">
+    <div class="cover-inner">
+      <div class="cover-badge">الدرسُ الأوَّلُ ٠١ — مُقَدِّمَةُ شَرْحِ الوَرَقَاتِ</div>
+      <h1 class="cover-title">المُقَدِّمَةُ</h1>
+      <p class="cover-subtitle">التَّعْرِيفُ بِالْمُصَنِّفِ إِمَامِ الْحَرَمَيْنِ الْجُوَيْنِيِّ، وَمَبَادِئُ عِلْمِ أُصُولِ الْفِقْهِ، وَعَلَاقَتُهُ بِعِلْمِ الْقَوَاعِدِ الْفِقْهِيَّةِ،<br>ثُمَّ شَرْحُ فَاتِحَةِ الْمَتْنِ: الْبَسْمَلَةُ وَأَحْكَامُهَا، وَالْحَمْدُ وَالصَّلَاةُ، وَ«وَبَعْدُ» وَ«فَهَذِهِ وَرَقَاتٌ»</p>
+      <svg class="cover-ornament" width="220" height="26" viewBox="0 0 220 26" aria-hidden="true">
+        <g stroke="#d9b64a" stroke-width="1.4" fill="none">
+          <line x1="0" y1="13" x2="82" y2="13"/>
+          <line x1="138" y1="13" x2="220" y2="13"/>
+          <path d="M110 3 L119 13 L110 23 L101 13 Z" fill="#d9b64a" stroke="none"/>
+          <circle cx="90" cy="13" r="2.6" fill="#d9b64a" stroke="none"/>
+          <circle cx="130" cy="13" r="2.6" fill="#d9b64a" stroke="none"/>
+        </g>
+      </svg>
+      <p class="cover-speaker">الشَّارِحُ الصَّوْتِيُّ: فَضِيلَةُ الشَّيْخِ الدُّكْتُورِ لُبَيْبٍ نَجِيبٍ</p>
+      <p class="cover-speaker-role">سِلْسِلَةُ شَرْحِ مَتْنِ الوَرَقَاتِ في أُصُولِ الفِقْهِ<br>«الورقات» في أصول الفقه — مَتْنُ الإِمَامِ الجُوَيْنِيِّ أَبِي المَعَالِي (ت ٤٧٨هـ)</p>
+      <a class="cover-link" href="https://www.youtube.com/watch?v=Xe2fN3N6Jsk" target="_blank" rel="noopener">مُشاهَدَةُ الدرسِ الأوَّلِ على يوتيوب ↗</a>
+      <p class="cover-note">هذا الكتيِّبُ إعادَةُ صِياغَةٍ كِتابِيَّةٍ كامِلَةٌ لِلتَّفْرِيغِ الصَّوْتِيِّ لِلدَّرْسِ — بِلا حَذْفٍ وَلا اخْتِصارٍ، مَعَ مُخَطَّطَاتٍ تَوْضِيحِيَّةٍ مُضَافَةٍ لِلدِّرَاسَةِ</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ TABLE OF CONTENTS ════════════════════════════ -->
+<section class="toc-page" id="toc">
+  <h2 class="toc-title">المُحتوَيات</h2>
+  <p class="toc-sub">انقرْ أيَّ بابٍ للانتقالِ إليه</p>
+  <nav class="toc">
+    <ol>
+      <li><span class="t-num">١</span><a href="#ch1">افتتاحُ الدرسِ: التَّأْصِيلُ على المتونِ قبلَ كُتُبِ الكِبارِ</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch1a">لماذا نبدأُ بصِغارِ العلمِ قبلَ كِبارِهِ؟</a></li>
+      <li><span class="t-num">٢</span><a href="#ch2">نُبْذَةٌ عن المصنِّفِ: إمامُ الحرمينِ أبو المعالي الجُوَينيُّ</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch2a">اسمُه ومولدُه ونشأتُه في بيتِ علمٍ</a></li>
+      <li class="sub"><a href="#ch2b">مصنفاتُه: من «نهايةِ المطلبِ» إلى «البرهانِ»</a></li>
+      <li class="sub"><a href="#ch2c">ثناءُ العلماءِ عليه</a></li>
+      <li><span class="t-num">٣</span><a href="#ch3">مَبَادِئُ العِلْمِ: الحَدُّ والمَوْضُوعُ والثَّمَرَةُ</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch3a">المبادئُ العشرةُ التي تُذكرُ في أولِ كلِّ فنٍّ</a></li>
+      <li class="sub"><a href="#ch3b">حدُّ العلمِ: ثلاثةُ أشياءَ يدرسُها أصولُ الفقهِ</a></li>
+      <li class="sub"><a href="#ch3c">الموضوعُ والثمرةُ: ميزانُ الاستنباطِ</a></li>
+      <li><span class="t-num">٤</span><a href="#ch4">الفَضْلُ والنِّسْبَةُ والواضِعُ والاسْتِمْدادُ والحُكْمُ والمَسَائِلُ</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch4a">الفضلُ والنسبةُ: أصلٌ لعلمِ الحلالِ والحرامِ</a></li>
+      <li class="sub"><a href="#ch4b">الواضعُ: الإمامُ الشافعيُّ وقصةُ تدوينِ العلمِ</a></li>
+      <li class="sub"><a href="#ch4c">الاستمدادُ والحكمُ والمسائلُ</a></li>
+      <li><span class="t-num">٥</span><a href="#ch5">العَلَاقَةُ بينَ عِلْمِ أُصُولِ الفِقْهِ وعِلْمِ القَوَاعِدِ الفِقْهِيَّةِ</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch5a">علمانِ مستقلانِ يرتبطانِ بالفقهِ</a></li>
+      <li class="sub"><a href="#ch5b">من الاستنباطِ إلى الترتيبِ: لماذا تأخَّرتِ القواعدُ؟</a></li>
+      <li class="sub"><a href="#ch5c">فرقٌ آخر: المجتهدُ والمقلدُ</a></li>
+      <li><span class="t-num">٦</span><a href="#ch6">شَرْحُ المُقَدِّمَةِ (١): البَسْمَلَةُ وأحكامُها</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch6a">استحبابُ افتتاحِ الكتبِ والرسائلِ والمتونِ بالبسملةِ</a></li>
+      <li class="sub"><a href="#ch6b">البسملةُ واجبةٌ: الفاتحةُ في الصلاةِ</a></li>
+      <li class="sub"><a href="#ch6c">مستحبةٌ ومكروهةٌ ومحرَّمةٌ، والاقتداءُ بالكتابِ</a></li>
+      <li><span class="t-num">٧</span><a href="#ch7">شَرْحُ المُقَدِّمَةِ (٢): الحَمْدُ والصَّلَاةُ على النبيِّ ﷺ وآلِهِ وصحْبِهِ</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch7a">معنى «الحمدُ للهِ ربِّ العالمين»</a></li>
+      <li class="sub"><a href="#ch7b">معنى الصلاةِ على النبيِّ ﷺ</a></li>
+      <li class="sub"><a href="#ch7c">«آلُ» النبيِّ ﷺ: الأقاربُ أم الأتباعُ؟</a></li>
+      <li class="sub"><a href="#ch7d">«صحبِهِ»: من هو الصحابيُّ؟</a></li>
+      <li><span class="t-num">٨</span><a href="#ch8">شَرْحُ المُقَدِّمَةِ (٣): «وَبَعْدُ» و«فَهذِهِ وَرَقَاتٌ»</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch8a">«وَبَعْدُ»: فصلُ الخطابِ</a></li>
+      <li class="sub"><a href="#ch8b">«فهذه»: هاءُ التنبيهِ واسمُ الإشارةِ</a></li>
+      <li class="sub"><a href="#ch8c">الوجهانِ في الإشارةِ: حقيقةٌ أم مجازٌ؟</a></li>
+      <li class="sub"><a href="#ch8d">«وَرَقَاتٌ»: جمعُ القلةِ واسمُ الكتابِ</a></li>
+      <li><span class="t-num">٩</span><a href="#ch9">قَاعِدَةٌ في تَعْلِيمِ العِلْمِ وخِتَامُ الدَّرْسِ</a><span class="dots"></span></li>
+      <li class="sub"><a href="#ch9a">لا تحمِّلِ المتنَ فوقَ ما يحتملُ</a></li>
+      <li class="sub"><a href="#ch9b">ختامُ الدرسِ وما سيأتي في اللقاءِ القادمِ</a></li>
+    </ol>
+  </nav>
+  <aside class="editor-note">
+    <b>تنويهٌ تحريريٌّ:</b> هذا المستندُ صياغةٌ كتابيَّةٌ كاملةٌ للتفريغِ الصوتيِّ للدرس؛ حُسِّنت عبارتُه وحُذفت حشواتُ الكلامِ المسجَّل، مع الحفاظِ على كلِّ معلومةٍ ومثالٍ وتنبيهٍ فيه. وأُثبتت النصوصُ المنقولةُ — الآياتِ وأبياتَ العلماءِ ومتنَ الكتاب — على صيغتِها الصحيحةِ من مصادرِها. والمخططاتُ البصريَّةُ إضافةٌ تحريريَّةٌ لتقريبِ المضامين، وليست من كلامِ الشيخ.
+  </aside>
+</section>
+
+<!-- ════════════════════════════ CONTENT ════════════════════════════ -->
+<main class="page">
+
+<!-- ══════════ الفصل الأول: افتتاح الدرس ══════════ -->
+<section class="chapter" id="ch1">
+  <div class="chapter-head">
+    <div class="chapter-num">١</div>
+    <h2 class="chapter-title">افتتاحُ الدرسِ: التَّأْصِيلُ على المتونِ قبلَ كُتُبِ الكِبارِ</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <p>الحمدُ للهِ نحمَدُه ونستعينُه ونستغفرُه، ونعوذُ باللهِ من شرورِ أنفسِنا وسيِّئاتِ أعمالِنا؛ من يهدِهِ اللهُ فلا مضلَّ له، ومن يُضلِلْ فلا هاديَ له؛ وأشهدُ أن لا إلهَ إلا اللهُ وحدَه لا شريكَ له، وأشهدُ أن سيدَنا محمدًا عبدُه ورسولُه. ثم دعا الشيخُ حفظه اللهُ بدعاءِ الاستفتاحِ:</p>
+
+  <div class="dua">
+    <span class="tiny-label">دعاءُ الاستفتاحِ</span>
+    <p>اللهمَّ إنَّا نسألُكَ علمًا نافعًا، وعملًا صالحًا، ورزقًا طيِّبًا؛ اللهمَّ فقِّهْنا في الدينِ، وافتحْ لنا فتوحَ العارفينَ، وارزقْنا اللهمَّ الإخلاصَ في الأقوالِ والأعمالِ، اللهمَّ آمين.</p>
+  </div>
+
+  <p>نستفتحُ بإذنِ اللهِ تعالى شرحَ هذا المتنِ المباركِ: <b>متنِ الورقاتِ في أصولِ الفقهِ</b>، لإمامِ الحرمينِ أبي المعالي الجُوَينيِّ رحمهُ اللهُ تعالى رحمةً واسعةً. و<b>الأصلُ أنَّ طالبَ العلمِ يبدأُ طلبَه للعلمِ بصغارِ العلمِ قبلَ كبارِهِ</b>؛ فمن ارتقى لكتبِ الكبارِ قبلَ أنْ يتقنَ المتونَ الصغيرةَ فإنَّه لا يحصلُ علمًا؛ ربَّما يتشبَّعُ بدراسةِ الكتبِ الكبيرةِ، لكنَّ أصولَه ليستْ ذاتَ متانةٍ. ولذلك — باركَ اللهُ فيكم — <b>على طالبِ العلمِ أنْ يؤصِّلَ مداركَه على متونِ العلمِ التي اشتهرَ بينَ أهلِ العلمِ شرحُها والعنايةُ بها</b>. ومن تلك المتونِ: متنُ الورقاتِ في أصولِ الفقهِ.</p>
+
+  <figure class="fig">
+    <span class="fig-cap-chip">مخططٌ توضيحيٌّ — خريطةُ الدرس</span>
+    <svg viewBox="0 0 920 710" role="img" aria-label="خريطة الدرس الأول: مقدمة شرح الورقات؛ مقدمان قبل المتن: افتتاح الدرس، ونبذة عن المصنف، ومبادئ علم أصول الفقه، وعلاقته بالقواعد الفقهية؛ ثم شرح فاتحة المتن: البسملة وأحكامها، والحمد والصلاة، ووبعد، وفهذه ورقات، وقاعدة في تعليم العلم؛ والدرس القادم في تعريف أصول الفقه">
+      <rect x="260" y="16" width="400" height="84" rx="14" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="460" y="52" font-size="20" text-anchor="middle" fill="#0d4433">المُقَدِّمَةُ — الدرسُ الأوَّلُ</text>
+      <text class="t-ui" x="460" y="80" font-size="14" text-anchor="middle" fill="#4b5b53">شَرْحُ مَتْنِ الوَرَقَاتِ في أُصُولِ الفِقْهِ</text>
+      <line x1="460" y1="100" x2="460" y2="116" stroke="#c9a227" stroke-width="2.4"/>
+      <line x1="240" y1="116" x2="680" y2="116" stroke="#c9a227" stroke-width="2.4"/>
+      <line x1="680" y1="116" x2="680" y2="136" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <line x1="240" y1="116" x2="240" y2="136" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <rect x="480" y="140" width="400" height="44" rx="10" fill="#14523d" stroke="#0d4433"/>
+      <text class="t-display" x="680" y="169" font-size="17" text-anchor="middle" fill="#e8d189">أوَّلًا: مُقَدِّمَاتٌ قبلَ شَرْحِ المَتْنِ</text>
+      <rect x="40" y="140" width="400" height="44" rx="10" fill="#14523d" stroke="#0d4433"/>
+      <text class="t-display" x="240" y="169" font-size="17" text-anchor="middle" fill="#e8d189">ثانيًا: شَرْحُ فَاتِحَةِ المَتْنِ</text>
+      <rect x="480" y="200" width="400" height="74" rx="12" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="680" y="228" font-size="17" text-anchor="middle" fill="#0d4433">١ — افتتاحُ الدرسِ: البدءُ بصِغارِ العلمِ</text>
+      <text class="t-ui" x="680" y="262" font-size="14" text-anchor="middle" fill="#4b5b53">التأصيلُ على المتونِ قبلَ كُتُبِ الكِبارِ</text>
+      <rect x="480" y="286" width="400" height="74" rx="12" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="680" y="314" font-size="17" text-anchor="middle" fill="#0d4433">٢ — نُبذةٌ عن المصنِّفِ</text>
+      <text class="t-ui" x="680" y="348" font-size="14" text-anchor="middle" fill="#4b5b53">إمامُ الحرمينِ أبو المعالي الجُوَينيُّ (ت ٤٧٨هـ)</text>
+      <rect x="480" y="372" width="400" height="74" rx="12" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="680" y="400" font-size="17" text-anchor="middle" fill="#0d4433">٣ — مَبادِئُ عِلْمِ أُصُولِ الفِقْهِ</text>
+      <text class="t-ui" x="680" y="434" font-size="14" text-anchor="middle" fill="#4b5b53">الحدُّ والموضوعُ والثمرةُ، وفضلُه ونسبتُه وواضعُه…</text>
+      <rect x="480" y="458" width="400" height="74" rx="12" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="680" y="486" font-size="17" text-anchor="middle" fill="#0d4433">٤ — عَلاقةُ الأُصُولِ بالقَواعِدِ الفِقْهِيَّةِ</text>
+      <text class="t-ui" x="680" y="520" font-size="14" text-anchor="middle" fill="#4b5b53">علمانِ مستقلانِ… وفَرْقُ ما بينهما</text>
+      <rect x="40" y="200" width="400" height="74" rx="12" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="240" y="228" font-size="17" text-anchor="middle" fill="#0d4433">٥ — البَسْمَلَةُ وأحكامُها</text>
+      <text class="t-ui" x="240" y="262" font-size="14" text-anchor="middle" fill="#4b5b53">واجبةٌ، ومستحبةٌ، ومكروهةٌ، ومحرَّمةٌ</text>
+      <rect x="40" y="286" width="400" height="74" rx="12" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="240" y="314" font-size="17" text-anchor="middle" fill="#0d4433">٦ — الحَمْدُ والصَّلاةُ على النبيِّ وآلِهِ وصحْبِهِ</text>
+      <text class="t-ui" x="240" y="348" font-size="14" text-anchor="middle" fill="#4b5b53">معنى الصلاةِ عليه، ومعنى «آل» و«صحب»</text>
+      <rect x="40" y="372" width="400" height="74" rx="12" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="240" y="400" font-size="17" text-anchor="middle" fill="#0d4433">٧ — «وَبَعْدُ»: فَصْلُ الخِطابِ</text>
+      <text class="t-ui" x="240" y="434" font-size="14" text-anchor="middle" fill="#4b5b53">ظرفٌ للانتقالِ من أسلوبٍ إلى آخرَ</text>
+      <rect x="40" y="458" width="400" height="74" rx="12" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="240" y="486" font-size="17" text-anchor="middle" fill="#0d4433">٨ — «فهذِهِ وَرَقَاتٌ»</text>
+      <text class="t-ui" x="240" y="520" font-size="14" text-anchor="middle" fill="#4b5b53">الوجهانِ في الإشارةِ، وجمعُ القلةِ، واسمُ الكتابِ</text>
+      <rect x="40" y="544" width="400" height="74" rx="12" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="240" y="572" font-size="17" text-anchor="middle" fill="#0d4433">٩ — قاعِدَةٌ في تعليمِ العِلْمِ وخِتامُ الدرسِ</text>
+      <text class="t-ui" x="240" y="606" font-size="14" text-anchor="middle" fill="#4b5b53">لا تُحمِّلِ المتنَ فوقَ ما يحتملُ</text>
+      <rect x="40" y="642" width="400" height="48" rx="12" fill="#f6f5ee" stroke="#b9b3a0" stroke-dasharray="7 5"/>
+      <text class="t-display" x="240" y="672" font-size="16" text-anchor="middle" fill="#7a745f">الدرسُ القادمُ: الكلامُ على تعريفِ أصولِ الفقهِ</text>
+    </svg>
+    <figcaption><b>شكل (١):</b> خريطةُ هذا الدرسِ: مقدِّماتٌ قبلَ المتنِ (الأقسامُ من الأولِ إلى الرابعِ)، ثم شرحُ فاتحةِ المتنِ من البسملةِ إلى «فهذه ورقاتٌ» (من الخامسِ إلى التاسعِ)، وما أُجِّلَ إلى اللقاءِ القادمِ.</figcaption>
+  </figure>
+
+  <h3 id="ch1a">لماذا نبدأُ بصِغارِ العلمِ قبلَ كِبارِهِ؟</h3>
+
+  <p>فالقاعدةُ التي افتتحَ بها الشيخُ هذه السلسلةَ قاعدةٌ منهجيةٌ في الطلبِ: <b>الصِّغارُ قبلَ الكِبارِ</b>؛ أي: البدءُ بالمتونِ المختصرةِ التي اشتهرَ بينَ أهلِ العلمِ شرحُها والعنايةُ بها، قبلَ الرُّقى إلى كتبِ الكبارِ. ووجهُ ذلك أنَّ الطالبَ إذا ارتقى إلى كتبِ الكبارِ قبلَ أنْ يتقنَ المتونَ الصغيرةَ فإنَّه لا يحصلُ علمًا؛ وقد يظنُّ أنَّه تشبَّعَ بدراسةِ الكتبِ الكبيرةِ، لكنَّ أصولَه لا تكونُ ذاتَ متانةٍ. فالتحصيلُ السليمُ يبدأُ بتأصيلِ المداركِ على المتونِ المشهورةِ شرحًا وعنايةً، ثم يرتقي الطالبُ بعدَ ذلك.</p>
+
+  <div class="warn">
+    <span class="tiny-label">تنبيهٌ منهجيٌّ</span>
+    <p>من ارتقى لكتبِ الكبارِ قبلَ أنْ يتقنَ المتونَ الصغيرةَ فإنَّه لا يحصلُ علمًا؛ وربَّما يتشبَّعُ بدراسةِ الكتبِ الكبيرةِ، لكنَّ أصولَه ليستْ ذاتَ متانةٍ. فعلَى طالبِ العلمِ أنْ يؤصِّلَ مداركَه على متونِ العلمِ التي اشتهرَ بينَ أهلِ العلمِ شرحُها والعنايةُ بها؛ ومن تلك المتونِ متنُ الورقاتِ في أصولِ الفقهِ.</p>
+  </div>
+
+  <p>ومن حقِّ المؤلفِ رحمهُ اللهُ تعالى أنْ نعرِفَ به ولو بنبذةٍ يسيرةٍ تُبيِّنُ مكانتَه ومنزلتَه؛ وهذا ما نشرعُ فيه الآن.</p>
+
+<!-- ✦ تدريب مدمج: لماذا نبدأُ بصِغارِ العلمِ قبلَ كِبارِهِ؟ -->
+<aside class="tq-wrap" data-tq-anchor="ch1a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">لماذا نبدأُ بصِغارِ العلمِ قبلَ كِبارِهِ؟ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>لماذا قالَ الشيخُ: إنَّ طالبَ العلمِ يبدأُ طلبَه للعلمِ بصغارِ العلمِ قبلَ كبارِهِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ المتونَ الصغيرةَ أسهلُ حفظًا من كتبِ الكبارِ</span>
+            <span class="tq-why">سهولةُ الحفظِ ليستْ هي العلةَ التي ذكرَها الشيخُ، وإنَّما العلةُ تتعلقُ بمتانةِ الأصولِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ كتبَ الكبارِ لا تُقرأُ إلا للمجتهدينَ</span>
+            <span class="tq-why">لم يذكرْ الشيخُ هذا القيدَ؛ فكلامُه فيمن ارتقى إلى كتبِ الكبارِ قبلَ إتقانِ المتونِ الصغيرةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ من ارتقى لكتبِ الكبارِ قبلَ إتقانِ المتونِ لا يحصلُ علمًا، وربَّما تشبَّعَ بدراستِها وأصولُه ليستْ ذاتَ متانةٍ</span>
+            <span class="tq-why">هذا هو التعليلُ الذي ذكرَه الشيخُ؛ ولهذا أمرَ بتأصيلِ المداركِ على المتونِ التي اشتهرَ شرحُها والعنايةُ بها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ كتبَ الكبارِ أحدثُ عهدًا من المتونِ</span>
+            <span class="tq-why">الشيخُ لم يذكرْ قِدَمَ ولا حداثةَ في هذا البابِ، وإنَّما ذكرَ متانةَ الأصولِ بعد إتقانِ المتونِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ══════════ الفصل الثاني: نبذة عن المصنف ══════════ -->
+<section class="chapter" id="ch2">
+  <div class="chapter-head">
+    <div class="chapter-num">٢</div>
+    <h2 class="chapter-title">نُبْذَةٌ عن المصنِّفِ: إمامُ الحرمينِ أبو المعالي الجُوَينيُّ</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <h3 id="ch2a">اسمُه ومولدُه ونشأتُه في بيتِ علمٍ</h3>
+
+  <p>فالمصنِّفُ هو <b>إمامُ الحرمينِ أبو المعالي الجُوَينيُّ</b> رحمهُ اللهُ، اسمُه: <b>عبدُ الملكِ بنُ عبدِ اللهِ بنِ يوسفَ بنِ عبدِ اللهِ بنِ يوسفَ</b>. ولدَ رحمهُ اللهُ تعالى في سنةِ <b>٤١٩ من الهجرةِ</b>، ونشأَ في بيتِ علمٍ؛ فأبوه من كبارِ فقهاءِ الشافعيةِ: <b>عبدُ اللهِ بنُ يوسفَ</b>، وله مؤلفاتٌ.</p>
+
+  <div class="story">
+    <span class="story-label">من سيرِ العلماءِ</span>
+    <p>ماتَ أبوه — وعمرُه تسعُ عشرةَ سنةً أو عشرونَ سنةً تقريبًا — ماتَ أبوه في سنةِ <b>٤٣٨ من الهجرةِ</b>. وبعدَ أنْ ماتَ أبوه <b>أُقعِدَ إمامُ الحرمينِ للتدريسِ مكانَ والدهِ</b>، مع أنَّه كانَ في سنٍّ مبكرةٍ، لكنَّه حصلَ علومًا. ورحلَ إمامُ الحرمينِ رحمهُ اللهُ تعالى إلى مكةَ المكرمةِ <b>وجاورَ بها وبقيَ فيها نحوَ أربعِ سنينَ</b>؛ ولذلكَ <b>لُقِّبَ بإمامِ الحرمينِ</b>.</p>
+  </div>
+
+  <figure class="fig">
+    <span class="fig-cap-chip">مخططٌ توضيحيٌّ — خطُّ الزمنِ</span>
+    <svg viewBox="0 0 920 220" role="img" aria-label="خط الزمن في حياة إمام الحرمين الجويني: مولده سنة ٤١٩، وفاة أبيه سنة ٤٣٨ وجلوسه للتدريس مكانه، رحيله إلى مكة ومجاورتها نحو أربع سنين ولقبه بإمام الحرمين، ثم وفاته سنة ٤٧٨">
+      <rect x="682" y="24" width="216" height="100" rx="12" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="790" y="54" font-size="18" text-anchor="middle" fill="#0d4433">٤١٩هـ</text>
+      <text class="t-ui" x="790" y="82" font-size="14" text-anchor="middle" fill="#4b5b53">مولدُه في بيتِ علمٍ</text>
+      <text class="t-ui" x="790" y="104" font-size="14" text-anchor="middle" fill="#4b5b53">أبوه من كبارِ فقهاءِ الشافعيةِ</text>
+      <rect x="462" y="24" width="216" height="100" rx="12" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="570" y="54" font-size="18" text-anchor="middle" fill="#0d4433">٤٣٨هـ</text>
+      <text class="t-ui" x="570" y="82" font-size="14" text-anchor="middle" fill="#4b5b53">وفاةُ أبيه وعمرُه ١٩ أو ٢٠ سنةً</text>
+      <text class="t-ui" x="570" y="104" font-size="14" text-anchor="middle" fill="#4b5b53">أُقعِدَ للتدريسِ مكانَ والدهِ</text>
+      <rect x="242" y="24" width="216" height="100" rx="12" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="350" y="54" font-size="18" text-anchor="middle" fill="#0d4433">نحوُ أربعِ سنينَ</text>
+      <text class="t-ui" x="350" y="82" font-size="14" text-anchor="middle" fill="#4b5b53">رحلَ إلى مكةَ وجاورَ بها</text>
+      <text class="t-ui" x="350" y="104" font-size="14" text-anchor="middle" fill="#4b5b53">ولذلكَ لُقِّبَ إمامَ الحرمينِ</text>
+      <rect x="22" y="24" width="216" height="100" rx="12" fill="#14523d" stroke="#0d4433"/>
+      <text class="t-display" x="130" y="54" font-size="18" text-anchor="middle" fill="#e8d189">٤٧٨هـ</text>
+      <text class="t-ui" x="130" y="82" font-size="14" text-anchor="middle" fill="#d8e8de">وفاتُه رحمهُ اللهُ تعالى</text>
+      <text class="t-ui" x="130" y="104" font-size="14" text-anchor="middle" fill="#d8e8de">بعدَ مصنفاتٍ في الفقهِ وأصولِهِ</text>
+      <line x1="860" y1="150" x2="70" y2="150" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <circle cx="790" cy="150" r="9" fill="#14523d" stroke="#e8d189" stroke-width="2"/>
+      <circle cx="570" cy="150" r="9" fill="#14523d" stroke="#e8d189" stroke-width="2"/>
+      <circle cx="350" cy="150" r="9" fill="#14523d" stroke="#e8d189" stroke-width="2"/>
+      <circle cx="130" cy="150" r="9" fill="#14523d" stroke="#e8d189" stroke-width="2"/>
+      <text class="t-ui" x="460" y="192" font-size="14" text-anchor="middle" fill="#5c6b64">خطُّ الزمنِ يسيرُ من اليمينِ إلى اليسارِ</text>
+    </svg>
+    <figcaption><b>شكل (٢):</b> خطُّ الزمنِ في حياةِ إمامِ الحرمينِ كما ذكرَه الشيخُ: من مولدِه سنةَ ٤١٩هـ إلى وفاتِه سنةَ ٤٧٨هـ.</figcaption>
+  </figure>
+
+  <h3 id="ch2b">مصنفاتُه: من «نهايةِ المطلبِ» إلى «البرهانِ»</h3>
+
+  <p>وصنفَ كتبًا غايةً في النفاسةِ والأهميةِ في الفقهِ وأصولِ الفقهِ وأصولِ الدينِ وغيرِ ذلك. ومن أهمِّ كتبِه: <b>نهايةُ المطلبِ في درايةِ المذهبِ</b>، الذي شرحَ فيه <b>مختصرَ الإمامِ المزنيِّ</b>، والذي اختصرَه تلميذُه <b>حجةُ الإسلامِ أبو حامدٍ الغزاليُّ</b> في كتبِه الثلاثةِ: <b>البسيطُ</b>، ثم <b>الوسيطُ</b>، ثم <b>الوجيزُ</b>.</p>
+
+  <div class="mini-flow">
+    <div class="chip"><b>مختصرُ المزنيِّ</b>أصلُ المذهبِ الذي شرحَه إمامُ الحرمينِ.<span class="tag">الأصلُ</span></div>
+    <div class="chip"><b>نهايةُ المطلبِ في درايةِ المذهبِ</b>شرحُ إمامِ الحرمينِ لمختصرِ المزنيِّ.<span class="tag">شرحُ الجُوَينيِّ</span></div>
+    <div class="chip"><b>البسيطُ، ثم الوسيطُ، ثم الوجيزُ</b>اختصارُ الغزاليِّ لنهايةِ المطلبِ في ثلاثةِ كتبٍ.<span class="tag">اختصارُ الغزاليِّ</span></div>
+  </div>
+
+  <p>وألَّفَ إمامُ الحرمينِ رحمهُ اللهُ تعالى كتبًا أخرى: منها <b>كتابُ الشاملِ</b>، ومنها <b>كتابُ البرهانِ في أصولِ الفقهِ</b>، الذي قالَ عنه تاجُ الدينِ ابنُ السُّبُكيِّ رحمهُ اللهُ تعالى: إنَّه <b>لغزُ الأمةِ</b>. وألَّفَ <b>كتابَ غياثِ الأممِ في السياسةِ الشرعيةِ</b>، وألَّفَ كتبًا أخرى.</p>
+
+  
+<!-- ✦ تدريب مدمج: مصنفاتُه: من «نهايةِ المطلبِ» إلى «البرهانِ» -->
+<aside class="tq-wrap" data-tq-anchor="ch2b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">مصنفاتُه: من «نهايةِ المطلبِ» إلى «البرهانِ» · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>أيُّ كتابٍ لإمامِ الحرمينِ الجُوَينيِّ قالَ عنه تاجُ الدينِ ابنُ السُّبُكيِّ رحمهُ اللهُ: إنَّه «لغزُ الأمةِ»؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">كتابُ الشاملِ</span>
+            <span class="tq-why">الشاملُ ذكرَه الشيخُ ضمنَ كتبِ الجُوَينيِّ الأخرى، ولم يذكرْ أنَّ أحدًا وصفَه بأنَّه لغزُ الأمةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">كتابُ البرهانِ في أصولِ الفقهِ</span>
+            <span class="tq-why">هو الذي قالَ عنه ابنُ السُّبُكيِّ رحمهُ اللهُ: إنَّه لغزُ الأمةِ، كما ذكرَ الشيخُ في ترجمةِ المصنِّفِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">نهايةُ المطلبِ في درايةِ المذهبِ</span>
+            <span class="tq-why">هو شرحُ مختصرِ المزنيِّ الذي اختصرَه الغزاليُّ في البسيطِ والوسيطِ والوجيزِ، وليس هو المقصودُ بقولِ ابنِ السُّبُكيِّ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">غياثُ الأممِ في السياسةِ الشرعيةِ</span>
+            <span class="tq-why">ذكرَه الشيخُ من كتبِ الجُوَينيِّ، لكنَّ قولَ لغزِ الأمةِ إنَّما قيلَ في البرهانِ في أصولِ الفقهِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="ch2c">ثناءُ العلماءِ عليه</h3>
+
+  <p>وقالَ عنه أبو إسحاقَ الشيرازيُّ — فقيهُ الشافعيةِ:</p>
+
+  <div class="quote">«تمتَّعوا بهذا الإمامِ فإنَّه نزهةُ هذا الزمانِ»<span class="by">أبو إسحاقَ الشيرازيُّ — فقيهُ الشافعيةِ</span></div>
+
+  <p>وقيلَ في إمامِ الحرمينِ:</p>
+
+  <div class="quote">«دعوا لبسِ المعالي فهو ثوبٌ … على مقدارٍ قد أبى المعالي»<span class="by">قيلَ في إمامِ الحرمينِ أبي المعالي</span></div>
+
+  <p>هذه نبذةٌ مختصرةٌ تُعرِّفُ بإمامِ الحرمينِ أبي المعالي الجُوَينيِّ <b>المتوفَّى في سنةِ ٤٧٨ من الهجرةِ</b>.</p>
+</section>
+
+<!-- ══════════ الفصل الثالث: مبادئ العلم ══════════ -->
+<section class="chapter" id="ch3">
+  <div class="chapter-head">
+    <div class="chapter-num">٣</div>
+    <h2 class="chapter-title">مَبَادِئُ العِلْمِ: الحَدُّ والمَوْضُوعُ والثَّمَرَةُ</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <p>وبعدَ هذه المقدمةِ التي تُعرِّفُ بإمامِ الحرمينِ، نحتاجُ أنْ نعرِفَ بهذا العلمِ الذي تضمَّنتْه هذه الرسالةُ: أصولَه، وهو <b>علمُ أصولِ الفقهِ</b>. و<b>عادةُ أهلِ العلمِ أنَّهم يذكرونَ مبادئَ العلمِ في أولِهِ</b>؛ ليأخذَ الطالبُ تصورًا عامًّا عن هذا العلمِ الذي سيُقبلُ على دراستِه.</p>
+
+  <h3 id="ch3a">المبادئُ العشرةُ التي تُذكرُ في أولِ كلِّ فنٍّ</h3>
+
+  <p>وقد جمعَ بعضُهم المبادئَ التي تُذكرُ في الفنونِ فقالَ:</p>
+
+  <div class="quote">«إنَّ مَبادِئَ كُلِّ فَنٍّ عَشَرَهْ: الحَدُّ، والمَوْضُوعُ، ثُمَّ الثَّمَرَهْ، وَفَضْلُهُ، ونِسْبَتُهُ، والواضِعْ،<br>والاسْمُ، الاسْتِمْدادُ، حُكْمُ الشَّارِعْ، مَسائِلٌ، والبَعْضُ بالبَعْضِ اكْتَفَى، ومَنْ دَرَى الجَمِيعَ حازَ الشَّرَفَا»<span class="by">قاله بعضُ أهلِ العلمِ جامعًا مبادئَ الفنونِ</span></div>
+
+  <figure class="fig">
+    <span class="fig-cap-chip">مخططٌ توضيحيٌّ — المبادئُ العشرةُ</span>
+    <svg viewBox="0 0 920 360" role="img" aria-label="مبادئ كل فن عشرة: الحد، والموضوع، ثم الثمرة، وفضله، ونسبته، والواضع، والاسم، والاستمداد، حكم الشارع، والمسائل؛ والبعض بالبعض اكتفى، ومن درى الجميع حاز الشرفا">
+      <rect x="260" y="16" width="400" height="84" rx="14" fill="#14523d" stroke="#0d4433"/>
+      <text class="t-display" x="460" y="48" font-size="20" text-anchor="middle" fill="#e8d189">مَبادِئُ كُلِّ فَنٍّ عَشَرَةٌ</text>
+      <text class="t-ui" x="460" y="80" font-size="14" text-anchor="middle" fill="#d8e8de">ومَنْ دَرَى الجَمِيعَ حازَ الشَّرَفَا</text>
+      <line x1="460" y1="100" x2="460" y2="112" stroke="#c9a227" stroke-width="2.4"/>
+      <line x1="104" y1="112" x2="816" y2="112" stroke="#c9a227" stroke-width="2.4"/>
+      <line x1="816" y1="112" x2="816" y2="136" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <line x1="638" y1="112" x2="638" y2="136" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <line x1="460" y1="112" x2="460" y2="136" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <line x1="282" y1="112" x2="282" y2="136" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <line x1="104" y1="112" x2="104" y2="136" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <rect x="732" y="140" width="168" height="90" rx="14" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="816" y="176" font-size="18" text-anchor="middle" fill="#0d4433">١ — الحَدُّ</text>
+      <text class="t-ui" x="816" y="208" font-size="14" text-anchor="middle" fill="#4b5b53">تعريفُ العلمِ</text>
+      <rect x="554" y="140" width="168" height="90" rx="14" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="638" y="176" font-size="18" text-anchor="middle" fill="#0d4433">٢ — المَوْضُوعُ</text>
+      <text class="t-ui" x="638" y="208" font-size="14" text-anchor="middle" fill="#4b5b53">ما يُبْحَثُ عنه فيهِ</text>
+      <rect x="376" y="140" width="168" height="90" rx="14" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="460" y="176" font-size="18" text-anchor="middle" fill="#0d4433">٣ — الثَّمَرَةُ</text>
+      <text class="t-ui" x="460" y="208" font-size="14" text-anchor="middle" fill="#4b5b53">فائدتُه وميزانُه</text>
+      <rect x="198" y="140" width="168" height="90" rx="14" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="282" y="176" font-size="18" text-anchor="middle" fill="#0d4433">٤ — الفَضْلُ</text>
+      <text class="t-ui" x="282" y="208" font-size="14" text-anchor="middle" fill="#4b5b53">شرفُه وأصالتُه</text>
+      <rect x="20" y="140" width="168" height="90" rx="14" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="104" y="176" font-size="18" text-anchor="middle" fill="#0d4433">٥ — النِّسْبَةُ</text>
+      <text class="t-ui" x="104" y="208" font-size="14" text-anchor="middle" fill="#4b5b53">موضعُه من العلومِ</text>
+      <rect x="732" y="258" width="168" height="90" rx="14" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="816" y="294" font-size="18" text-anchor="middle" fill="#0d4433">٦ — الواضِعُ</text>
+      <text class="t-ui" x="816" y="326" font-size="14" text-anchor="middle" fill="#4b5b53">أولُ من دوَّنَه</text>
+      <rect x="554" y="258" width="168" height="90" rx="14" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="638" y="294" font-size="18" text-anchor="middle" fill="#0d4433">٧ — الاسْمُ</text>
+      <text class="t-ui" x="638" y="326" font-size="14" text-anchor="middle" fill="#4b5b53">ما يُسمَّى بهِ</text>
+      <rect x="376" y="258" width="168" height="90" rx="14" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="460" y="294" font-size="18" text-anchor="middle" fill="#0d4433">٨ — الاسْتِمْدادُ</text>
+      <text class="t-ui" x="460" y="326" font-size="14" text-anchor="middle" fill="#4b5b53">مصادرُ أخذِه</text>
+      <rect x="198" y="258" width="168" height="90" rx="14" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="282" y="294" font-size="18" text-anchor="middle" fill="#0d4433">٩ — حُكْمُ الشَّارِعِ</text>
+      <text class="t-ui" x="282" y="326" font-size="14" text-anchor="middle" fill="#4b5b53">حكمُ تعلُّمِه</text>
+      <rect x="20" y="258" width="168" height="90" rx="14" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="104" y="294" font-size="18" text-anchor="middle" fill="#0d4433">١٠ — المَسائِلُ</text>
+      <text class="t-ui" x="104" y="326" font-size="14" text-anchor="middle" fill="#4b5b53">مباحثُه</text>
+    </svg>
+    <figcaption><b>شكل (٣):</b> المبادئُ العشرةُ التي جرت عادةُ أهلِ العلمِ على ذكرِها في أولِ كلِّ فنٍّ؛ وهي ترتيبُ الشيخِ في هذا الدرسِ: من الحدِّ إلى المسائلِ.</figcaption>
+  </figure>
+
+  <h3 id="ch3b">حدُّ العلمِ: ثلاثةُ أشياءَ يدرسُها أصولُ الفقهِ</h3>
+
+  <p>فأولُ هذه المبادئِ: <b>حدُّ هذا العلمِ</b>. حدُّ علمِ أصولِ الفقهِ — أصولُ الفقهِ هو: <b>أدلةُ الفقهِ الإجماليةُ</b>، و<b>كيفيةُ الاستفادةِ منها</b>، و<b>حالُ المستفيدِ</b>. فعلمُ أصولِ الفقهِ يدرسُ هذه الأمورَ الثلاثةَ: يدرسُ الأدلةَ الإجماليةَ، ويدرسُ كيفيةَ الاستفادةِ منها، ويدرسُ حالَ المستفيدِ.</p>
+
+  <div class="equation">
+    <div class="eq-box">الأدلةُ الإجماليةُ<br><small>موضوعُ العلمِ</small></div>
+    <div class="op">+</div>
+    <div class="eq-box gold">كيفيةُ الاستفادةِ منها<br><small>طرقُ الاستنباطِ</small></div>
+    <div class="op">+</div>
+    <div class="eq-box">حالُ المستفيدِ<br><small>مَن يستفيدُ من الأدلةِ</small></div>
+    <div class="eq-arrow" aria-hidden="true"></div>
+    <div class="eq-result">علمُ أصولِ الفقهِ<small>حدُّ العلمِ الذي اكتفى به الشيخُ</small></div>
+  </div>
+
+  <p>وقالَ بعضُهم: إنَّ أصولَ الفقهِ <b>معرفةُ</b> أدلةِ الفقهِ الإجماليةِ وكيفيةِ الاستفادةِ منها وحالِ المستفيدِ. ولنْ نستطردَ في ذكرِ الخلافِ بينَ التعريفينِ، لكنْ يمكنُ أنْ نقتصرَ على أنَّ أصولَ الفقهِ هو: أدلةُ الفقهِ الإجماليةُ، وكيفيةُ الاستفادةِ منها، وحالُ المستفيدِ. وأشارَ إلى ذلكَ الحافظُ السيوطيُّ رحمهُ اللهُ تعالى فقالَ:</p>
+
+  <div class="quote">«أَدِلَّةُ الفِقْهِ الأُصُولُ المُجْمَلَهْ … وَقِيلَ: مَعْرِفَةُ ما يَدُلُّ لَهْ<br>وَطُرُقُ اسْتِفادَةٍ والمُسْتَفِيدْ … وَعارِفٌ بِها الأُصُولِيُّ العَتِيدْ»<span class="by">الحافظُ السيوطيُّ رحمهُ اللهُ تعالى</span></div>
+
+  <p>هذا من حيثُ بيانُ حدِّ هذا العلمِ.</p>
+
+  
+<!-- ✦ تدريب مدمج: حدُّ العلمِ: ثلاثةُ أشياءَ يدرسُها أصولُ الفقهِ -->
+<aside class="tq-wrap" data-tq-anchor="ch3b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">حدُّ العلمِ: ثلاثةُ أشياءَ يدرسُها أصولُ الفقهِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>ما الأمورُ الثلاثةُ التي قالَ الشيخُ إنَّ علمَ أصولِ الفقهِ يدرسُها؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الحدُّ، والموضوعُ، والثمرةُ</span>
+            <span class="tq-why">هذه من مبادئِ العلمِ العشرةِ التي تُذكرُ في أولِ كلِّ فنٍّ، وليستْ هي الأشياءَ الثلاثةَ التي يدرسُها العلمُ نفسُه.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الكتابُ، والسنةُ، والإجماعُ</span>
+            <span class="tq-why">هذه أدلةٌ شرعيةٌ يُستنبطُ منها، ولم يذكرْها الشيخُ بهذه الصيغةِ في حدِّ العلمِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الأحكامُ الشرعيةُ، والفروعُ الفقهيةُ، والقواعدُ الكليةُ</span>
+            <span class="tq-why">الأحكامُ والفروعُ هي ما يُتوصلُ إليه بالعلمِ، والقواعدُ الكليةُ من شأنِ علمِ القواعدِ الفقهيةِ لا من حدِّ أصولِ الفقهِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">أدلةُ الفقهِ الإجماليةُ، وكيفيةُ الاستفادةِ منها، وحالُ المستفيدِ</span>
+            <span class="tq-why">هذا هو حدُّ العلمِ الذي اكتفى به الشيخُ، وأشارَ إليه السيوطيُّ في أبياتِهِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="ch3c">الموضوعُ والثمرةُ: ميزانُ الاستنباطِ</h3>
+
+  <p>وأما <b>موضوعُ هذا العلمِ</b> فهو: أدلةُ الفقهِ الإجماليةُ التي نتوصلُ من خلالِها إلى الأحكامِ الشرعيةِ والفروعِ الفقهيةِ. فعلمُ أصولِ الفقهِ يتناولُ أدلةَ الفقهِ الإجماليةَ؛ هذا موضوعُه.</p>
+
+  <p>وأما <b>ثمرتُه</b> فهي: <b>الابتعادُ عن الخطأِ في استنباطِ الأحكامِ من الكتابِ والسنةِ</b>. فعلمُ أصولِ الفقهِ <b>ميزانٌ يضبطُ لك آليةَ الاستنباطِ للفروعِ الفقهيةِ من الكتابِ والسنةِ</b>؛ كما أنَّ المنطقَ ميزانٌ في التفكيرِ، وكما أنَّ النحوَ ميزانٌ في الكلامِ، كذلكَ علمُ أصولِ الفقهِ ميزانٌ في استنباطِ الأحكامِ من مصادرِها: من الكتابِ والسنةِ. هذه ثمرةُ علمِ أصولِ الفقهِ.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-title">المنطقُ</div>
+      <p>ميزانٌ في التفكيرِ.</p>
+    </div>
+    <div class="card green">
+      <div class="card-title">النَّحْوُ</div>
+      <p>ميزانٌ في الكلامِ.</p>
+    </div>
+    <div class="card">
+      <div class="card-title">أصولُ الفقهِ</div>
+      <p>ميزانٌ في استنباطِ الأحكامِ من مصادرِها: من الكتابِ والسنةِ.</p>
+      <div class="witness">«هذه ثمرةُ علمِ أصولِ الفقهِ»</div>
+    </div>
+  </div>
+
+  <p>ولذلكَ لما اختلَّ هذا الميزانُ وجدنا من يستنبطُ الاستنباطاتِ الغريبةَ من الكتابِ والسنةِ؛ وذلكَ راجعٌ إلى <b>جهلِه بهذا العلمِ الشريفِ</b>. ولذلكَ في الأبياتِ السابقةِ وصفَ الحافظُ السيوطيُّ رحمهُ اللهُ تعالى العارفَ بهذا العلمِ بأنَّه <b>عتيدٌ</b>، فقالَ: «وعارفٌ بها الأصوليُّ العتيدُ»؛ أي: <b>القويُّ المتمكِّنُ</b>. فحصلَ الخللُ اليومَ في الاستنباطِ بسببِ الضعفِ في هذا العلمِ.</p>
+
+<!-- ✦ تدريب مدمج: الموضوعُ والثمرةُ: ميزانُ الاستنباطِ -->
+<aside class="tq-wrap" data-tq-anchor="ch3c">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الموضوعُ والثمرةُ: ميزانُ الاستنباطِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>بمَ شَبَّهَ الشيخُ علمَ أصولِ الفقهِ حينَ سمَّاه ميزانًا، وما وجهُ المشابهةِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">شبَّهَه بميزانِ الذهبِ لأنَّه من أغلى العلومِ</span>
+            <span class="tq-why">الغلاةُ والقيمةُ لم تكونا وجهَ التشبيهِ عند الشيخِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">شبَّهَه بالمنطقِ ميزانًا في التفكيرِ، وبالنحوِ ميزانًا في الكلامِ؛ فهو ميزانٌ يضبطُ آليةَ الاستنباطِ للفروعِ من الكتابِ والسنةِ</span>
+            <span class="tq-why">كما أنَّ المنطقَ يضبطُ التفكيرَ والنحوَ يضبطُ الكلامَ، فأصولُ الفقهِ يضبطُ الاستنباطَ؛ ولذلكَ لما اختلَّ هذا الميزانُ وُجدتِ الاستنباطاتُ الغريبةُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">شبَّهَه بميزانِ المفاضلةِ لأنَّه يَزِنُ أقوالَ الفقهاءِ بعضِها ببعضٍ</span>
+            <span class="tq-why">الشيخُ لم يجعلِ الميزانَ للمفاضلةِ بين أقوالِ الفقهاءِ، وإنَّما لضبطِ آليةِ الاستنباطِ من مصادرِ الأحكامِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">شبَّهَه بميزانِ المقارنةِ لأنَّه يوازنُ بين القواعدِ الفقهيةِ والأصوليةِ</span>
+            <span class="tq-why">الموازنةُ بين العِلمَينِ ليستْ وجهَ التشبيهِ؛ أصولُ الفقهِ ميزانٌ في الاستنباطِ لا في المقارنةِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ══════════ الفصل الرابع: الفضل والنسبة والواضع... ══════════ -->
+<section class="chapter" id="ch4">
+  <div class="chapter-head">
+    <div class="chapter-num">٤</div>
+    <h2 class="chapter-title">الفَضْلُ والنِّسْبَةُ والواضِعُ والاسْتِمْدادُ والحُكْمُ والمَسَائِلُ</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <h3 id="ch4a">الفضلُ والنسبةُ: أصلٌ لعلمِ الحلالِ والحرامِ</h3>
+
+  <p>وأما <b>فضلُه</b> فيظهرُ من خلالِ معرفةِ أنَّه <b>أصلٌ لعلمِ الفقهِ</b>، الذي هو <b>علمُ الحلالِ والحرامِ</b>، العلمُ الذي يعلمُ صاحبُه كيفَ يعبدُ اللهَ سبحانَه وتعالى؛ فعلمُ الفقهِ قائمٌ على أصولِ الفقهِ. وأما <b>نسبتُه</b> فهو أحدُ العلومِ الشرعيةِ؛ فنسبتُه إلى العلومِ الشرعيةِ نسبةُ بعضٍ إلى كلٍّ.</p>
+
+  <h3 id="ch4b">الواضعُ: الإمامُ الشافعيُّ وقصةُ تدوينِ العلمِ</h3>
+
+  <p>وأما <b>واضعُه</b> فهو <b>الإمامُ الشافعيُّ</b> رحمهُ اللهُ تعالى: <b>محمدُ بنُ إدريسَ أبو عبدِ اللهِ</b>، المتوفَّى في سنةِ <b>٢٠٤ من الهجرةِ</b>. وكانَ هذا العلمُ قبلَ أنْ يُدوَّنَ كعلمٍ مستقلٍّ كانتْ قواعدُه <b>مبثوثةً منثورةً في القرآنِ الكريمِ وفي السنةِ النبويةِ وفي كلامِ العربِ</b>؛ فقد كانَ العربُ يعرفونَ ما تدلُّ عليهِ الألفاظُ من عمومٍ وخصوصٍ، وما للألفاظِ من دلالةِ منطوقٍ ومفهومٍ، يعرفونَ الحقيقةَ ويعرفونَ المجازَ؛ فلمْ يكونوا يحتاجونَ في بدايةِ الأمرِ إلى تدوينِ علمِ أصولِ الفقهِ. ثم ظهرتِ الحاجةُ إلى تدوينِ هذا العلمِ الشريفِ، فكانَ ذلكَ على يدِ الإمامِ الشافعيِّ رحمهُ اللهُ تعالى رحمةً واسعةً. والعلمُ اسمُه علمُ أصولِ الفقهِ.</p>
+
+  <div class="flow">
+    <div class="step"><b>١ — قبلَ التدوينِ</b>كانتْ قواعدُ العلمِ مبثوثةً منثورةً في القرآنِ الكريمِ والسنةِ النبويةِ وكلامِ العربِ.</div>
+    <div class="sep" aria-hidden="true"></div>
+    <div class="step"><b>٢ — سليقةُ العربِ</b>يعرفونَ عمومَ اللفظِ وخصوصَه، ومنطوقَه ومفهومَه، والحقيقةَ والمجازَ؛ فلمْ يكونوا يحتاجونَ إلى تدوينِه.</div>
+    <div class="sep" aria-hidden="true"></div>
+    <div class="step"><b>٣ — ظهورُ الحاجةِ</b>ظهرتِ الحاجةُ إلى تدوينِ هذا العلمِ الشريفِ.</div>
+    <div class="sep" aria-hidden="true"></div>
+    <div class="step"><b>٤ — التدوينُ</b>كانَ ذلكَ على يدِ الإمامِ الشافعيِّ رحمهُ اللهُ تعالى، والعلمُ اسمُه علمُ أصولِ الفقهِ.</div>
+  </div>
+
+  <h3 id="ch4c">الاستمدادُ والحكمُ والمسائلُ</h3>
+
+  <p>وأما <b>استمدادُه</b> فإنَّه مستمدٌّ من الكتابِ — من القرآنِ الكريمِ — ومن السنةِ النبويةِ، ومن اللغةِ العربيةِ، وأيضًا يستمدُّ من أصولِ الدينِ.</p>
+
+  <p>وأما <b>حكمُه</b> — أي: حكمُ تعلُّمِه — فإنَّ تعلُّمَ هذا العلمِ فرضٌ؛ فإنَّ تعلُّمَ هذا العلمِ <b>فرضُ كفايةٍ</b>، و<b>يتعينُ تعلُّمُه في حقِّ المجتهدِ</b> الذي يستنبطُ الأحكامَ من الكتابِ والسنةِ؛ لأنَّ هذا العلمَ هو <b>آلةُ المجتهدِ</b> في استنباطِ الفروعِ الفقهيةِ من الأدلةِ الإجماليةِ.</p>
+
+  <div class="warn">
+    <span class="tiny-label">تنبيهٌ</span>
+    <p>علمُ أصولِ الفقهِ — كما قالَ الشيخُ — هو آلةُ المجتهدِ في استنباطِ الأحكامِ الفقهيةِ والفروعِ الشرعيةِ من الأدلةِ الإجماليةِ. <b>ومن هنا تعلمُ أنَّ المجتهدَ يحتاجُ إلى هذا العلمِ في استنباطِ الأحكامِ من الكتابِ والسنةِ.</b></p>
+  </div>
+
+  <p>وأما <b>مسائلُه</b> فهي الموضوعاتُ والمباحثُ التي تُذكرُ فيهِ: كمبحثِ <b>الأمرِ والنهيِ</b>، و<b>العامِّ والخاصِّ</b>، و<b>الناسخِ والمنسوخِ</b>، و<b>الإجماعِ</b>، و<b>القياسِ</b>، <b>قولِ الصحابيِّ</b>، وغيرِ ذلكَ من المباحثِ التي ستأتي معنا إنْ شاءَ اللهُ تعالى في هذا المتنِ باختصارٍ؛ والتي أشارَ إليها الناظمُ — ناظمُ هذا المتنِ — <b>العمريطيُّ</b> في قولِهِ: إنَّ أبوابَها عشرونَ بابًا، كلَّها تُورَدُ في الكتابِ. إذا هذا ما يتعلقُ بنبذةٍ تعريفيةٍ لهذا العلمِ: علمِ أصولِ الفقهِ.</p>
+
+<!-- ✦ تدريب مدمج: الاستمدادُ والحكمُ والمسائلُ -->
+<aside class="tq-wrap" data-tq-anchor="ch4c">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الاستمدادُ والحكمُ والمسائلُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>شخصٌ لا يُريدُ الاستنباطَ ويكتفي بالتقليدِ: هل يتعينُ عليه تعلُّمُ أصولِ الفقهِ كما يتعينُ على المجتهدِ؟ ولماذا؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">يتعينُ عليه كما يتعينُ على المجتهدِ؛ لأنَّه فرضُ عينٍ على كلِّ مسلمٍ</span>
+            <span class="tq-why">الشيخَ قالَ: إنَّ تعلُّمَ هذا العلمِ فرضُ كفايةٍ، ويتعينُ تعلُّمُهُ في حقِّ المجتهدِ خاصَّةً.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا يتعينُ عليه؛ لأنَّ تعلُّمَ أصولِ الفقهِ مستحبٌّ لا غيرَ</span>
+            <span class="tq-why">الشيخَ لم يقلْ مستحبٌّ، بل قالَ: فرضُ كفايةٍ يتعينُ تعلُّمُهُ في حقِّ المجتهدِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا يتعينُ عليه؛ لأنَّ العلمَ مباحٌ لا فرضَ فيهِ</span>
+            <span class="tq-why">لم يذكرْ الشيخُ الإباحةَ؛ قالَ: إنَّ تعلُّمَهُ فرضُ كفايةٍ، ويتعينُ في حقِّ المجتهدِ الذي يستنبطُ الأحكامَ من الكتابِ والسنةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لا يتعينُ عليه؛ فالأصلُ أنَّه فرضُ كفايةٍ، ويتعينُ تعلُّمُهُ في حقِّ المجتهدِ؛ لأنَّه آلةُ المجتهدِ في الاستنباطِ</span>
+            <span class="tq-why">وجهُ التعيينِ أنَّ المجتهدَ لا يتمكَّنُ من الاستنباطِ إلا بآلةِ الاستنباطِ التي هي قواعدُ أصولِ الفقهِ، والحاجةُ إلى العلمِ متعلقةٌ بمَن يستنبطُ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ══════════ الفصل الخامس: العلاقة بالقواعد الفقهية ══════════ -->
+<section class="chapter" id="ch5">
+  <div class="chapter-head">
+    <div class="chapter-num">٥</div>
+    <h2 class="chapter-title">العَلَاقَةُ بينَ عِلْمِ أُصُولِ الفِقْهِ وعِلْمِ القَوَاعِدِ الفِقْهِيَّةِ</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <p>وهنا قد يسألُ سائلٌ فيقولُ: ما العلاقةُ بينَ علمِ أصولِ الفقهِ وعلمِ القواعدِ الفقهيةِ؟</p>
+
+  <h3 id="ch5a">علمانِ مستقلانِ يرتبطانِ بالفقهِ</h3>
+
+  <p>فالجوابُ: أنَّ علمَ القواعدِ الفقهيةِ <b>علمٌ مستقلٌّ عن علمِ أصولِ الفقهِ</b>، وإنْ وُجدَ بينهما بعضُ الاشتراكِ في بعضِ المباحثِ، لكنْ كلُّ واحدٍ منهما <b>علمٌ قائمٌ بذاتِه مستقلٌّ عن الآخرِ</b>. يرتبطانِ بالفقهِ، لكنْ علمَ أصولِ الفقهِ علمٌ يستعملُه المجتهدُ في استنباطِ الأحكامِ من الكتابِ والسنةِ؛ فالمجتهدُ <b>يستنبطُ الفروعَ الفقهيةَ بالقواعدِ الأصوليةِ</b>، ثم بعدَ أنْ تُستنبطَ هذه الفروعُ الفقهيةُ <b>وتتكاثرَ وتصيرَ عندنا عشراتِ الآلافِ بل مئاتِ الآلافِ بل أكثرَ من ذلكَ من الفروعِ الفقهيةِ</b>، فإنَّا نحتاجُ أنْ ننظِّمَ هذه الفروعَ في حزمٍ، في مجموعاتٍ، في كلياتٍ؛ فيأتي <b>علمُ القواعدِ الفقهيةِ</b>، فنقومُ بإدراجِ عددٍ من الفروعِ تحتَ كليةٍ واحدةٍ، تحتَ قاعدةٍ واحدةٍ.</p>
+
+  <figure class="fig">
+    <span class="fig-cap-chip">مخططٌ توضيحيٌّ — من النصوصِ إلى القواعدِ</span>
+    <svg viewBox="0 0 920 230" role="img" aria-label="مسار العلم: الأدلة الإجمالية من الكتاب والسنة، ثم أصول الفقه التي يستعملها المجتهد، ثم استنباط الفروع الفقهية، ثم تكاثر الفروع عشرات ومئات الآلاف، ثم القواعد الفقهية التي ينتفع بها المجتهد والمقلد بإدراج الفروع تحت كليات؛ والتأليف في أصول الفقه كان في أوائل القرن الثالث وفي القواعد في منتصف القرن الرابع">
+      <text class="t-ui" x="643" y="42" font-size="14" text-anchor="middle" fill="#b28e1f">آلةُ المجتهدِ في الاستنباطِ</text>
+      <text class="t-ui" x="87" y="42" font-size="14" text-anchor="middle" fill="#b28e1f">ينتفعُ بها المجتهدُ والمقلدُ</text>
+      <rect x="756" y="60" width="150" height="120" rx="14" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="831" y="98" font-size="17" text-anchor="middle" fill="#0d4433">الأدلةُ الإجماليةُ</text>
+      <text class="t-ui" x="831" y="126" font-size="14" text-anchor="middle" fill="#4b5b53">الكتابُ والسنةُ</text>
+      <text class="t-ui" x="831" y="148" font-size="14" text-anchor="middle" fill="#4b5b53">وما تفرَّعَ عنهما</text>
+      <line x1="752" y1="120" x2="726" y2="120" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <rect x="570" y="60" width="150" height="120" rx="14" fill="#14523d" stroke="#0d4433"/>
+      <text class="t-display" x="645" y="98" font-size="17" text-anchor="middle" fill="#e8d189">أصولُ الفقهِ</text>
+      <text class="t-ui" x="645" y="126" font-size="14" text-anchor="middle" fill="#d8e8de">قواعدُ الاستنباطِ</text>
+      <text class="t-ui" x="645" y="148" font-size="14" text-anchor="middle" fill="#d8e8de">يستعملُها المجتهدُ</text>
+      <line x1="566" y1="120" x2="540" y2="120" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <rect x="384" y="60" width="150" height="120" rx="14" fill="#e7f0eb" stroke="#9fc3ae"/>
+      <text class="t-display" x="459" y="98" font-size="17" text-anchor="middle" fill="#0d4433">استنباطُ الفروعِ</text>
+      <text class="t-ui" x="459" y="126" font-size="14" text-anchor="middle" fill="#4b5b53">الفقهيةِ من</text>
+      <text class="t-ui" x="459" y="148" font-size="14" text-anchor="middle" fill="#4b5b53">الكتابِ والسنةِ</text>
+      <line x1="380" y1="120" x2="354" y2="120" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <rect x="198" y="60" width="150" height="120" rx="14" fill="#fbf7ec" stroke="#cbb26a"/>
+      <text class="t-display" x="273" y="98" font-size="17" text-anchor="middle" fill="#0d4433">تكاثُرُ الفروعِ</text>
+      <text class="t-ui" x="273" y="126" font-size="14" text-anchor="middle" fill="#4b5b53">عشراتُ ومئاتُ</text>
+      <text class="t-ui" x="273" y="148" font-size="14" text-anchor="middle" fill="#4b5b53">الآلافِ وأكثرُ</text>
+      <line x1="194" y1="120" x2="168" y2="120" stroke="#c9a227" stroke-width="2.4" marker-end="url(#arrow)"/>
+      <rect x="12" y="60" width="150" height="120" rx="14" fill="#14523d" stroke="#0d4433"/>
+      <text class="t-display" x="87" y="98" font-size="17" text-anchor="middle" fill="#e8d189">القواعدُ الفقهيةُ</text>
+      <text class="t-ui" x="87" y="126" font-size="14" text-anchor="middle" fill="#d8e8de">إدراجُ الفروعِ</text>
+      <text class="t-ui" x="87" y="148" font-size="14" text-anchor="middle" fill="#d8e8de">تحتَ كلياتٍ</text>
+      <text class="t-ui" x="643" y="206" font-size="14" text-anchor="middle" fill="#5c6b64">التأليفُ: أوائلُ القرنِ الثالثِ</text>
+      <text class="t-ui" x="87" y="206" font-size="14" text-anchor="middle" fill="#5c6b64">التأليفُ: منتصفُ القرنِ الرابعِ</text>
+    </svg>
+    <figcaption><b>شكل (٤):</b> مسارُ العلمِ كما بيَّنَه الشيخُ: من الأدلةِ إلى الاستنباطِ بأصولِ الفقهِ، ومن تكاثُرِ الفروعِ إلى ترتيبِها بالقواعدِ الفقهيةِ؛ ولذلكَ كانَ تأليفُ الأصولِ قبلَ تأليفِ القواعدِ.</figcaption>
+  </figure>
+
+  <h3 id="ch5b">من الاستنباطِ إلى الترتيبِ: لماذا تأخَّرتِ القواعدُ؟</h3>
+
+  <p>ومن هنا تعلمُ أنَّ <b>علمَ القواعدِ الفقهيةِ سيكونُ متأخرًا عن علمِ أصولِ الفقهِ</b>؛ لأنَّ علمَ أصولِ الفقهِ هو الذي من خلالِه يتمُّ استنباطُ الأحكامِ من الكتابِ والسنةِ، أما علمُ القواعدِ الفقهيةِ فهو العلمُ الذي <b>يرتبُ هذه الفروعَ الفقهيةَ تحتَ قضايا كليةٍ تجمعُ ما تفرَّقَ منها وما تشتَّتَ</b>. ومن هنا يظهرُ لك أنَّ علمَ أصولِ الفقهِ كانتِ الحاجةُ إليه <b>مبكرةً</b>؛ وهذا ما يفسِّرُ لنا <b>تقدُّمَ التأليفِ في علمِ أصولِ الفقهِ على التأليفِ في علمِ القواعدِ الفقهيةِ</b>؛ ولذلكَ كانَ التأليفُ في علمِ أصولِ الفقهِ على يدِ الإمامِ الشافعيِّ رحمهُ اللهُ تعالى في <b>بدايةِ القرنِ الثالثِ الهجريِّ</b>، أما التأليفُ في القواعدِ الفقهيةِ فقد تأخَّرَ إلى <b>منتصفِ القرنِ الرابعِ الهجريِّ</b>. إذا هذا ما يمكنُ أنْ يُلخَّصَ من خلالِه علاقةُ علمِ القواعدِ الفقهيةِ بعلمِ أصولِ الفقهِ.</p>
+
+  
+<!-- ✦ تدريب مدمج: من الاستنباطِ إلى الترتيبِ: لماذا تأخَّرتِ القواعدُ؟ -->
+<aside class="tq-wrap" data-tq-anchor="ch5b">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">من الاستنباطِ إلى الترتيبِ: لماذا تأخَّرتِ القواعدُ؟ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>لماذا كانَ التأليفُ في علمِ أصولِ الفقهِ أبكُرَ من التأليفِ في القواعدِ الفقهيةِ؟</div>
+        <span class="tq-sk">فهم</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ القواعدَ الفقهيةَ أصعبُ من أصولِ الفقهِ</span>
+            <span class="tq-why">الصعوبةُ لم تُذكرْ علةً؛ والعلةُ عند الشيخِ تتعلقُ بوقتِ الحاجةِ إلى كلِّ علمٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ أصولَ الفقهِ وضعَه الأئمةُ الأربعةُ بالاشتراكِ</span>
+            <span class="tq-why">الشيخَ قالَ: إنَّ واضعَهُ الإمامُ الشافعيُّ رحمهُ اللهُ تعالى، محمدُ بنُ إدريسَ المتوفَّى سنةَ ٢٠٤هـ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لأنَّ القواعدَ الفقهيةَ تُستمدُّ من أصولِ الدينِ</span>
+            <span class="tq-why">الشيخُ ذكرَ أنَّ أصولَ الفقهِ يستمدُّ من أصولِ الدينِ، ولم يذكرْ ذلك في القواعدِ الفقهيةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">لأنَّ الحاجةَ إلى أصولِ الفقهِ مبكرةٌ؛ فهو آلةُ الاستنباطِ، أما القواعدُ فلا تظهرُ إلا بعدَ تكاثُرِ الفروعِ المستنبَطةِ</span>
+            <span class="tq-why">الشافعيُّ ألَّفَ في الأصولِ بدايةَ القرنِ الثالثِ الهجريِّ، وتأخَّرَ التأليفُ في القواعدِ إلى منتصفِ القرنِ الرابعِ؛ لأنَّ القواعدَ ترتِّبُ الفروعَ تحتَ كلياتٍ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="ch5c">فرقٌ آخر: المجتهدُ والمقلدُ</h3>
+
+  <p>وأيضًا يمكنُ أنْ نذكرَ فرقًا آخرَ: أنَّ علمَ أصولِ الفقهِ هذا علمٌ <b>يحتاجُ إليه المجتهدُ</b>؛ لأنَّ المجتهدَ هو الذي مهمتُه استنباطُ الأحكامِ من الكتابِ والسنةِ، ولا يتمكَّنُ من الاستنباطِ إلا <b>بآلةِ الاستنباطِ التي هي قواعدُ أصولِ الفقهِ</b>. وأما القواعدُ الفقهيةُ — باركَ اللهُ فيكم — فإنَّ <b>المستفيدَ منها قد يكونُ المجتهدَ وقد يكونُ المقلدَ</b>؛ لأنَّه يسهلُ الرجوعُ إلى القواعدِ الفقهيةِ التي هي عبارةٌ عن <b>كلياتٍ تندرجُ تحتها جزئياتٌ كثيرةٌ من أبوابٍ متعددةٍ</b>.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-title">أصولُ الفقهِ</div>
+      <p>علمٌ يستعملُه المجتهدُ في استنباطِ الأحكامِ من الكتابِ والسنةِ؛ فهو آلةُ المجتهدِ، والحاجةُ إليه مبكرةٌ، وكانَ التأليفُ فيه في بدايةِ القرنِ الثالثِ الهجريِّ.</p>
+    </div>
+    <div class="card green">
+      <div class="card-title">القواعدُ الفقهيةُ</div>
+      <p>علمٌ يرتبُ الفروعَ الفقهيةَ المستنبَطةَ تحتَ قضايا كليةٍ؛ فينتفعُ به المجتهدُ والمقلدُ، وكانَ التأليفُ فيه في منتصفِ القرنِ الرابعِ الهجريِّ.</p>
+    </div>
+  </div>
+
+  <p>إذا تقرَّرَ هذا فإنَّنا نشرعُ في مقدمةِ المصنِّفِ رحمهُ اللهُ تعالى.</p>
+</section>
+
+<!-- ══════════ الفصل السادس: البسملة ══════════ -->
+<section class="chapter" id="ch6">
+  <div class="chapter-head">
+    <div class="chapter-num">٦</div>
+    <h2 class="chapter-title">شَرْحُ المُقَدِّمَةِ (١): البَسْمَلَةُ وأحكامُها</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <p>قالَ المصنِّفُ رحمهُ اللهُ تعالى:</p>
+
+  <div class="matn">«بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ. الحَمْدُ للهِ رَبِّ العَالَمِينَ، وَصَلَّى اللهُ على سَيِّدِنَا مُحَمَّدٍ وَآلِهِ وَصَحْبِهِ أَجْمَعِينَ، وَبَعْدُ: فَهَذِهِ وَرَقَاتٌ تَشْتَمِلُ على أُصُولِ الفِقْهِ»<span class="matn-src">متنُ الورقاتِ — فاتحةُ الكتابِ كما قرأَها الشيخُ — الإمامُ الجُوَينيُّ أبو المعالي (ت ٤٧٨هـ)، المكتبةُ الشاملةُ كتابُ ٦٢٩٧</span></div>
+
+  <p><span class="note-trans">ملاحظةٌ على نسخةِ المتنِ: في نسخةِ الكتابِ في المكتبةِ الشاملةِ (كتابِ ٦٢٩٧) جاءَتِ الفاتحةُ بلا بسملةٍ ولا حمدلةٍ ولا صلاةٍ، ونصُّها: «هذه ورقاتٌ تشتملُ على فصولٍ من أصولِ الفقهِ، وذلكَ مؤلَّفٌ من جزأينِ مفردين»؛ والشيخُ يقرأُ ويشرحُ على روايةٍ أخرى للمقدمةِ، وهي المعروضةُ في الصندوقِ.</span></p>
+
+  <p>ابتدأَ المصنِّفُ رحمهُ اللهُ تعالى هذا المتنَ <b>بالبسملةِ</b>، وافتتاحُ المتنِ بالبسملةِ <b>مستحبٌّ</b>.</p>
+
+  <h3 id="ch6a">استحبابُ افتتاحِ الكتبِ والرسائلِ والمتونِ بالبسملةِ</h3>
+
+  <p>فيُستحبُّ أنْ <b>تُفتتَحَ الكتبُ والرسائلُ والمتونُ والدروسُ بالبسملةِ</b>.</p>
+
+  <p>والبسملةُ <b>قد تكونُ واجبةً وقد تكونُ مستحبةً وقد تكونُ مكروهةً وقد تكونُ محرَّمةً</b>؛ ونذكرُ مثالًا لذلكَ على وجهِ السرعةِ، وإنْ كانَ محلُّ ذلكَ كتبَ الفقهِ.</p>
+
+  <h3 id="ch6b">البسملةُ واجبةٌ: الفاتحةُ في الصلاةِ</h3>
+
+  <p>فالبسملةُ تكونُ واجبةً <b>كالبسملةِ في الفاتحةِ في الصلاةِ</b>؛ فإنَّها واجبةٌ، <b>لا تصحُّ الصلاةُ إلا بأمِّ القرآنِ، ولا تصحُّ إلا بقراءةِ البسملةِ</b>. ولذلكَ قالَ صاحبُ الزُّبَدِ رحمهُ اللهُ:</p>
+
+  <div class="quote">«وَالحَمْدُ لا في رَكْعَةٍ لَمَنْ سُبِقْ … بِبِسْمِ وَالحُرُوفِ وَالشَّدِّ نُطِقْ»<span class="by">صاحبُ الزُّبَدِ — ابنُ رسلانٍ رحمهُ اللهُ تعالى</span></div>
+
+  <h3 id="ch6c">مستحبةٌ ومكروهةٌ ومحرَّمةٌ، والاقتداءُ بالكتابِ</h3>
+
+  <p>وتكونُ مستحبةً في مواضعَ: منها <b>عندَ التأليفِ</b>، ومنها <b>عندَ الطعامِ</b>؛ لكنَّ <b>استحبابَ البسملةِ عندَ التأليفِ سنةُ عينٍ</b>، و<b>استحبابَ البسملةِ عندَ الطعامِ سنةُ كفايةٍ</b>. وتكونُ مكروهةً <b>كالبسملةِ في أثناءِ سورةِ براءةَ</b>، على ما اعتمدَه العلامةُ ابنُ حجرٍ رحمهُ اللهُ. وتكونُ محرَّمةً <b>كالبسملةِ في أولِ سورةِ براءةَ</b> أيضًا، على ما اعتمدَه العلامةُ ابنُ حجرٍ رحمهُ اللهُ.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-title">واجبةٌ</div>
+      <p>كالبسملةِ في الفاتحةِ في الصلاةِ؛ فلا تصحُّ الصلاةُ إلا بأمِّ القرآنِ، ولا تصحُّ إلا بقراءةِ البسملةِ.</p>
+      <div class="witness">«والحمدُ لا في ركعةٍ لمن سبق … ببسمٍ والحروفِ والشدِّ نُطِقْ»</div>
+    </div>
+    <div class="card green">
+      <div class="card-title">مستحبةٌ</div>
+      <p>عندَ التأليفِ: سنةُ عينٍ. وعندَ الطعامِ: سنةُ كفايةٍ.</p>
+    </div>
+    <div class="card green">
+      <div class="card-title">مكروهةٌ</div>
+      <p>كالبسملةِ في أثناءِ سورةِ براءةَ، على ما اعتمدَه العلامةُ ابنُ حجرٍ رحمهُ اللهُ.</p>
+    </div>
+    <div class="card green">
+      <div class="card-title">محرَّمةٌ</div>
+      <p>كالبسملةِ في أولِ سورةِ براءةَ أيضًا، على ما اعتمدَه العلامةُ ابنُ حجرٍ رحمهُ اللهُ.</p>
+    </div>
+  </div>
+
+  <p>قالَ هنا: بسمِ اللهِ الرحمنِ الرحيمِ؛ <b>والمصنِّفُ ابتدأَ بالبسملةِ اقتداءً بالكتابِ الكريمِ</b>.</p>
+
+<!-- ✦ تدريب مدمج: مستحبةٌ ومكروهةٌ ومحرَّمةٌ، والاقتداءُ بالكتابِ -->
+<aside class="tq-wrap" data-tq-anchor="ch6c">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">مستحبةٌ ومكروهةٌ ومحرَّمةٌ، والاقتداءُ بالكتابِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>طالبٌ بدأَ تأليفَ كتابِهِ بالبسملةِ، وآخرُ بدأَ قراءةَ سورةِ براءةَ من أولِها بالبسملةِ. فما حكمُ كلٍّ منهما على ما ذكرَه الشيخُ؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">الأولُ: سنةُ عينٍ، والثاني: محرَّمةٌ</span>
+            <span class="tq-why">استحبابُ البسملةِ عندَ التأليفِ سنةُ عينٍ، والبسملةُ في أولِ سورةِ براءةَ محرَّمةٌ على ما اعتمدَه العلامةُ ابنُ حجرٍ رحمهُ اللهُ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الأولُ: واجبةٌ، والثاني: مكروهةٌ</span>
+            <span class="tq-why">البسملةُ الواجبةُ إنَّما هي في الفاتحةِ في الصلاةِ، والمكروهةُ في أثناءِ براءةَ لا في أولِها.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الأولُ: سنةُ كفايةٍ، والثاني: مكروهةٌ</span>
+            <span class="tq-why">سنةُ الكفايةِ هي استحبابُ البسملةِ عندَ الطعامِ لا عندَ التأليفِ، والبسملةُ في أولِ براءةَ محرَّمةٌ لا مكروهةً.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">الأولُ: فرضُ كفايةٍ، والثاني: جائزٌ</span>
+            <span class="tq-why">البسملةُ عندَ التأليفِ مستحبةٌ سنةَ عينٍ لا فرضًا، وأولُ براءةَ ليسَ موضعَ جوازٍ على ما اعتمدَه ابنُ حجرٍ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ══════════ الفصل السابع: الحمد والصلاة ══════════ -->
+<section class="chapter" id="ch7">
+  <div class="chapter-head">
+    <div class="chapter-num">٧</div>
+    <h2 class="chapter-title">شَرْحُ المُقَدِّمَةِ (٢): الحَمْدُ والصَّلَاةُ على النبيِّ ﷺ وآلِهِ وصحْبِهِ</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <h3 id="ch7a">معنى «الحمدُ للهِ ربِّ العالمين»</h3>
+
+  <p>ثم قالَ: <b>الحمدُ للهِ ربِّ العالمين</b>. بعدَ البسملةِ أتى بالحمدِ؛ ومعنى «الحمدُ للهِ ربِّ العالمين»: أنَّ <b>الحمدَ — أي: أنَّ الحمدَ كلَّه — للهِ عزَّ وجلَّ</b>.</p>
+
+  <h3 id="ch7b">معنى الصلاةِ على النبيِّ ﷺ</h3>
+
+  <p>وقالَ بعدَ ذلكَ: <b>وصلى اللهُ على سيدِنا محمدٍ وآلِهِ وصحبِهِ أجمعين</b>. الصلاةُ على النبيِّ ﷺ معناها: <b>ثناءُ اللهِ عزَّ وجلَّ عليهِ في المَلَأِ الأعلى</b>، وهنالكَ أقوالٌ أخرى.</p>
+
+  <h3 id="ch7c">«آلُ» النبيِّ ﷺ: الأقاربُ أم الأتباعُ؟</h3>
+
+  <p>وقالَ هنا: على سيدِنا محمدٍ <b>وآلِهِ</b>. و«آلُ» النبيِّ ﷺ: هذه الكلمةُ <b>تُطلقُ ويرادُ بها أقاربُهُ</b> عليهِ الصلاةُ والسلامُ، <b>وتُطلقُ ويرادُ بها أتباعُ النبيِّ ﷺ</b>. و«آلٌ» يُناسبُ في مقامِ الدعاءِ أنْ يُفسَّرَ الآلُ <b>بالاتباعِ</b>؛ أما في نحوِ مباحثِ الزكاةِ ومَن تحرُمُ عليهمُ الزكاةُ فالآلُ هم <b>أقاربُ النبيِّ ﷺ الذين آمنوا بهِ من بني هاشمٍ وبني المطلبِ</b>.</p>
+
+  <div class="mini-flow">
+    <div class="chip"><b>«آلٌ» بمعنى الأتباعِ</b>هو التفسيرُ المُناسِبُ في مقامِ الدعاءِ.<span class="tag">مقامُ الدعاءِ</span></div>
+    <div class="chip"><b>«آلٌ» بمعنى الأقاربِ</b>مَن آمنَ بهِ ﷺ من بني هاشمٍ وبني المطلبِ، في نحوِ مباحثِ الزكاةِ ومَن تحرُمُ عليهم.<span class="tag">مباحثُ الزكاةِ</span></div>
+  </div>
+
+  
+<!-- ✦ تدريب مدمج: «آلُ» النبيِّ ﷺ: الأقاربُ أم الأتباعُ؟ -->
+<aside class="tq-wrap" data-tq-anchor="ch7c">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">«آلُ» النبيِّ ﷺ: الأقاربُ أم الأتباعُ؟ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>قالَ داعٍ: اللهمَّ صلِّ على محمدٍ وآلِهِ، ثم بحثَ طالبٌ في مَن تحرُمُ عليهِ الزكاةُ من «آلٍ» النبيِّ ﷺ. فما المقصودُ بآلِ النبيِّ ﷺ في كلِّ مقامٍ؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">في المقامينِ: الأقاربُ وهم بنو هاشمٍ وبنو المطلبِ</span>
+            <span class="tq-why">هذا هو التفسيرُ في مباحثِ الزكاةِ، أما في مقامِ الدعاءِ فيُناسبُ أنْ يُفسَّرَ الآلُ بالاتباعِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">في المقامينِ: الأتباعُ</span>
+            <span class="tq-why">الأتباعُ هو التفسيرُ المناسبُ في مقامِ الدعاءِ، أما في الزكاةِ فالمرادُ الأقاربُ المؤمنونَ من بني هاشمٍ وبني المطلبِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">في الدعاءِ: الأتباعُ، وفي الزكاةِ: أقاربُ النبيِّ ﷺ الذين آمنوا بهِ من بني هاشمٍ وبني المطلبِ</span>
+            <span class="tq-why">هذا هو التفصيلُ الذي ذكرَه الشيخُ؛ فالكلمةُ تُطلقُ على الأقاربِ وتُطلقُ على الأتباعِ بحسبِ المقامِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">في الدعاءِ: الأقاربُ، وفي الزكاةِ: الأتباعُ</span>
+            <span class="tq-why">هذا عكسُ ما قرَّره الشيخُ؛ فالتفسيرُ بالاتباعِ لمقامِ الدعاءِ، وبالأقاربِ لمباحثِ الزكاةِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="ch7d">«صحبِهِ»: من هو الصحابيُّ؟</h3>
+
+  <p>وقالَ: <b>وصحبِهِ</b> — جمعُ صاحبٍ، أو اسمُ جمعٍ — وهو <b>مَن لقيَ النبيَّ ﷺ مؤمنًا بهِ وماتَ على ذلكَ</b>. قالَ المصنِّفُ رحمهُ اللهُ تعالى: وصحبِهِ أجمعين.</p>
+</section>
+
+<!-- ══════════ الفصل الثامن: وبعد / فهذه ورقات ══════════ -->
+<section class="chapter" id="ch8">
+  <div class="chapter-head">
+    <div class="chapter-num">٨</div>
+    <h2 class="chapter-title">شَرْحُ المُقَدِّمَةِ (٣): «وَبَعْدُ» و«فَهذِهِ وَرَقَاتٌ»</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <h3 id="ch8a">«وَبَعْدُ»: فصلُ الخطابِ</h3>
+
+  <p>«<b>وبعدُ</b>»: الواوُ هذهِ يصحُّ أنْ تكونَ <b>استئنافيةً</b>، وأنْ تكونَ <b>لعطفِ الجملِ</b>. و«بعدُ»: <b>فصلُ الخطابِ</b>، الذي قيلَ إنَّه المرادُ بقولِ اللهِ سبحانَه وتعالى في نبيِّهِ داودَ عليهِ الصلاةُ والسلامُ:</p>
+
+  <div class="ayah">﴿وَآتَيْنَاهُ الْحِكْمَةَ وَفَصْلَ الْخِطَابِ﴾<span class="aya-ref">سورة ص، الآيةُ ٢٠</span></div>
+
+  <p>و«بعدُ» <b>ظرفٌ زمانيٌّ ومكانيٌّ</b>، <b>مبنيٌّ على الضمِّ</b> لحذفِ المضافِ إليهِ، ونِيَّةِ معناهُ، و<b>يُؤتى بها للانتقالِ من أسلوبٍ إلى آخرَ</b>.</p>
+
+  <p>قالَ: وبعدُ؛ <b>فهذه ورقاتٌ تشتملُ على أصولِ الفقهِ</b>.</p>
+
+  <h3 id="ch8b">«فهذه»: هاءُ التنبيهِ واسمُ الإشارةِ</h3>
+
+  <p>قولُ المصنِّفِ رحمهُ اللهُ تعالى: <b>فهذه</b> — هذهِ الهاءُ <b>هاءُ التنبيهِ</b>، و«ذا» <b>اسمُ إشارةٍ</b> — قالَ ابنُ مالكٍ رحمهُ اللهُ:</p>
+
+  <div class="quote">«بِذَا لِمُفْرَدٍ مُذَكَّرٍ أَشِرْ … بِذِي وَذِهْ تِي تَا عَلَى الأُنْثَى اقْتَصِرْ»<span class="by">ابنُ مالكٍ — من ألفيتِهِ في اسمِ الإشارةِ</span></div>
+
+  <p>فهذهِ الإشارةُ — أوِ الأصلُ في أسماءِ الإشارةِ — أنَّها تكونُ <b>للمحسوساتِ</b>.</p>
+
+  <h3 id="ch8c">الوجهانِ في الإشارةِ: حقيقةٌ أم مجازٌ؟</h3>
+
+  <p>والورقاتُ التي كُتبَ فيها المتنُ موجودةٌ؛ يعني: قد تمَّت كتابةُ المتنِ والأوراقُ أمامِهِ، فأشارَ إليها وقالَ: فهذهِ؛ لأنَّ الأصلَ أنَّ اسمَ الإشارةِ يُشارُ بهِ إلى أمرٍ محسوسٍ. أو أنَّ المصنِّفَ رحمهُ اللهُ تعالى أشارَ إلى ما في ذهنِهِ، فحصلَ لهُ <b>استحضارٌ</b> لما سيكتبُهُ في هذهِ الأوراقِ — استحضارٌ في الذهنِ — فأشارَ إلى ما في ذهنِهِ فقالَ: فهذهِ؛ إشارةً إلى ما استحضرَهُ في ذهنِهِ. <b>هذا محتملٌ وهذا محتملٌ</b>.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-title">الوجهُ الأولُ: الحقيقةُ</div>
+      <p>أسماءُ الإشارةِ موضوعةٌ للمحسوساتِ؛ فيكونُ المصنِّفُ <b>كتبَ المتنَ أولًا ثمَّ كتبَ مقدمتَهُ</b> وأشارَ إلى المتنِ فقالَ: فهذهِ.</p>
+    </div>
+    <div class="card green">
+      <div class="card-title">الوجهُ الثاني: المجازُ</div>
+      <p>الأصلُ أنَّهُ يكتبُ المقدمةَ ثمَّ يكتبُ المتنَ؛ فيكونُ قولُهُ «فهذهِ» إشارةً إلى ما في ذهنِهِ، وليسَ إشارةً إلى أمرٍ في الخارجِ.</p>
+    </div>
+  </div>
+
+  <p>ولو أردنا أنْ نُجريَ على الحقيقةِ لقلنا: إنَّ أسماءَ الإشارةِ موضوعةٌ للمحسوساتِ، وبالتالي فقولُ المصنِّفِ رحمهُ اللهُ تعالى: فهذهِ — إنَّهُ كتبَ المتنَ أولًا ثمَّ كتبَ مقدمتَهُ وأشارَ إلى المتنِ فقالَ: فهذهِ. ولو أخذنا بالرأيِ الثاني لقلنا: إنَّ قولَ المصنِّفِ رحمهُ اللهُ تعالى «فهذهِ» <b>من بابِ المجازِ</b>؛ لأنَّ الأصلَ أنَّهُ يكتبُ المقدمةَ ثمَّ يكتبُ المتنَ، فحينئذٍ يكونُ قولُهُ «فهذهِ» إشارةً إلى ما في ذهنِهِ، وليسَ إشارةً إلى أمرٍ في الخارجِ.</p>
+
+  
+<!-- ✦ تدريب مدمج: الوجهانِ في الإشارةِ: حقيقةٌ أم مجازٌ؟ -->
+<aside class="tq-wrap" data-tq-anchor="ch8c">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">الوجهانِ في الإشارةِ: حقيقةٌ أم مجازٌ؟ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>مؤلِّفٌ كتبَ مقدمةَ كتابِهِ أولًا ثمَّ كتبَ متنَهُ، وقالَ في المقدمةِ: فهذهِ ورقاتٌ. فعلى أيِّ وجهٍ تكونُ إشارتُهُ عند الشيخِ؟</div>
+        <span class="tq-sk">تطبيق</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">حقيقةٌ؛ لأنَّ الأوراقَ كانتْ موجودةً أمامَهُ</span>
+            <span class="tq-why">هذا هو الوجهُ الأولُ، ويَصحُّ إذا كانَ المصنِّفُ كتبَ المتنَ أولًا ثمَّ كتبَ المقدمةَ وأشارَ إلى المتنِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">مجازٌ؛ لأنَّ الأصلَ أنَّ اسمَ الإشارةِ يُشارُ بهِ إلى أمرٍ محسوسٍ، فهذهِ إشارةٌ إلى ما في ذهنِهِ لا إلى أمرٍ في الخارجِ</span>
+            <span class="tq-why">إذا كانَتِ المقدمةُ قبلَ المتنِ فالإشارةُ إلى ما استحضرَهُ في ذهنِهِ، وهذا من بابِ المجازِ عند الشيخِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">حقيقةٌ؛ لأنَّ هاءَ التنبيهِ تَدُلُّ على الحضورِ</span>
+            <span class="tq-why">هاءُ التنبيهِ ليستْ دليلًا على أنَّ المشارَ إليهِ موجودٌ في الخارجِ؛ والشيخَ علَّقَ وجهَ الحقيقةِ على كتابةِ المتنِ قبلَ المقدمةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">لا يَصحُّ؛ لأنَّ أسماءَ الإشارةِ لا تُستعملُ إلا للمحسوساتِ</span>
+            <span class="tq-why">الشيخَ قالَ: هذا محتملٌ وهذا محتملٌ، وأجازَ الوجهينِ بدلًا من ردِّ أحدهما.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="ch8d">«وَرَقَاتٌ»: جمعُ القلةِ واسمُ الكتابِ</h3>
+
+  <p>قالَ: <b>فهذه ورقاتٌ</b> — جمعُ ورقةٍ، وهذا الجمعُ <b>من جموعِ القلةِ</b> — ومن هذا، أو من هذهِ الكلمةِ، عندما قالَ: فهذهِ ورقاتٌ، <b>أخذَ اسمُ هذا المختصرِ</b>؛ فصارَ هذا المختصرُ يسمَّى عندَ أهلِ العلمِ: <b>مختصرَ الورقاتِ، متنَ الورقاتِ</b>، مع أنَّ المصنِّفَ رحمهُ اللهُ تعالى <b>لمْ يجعلْ هذا اسمًا لهُ، ولمْ يصرِّحْ باسمِهِ</b>؛ لمْ يقلْ: وسميتُ هذا المختصرَ كذا وكذا، وإنَّما قالَ: فهذهِ ورقاتٌ؛ فأُخذَ الاسمُ من قولِهِ: ورقاتٌ.</p>
+
+  <p>والمصنِّفُ رحمهُ اللهُ تعالى <b>آثرَ «ورقاتٍ» على «أوراقٍ»</b>؛ لأنَّ <b>ورقاتٍ جمعُ قلةٍ</b>، فهو يريدُ أنْ <b>يحبِّبَ هذهِ المادةَ للطالبِ</b>، وأنْ <b>يشحذَ همَّتَهُ لدراستِها وفهمِها</b>؛ فكأنَّهُ يقولُ لهُ: إنَّ هذهِ ورقاتٌ يسيرةٌ، يمكنكَ أنْ تدرسَها في وقتٍ قصيرٍ، <b>فلا تتوانَ ولا تتكاسلْ في تحصيلِ فهمِها وما تضمَّنتْهُ من العلمِ</b>.</p>
+
+  <div class="example">
+    <span class="example-label">مثالٌ توضيحيٌّ</span>
+    <p>كأنَّ المصنِّفَ يقولُ لطالبِ العلمِ: إنَّ هذهِ ورقاتٌ يسيرةٌ، يمكنكَ أنْ تدرسَها في وقتٍ قصيرٍ؛ فلا تتوانَ ولا تتكاسلْ في تحصيلِ فهمِها وما تضمَّنتْهُ من العلمِ.</p>
+  </div>
+
+<!-- ✦ تدريب مدمج: «وَرَقَاتٌ»: جمعُ القلةِ واسمُ الكتابِ -->
+<aside class="tq-wrap" data-tq-anchor="ch8d">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">«وَرَقَاتٌ»: جمعُ القلةِ واسمُ الكتابِ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>من أين أخذَ مختصرُ الورقاتِ اسمَهُ، مع أنَّ المصنِّفَ لم يصرِّحْ باسمِهِ؟</div>
+        <span class="tq-sk">تذكر</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">من قولِ المصنِّفِ: فهذهِ ورقاتٌ</span>
+            <span class="tq-why">أخذَ اسمُ المختصرِ من كلمةِ «ورقاتٍ» في مقدمةِ المتنِ، فسُمِّي مختصرَ الورقاتِ ومتنَ الورقاتِ، مع أنَّ المصنِّفَ لم يقلْ: سميتُ هذا المختصرَ كذا وكذا.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">من تصريحِ المصنِّفِ باسمِ الكتابِ في خطبةِ الكتابِ</span>
+            <span class="tq-why">الشيخُ نصَّ على أنَّ المصنِّفَ لم يصرِّحْ باسمِهِ، فالاسمُ أُخذَ من لفظٍ في المتنِ لا من تصريحٍ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">من اسمِ أولِ بابٍ في الكتابِ</span>
+            <span class="tq-why">لم يذكرْ الشيخُ أنَّ الاسمَ أُخذَ من أولِ بابٍ، وإنَّما أُخذَ من لفظِ ورقاتٍ في المقدمةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">من تسميةِ الغزاليِّ له</span>
+            <span class="tq-why">الغزاليُّ ذُكرَ مختصرًا لنهايةِ المطلبِ، ولا علاقةَ لذلك باسمِ الورقاتِ.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside></section>
+
+<!-- ══════════ الفصل التاسع: قاعدة في تعليم العلم وختام الدرس ══════════ -->
+<section class="chapter" id="ch9">
+  <div class="chapter-head">
+    <div class="chapter-num">٩</div>
+    <h2 class="chapter-title">قَاعِدَةٌ في تَعْلِيمِ العِلْمِ وخِتَامُ الدَّرْسِ</h2>
+  </div>
+  <hr class="chapter-rule">
+
+  <h3 id="ch9a">لا تحمِّلِ المتنَ فوقَ ما يحتملُ</h3>
+
+  <p>وإذا تقرَّرَ هذا فإنَّ هذهِ <b>رسالةٌ لنا في طريقةِ تعليمِ العلمِ</b>: أنَّ المتنَ إذا وُضعَ <b>للمبتدئِ</b> في علمٍ ما، فينبغي علينا أنْ <b>نقتصرَ على مقصدِ واضعِ المتنِ — على مقصدِ المؤلفِ —</b> ولا <b>نحمِلَ المتنَ فوقَ ما يحتملُ</b>، فينفرَ الطالبُ من دراسةِ هذا العلمِ <b>ويصفَ العلمَ بالصعوبةِ</b>؛ لأنَّ أستاذَهُ أو معلمَهُ حَمَلَهُ ما لا يطيقُ من مسائلَ ومعلوماتِ هذا العلمِ، فسبَّبَ لهُ نفورًا.</p>
+
+  <div class="quote">«إمامُ الحرمينِ أرادَ أنْ يحبِّبَ هذا العلمَ لدارسِهِ، فعبرَ بجمعِ القلةِ فقالَ: فهذهِ ورقاتٌ في أصولِ الفقهِ»<span class="by">من كلامِ الشيخِ في ختامِ الشرحِ</span></div>
+
+  <p>فهذا مقصدُ المصنِّفِ من اختيارِهِ جمعَ القلةِ: <b>تحبيبُ هذهِ المادةِ للطالبِ</b> ودفعُهُ إلى تحصيلِها، لا تنفيرُهُ منها.</p>
+
+  
+<!-- ✦ تدريب مدمج: لا تحمِّلِ المتنَ فوقَ ما يحتملُ -->
+<aside class="tq-wrap" data-tq-anchor="ch9a">
+  <div class="tq-head">
+    <div class="tq-headtxt">
+      <span class="tq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <div>
+        <div class="tq-title">تدريبُ الجزئيّة</div>
+        <div class="tq-sub">لا تحمِّلِ المتنَ فوقَ ما يحتملُ · ١ سؤال</div>
+      </div>
+    </div>
+    <button type="button" class="tq-btn" data-tq-toggle aria-expanded="false">ابدأ التدريبَ</button>
+  </div>
+  <div class="tq-body" hidden>
+    
+      <div class="tq-q">
+        <div class="tq-qt"><span class="tq-qn">١</span>معلِّمٌ شرحَ متنًا وضعَه المصنِّفُ للمبتدئينَ، فحَمَلَهُ من المسائلِ ما لا يطيقُ حتى وصفَ الطلابُ العلمَ بالصعوبةِ. فما القاعدةُ التي يُصحِّحُ بها الشيخُ هذا المسلكَ؟</div>
+        <span class="tq-sk">استنباط</span>
+        <div class="tq-opts">
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تُشرحُ المتونُ بإيجازٍ دونَ بيانِ مقصدِ المصنِّفِ</span>
+            <span class="tq-why">الشيخُ طلبَ الاقتصارَ على مقصدِ واضعِ المتنِ لا إلغاءَهُ؛ فالإيجازُ المجردُ ليسَ هو القاعدةَ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">يُفرَقُ بين الطلابِ فيشرحُ لكلِّ طبقةٍ ما يناسبُها</span>
+            <span class="tq-why">هذا التفصيلُ لم يذكرْه الشيخُ؛ قاعدتُه عامَّةٌ في المتونِ التي تُوضعُ للمبتدئِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="1">
+            <span class="tq-opt-t">يُقتصرُ على مقصدِ واضعِ المتنِ، ولا يُحمَلُ المتنُ فوقَ ما يحتملُ</span>
+            <span class="tq-why">حملُ المتنِ فوقَ طاقتِهِ ينفِّرُ الطالبَ ويجعلُه يصفُ العلمَ بالصعوبةِ؛ ولهذا آثرَ الجُوَينيُّ جمعَ القلةِ «ورقاتٍ» لتحبيبِ المادةِ.</span>
+          </button>
+          <button type="button" class="tq-opt" data-ok="0">
+            <span class="tq-opt-t">تُبتدأُ بكتبِ الكبارِ ليتعوَّدَ الطالبُ على الصعوبةِ</span>
+            <span class="tq-why">الشيخَ قالَ بالعكسِ: طالبُ العلمِ يبدأُ بصغارِ العلمِ قبلَ كبارِهِ، وإلا لم يحصلْ علمًا.</span>
+          </button></div>
+      </div>
+    <div class="tq-foot">
+      <span class="tq-score"></span>
+      <button type="button" class="tq-reset" data-tq-reset>↺ إعادةُ المحاولة</button>
+    </div>
+  </div>
+</aside><h3 id="ch9b">ختامُ الدرسِ وما سيأتي في اللقاءِ القادمِ</h3>
+
+  <p>ثم شرعَ المصنِّفُ في الكلامِ على <b>تعريفِ أصولِ الفقهِ</b>، وهذا ما سنتناولُهُ إنْ شاءَ اللهُ تعالى في <b>اللقاءِ القادمِ</b>. وختمَ الشيخُ بدعاءِ:</p>
+
+  <div class="dua">
+    <span class="tiny-label">دعاءُ الختامِ</span>
+    <p>أسألُ اللهَ سبحانَه وتعالى أنْ يمنَّ علينا بالعلمِ النافعِ والعملِ الصالحِ، وأنْ يفقِّهَنا في الدينِ، وأنْ يفتحَ لنا فتوحَ العارفينَ، اللهمَّ آمين، وصلِّ اللهمَّ وسلِّمْ على سيدِنا محمدٍ وآلِهِ وصحبِهِ أجمعين، والسلامُ عليكمْ ورحمةُ اللهِ تعالى وبركاتُهُ.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ════════════════════════════ FOOTER ════════════════════════════ -->
+<footer class="book-footer">
+  <div class="fin">وصلَّى اللهُ وسلَّمَ على سيدِنا محمدٍ وآلهِ وصحبِهِ أجمعين</div>
+  <p>المقدمةُ — شرحُ متنِ الورقاتِ في أصولِ الفقهِ | فضيلةُ الشيخِ الدكتورِ لبيبٍ نجيبٍ<br>كتيِّبُ دراسةٍ بصياغةٍ كتابيةٍ كاملةٍ للتفريغِ الصوتيِّ للدرسِ الأوَّلِ من شرحِ «الورقاتِ» للإمامِ الجُوَينيِّ</p>
+  <p style="margin-top:8px"><a href="https://www.youtube.com/watch?v=Xe2fN3N6Jsk" target="_blank" rel="noopener">الدرسُ الأصليُّ على يوتيوب — ٠١ شرح الورقات: المقدمة</a></p>
+</footer>
+
+
+<style>
+/* ═══ صندوق التدريب المدمج ═══ */
+.tq-wrap{margin:32px 0;background:var(--card,#fffdf7);border:1px solid var(--gold-200,#e6d8b4);border-inline-start:2px solid var(--green-700,#1b5e4b);border-radius:12px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.tq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tq-headtxt{display:flex;align-items:center;gap:10px}
+.tq-icon{width:20px;height:20px;flex-shrink:0;color:var(--green-700,#1b5e4b)}
+.tq-icon svg{width:100%;height:100%}
+.tq-title{font-weight:600;color:var(--green-900,#123f33);font-size:1.05rem;line-height:1.5}
+.tq-sub{color:var(--muted,#6f6a5f);font-size:.88rem;line-height:1.6}
+.tq-btn{cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;color:#fdfaf2;background:var(--green-700,#1b5e4b);border:none;border-radius:8px;padding:8px 20px;transition:background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-btn:hover{background:var(--green-900,#123f33)}
+.tq-body{margin-top:16px;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:16px}
+.tq-q{margin-bottom:24px}
+.tq-qt{font-weight:600;color:var(--ink,#2c2a26);line-height:1.9;margin-bottom:8px}
+.tq-qn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--green-100,#e3efe9);color:var(--green-900,#123f33);font-size:.85rem;font-weight:600;margin-inline-end:8px;transform:translateY(-2px);font-variant-numeric:tabular-nums}
+.tq-sk{display:inline-block;font-size:.75rem;color:var(--gold-700,#8a6c25);background:var(--gold-050,#faf5e9);border:1px solid var(--gold-200,#e6d8b4);border-radius:6px;padding:2px 10px;margin-bottom:10px}
+.tq-opts{display:grid;gap:8px}
+.tq-opt{cursor:pointer;text-align:start;font-family:inherit;font-size:.98rem;line-height:1.9;color:var(--ink,#2c2a26);background:var(--paper,#faf6ee);border:1px solid var(--line,#e0d9c8);border-radius:8px;padding:10px 14px;transition:border-color 150ms cubic-bezier(0.22,1,0.36,1),background 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-opt:hover{border-color:var(--green-700,#1b5e4b)}
+.tq-why{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#e0d9c8);font-size:.85rem;line-height:1.8}
+.tq-q.done .tq-opt{cursor:default;pointer-events:none}
+.tq-q.done .tq-why{display:block}
+.tq-opt.correct{background:#e8f3ec;border-color:var(--green-700,#1b5e4b)}
+.tq-opt.correct .tq-opt-t{font-weight:600;color:var(--green-900,#123f33)}
+.tq-opt.correct .tq-why{color:var(--green-900,#123f33)}
+.tq-opt.wrong{background:#f8ebe8;border-color:#c0604f}
+.tq-opt.wrong .tq-why{color:#8a4a3c}
+.tq-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--gold-200,#e6d8b4);padding-top:12px}
+.tq-score{font-weight:600;color:var(--green-900,#123f33);font-size:.95rem;font-variant-numeric:tabular-nums}
+.tq-reset{cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--green-700,#1b5e4b);background:none;border:1px solid var(--green-700,#1b5e4b);border-radius:8px;padding:6px 16px;transition:background 150ms cubic-bezier(0.22,1,0.36,1),color 150ms cubic-bezier(0.22,1,0.36,1)}
+.tq-reset:hover{background:var(--green-700,#1b5e4b);color:#fdfaf2}
+@media print{.tq-wrap{display:none}}
+</style>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩";
+function arNum(n){return String(n).replace(/\d/g,function(d){return AR[+d];});}
+document.querySelectorAll(".tq-wrap").forEach(function(w,wi){
+  /* خلطُ ترتيبِ الخياراتِ حتمائيًّا (من رقمِ الصندوقِ والسؤالِ) حتى لا يظهرَ الصوابُ أولًا دائمًا */
+  w.querySelectorAll(".tq-q").forEach(function(q,qi){
+    var seed=((wi+1)*2654435761+(qi+1)*40503)%4294967296;
+    var rnd=function(){seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296;};
+    var opts=[].slice.call(q.querySelectorAll(".tq-opt"));
+    for(var i=opts.length-1;i>0;i--){
+      var j=Math.floor(rnd()*(i+1));
+      q.appendChild(opts[j]);
+      opts.splice(j,1);
+    }
+  });
+  var btn=w.querySelector("[data-tq-toggle]"),body=w.querySelector(".tq-body"),score=w.querySelector(".tq-score");
+  var total=w.querySelectorAll(".tq-q").length;
+  btn.addEventListener("click",function(){
+    var open=body.hidden;body.hidden=!open;
+    btn.textContent=open?"إخفاءُ التدريبِ":"ابدأ التدريبَ";
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  function update(){
+    var done=w.querySelectorAll(".tq-q.done").length,right=w.querySelectorAll(".tq-q.done-right").length;
+    if(done<total){score.textContent="تقدُّمُك: "+arNum(done)+" من "+arNum(total);}
+    else{score.textContent="النتيجةُ: "+arNum(right)+" من "+arNum(total)+(right===total?" — أحسنتَ، ما شاء اللهُ":" — راجِعِ التعليلاتِ ثمَّ أعدِ المحاولةَ");}
+  }
+  w.addEventListener("click",function(e){
+    var opt=e.target.closest(".tq-opt");
+    if(opt){
+      var q=opt.closest(".tq-q");
+      if(q&&!q.classList.contains("done")){
+        q.classList.add("done");
+        if(opt.dataset.ok==="1"){q.classList.add("done-right");opt.classList.add("correct");}
+        else{opt.classList.add("wrong");var c=q.querySelector('.tq-opt[data-ok="1"]');if(c)c.classList.add("correct");}
+        update();
+      }
+      return;
+    }
+    if(e.target.closest("[data-tq-reset]")){
+      w.querySelectorAll(".tq-q").forEach(function(q){
+        q.classList.remove("done","done-right");
+        q.querySelectorAll(".tq-opt").forEach(function(o){o.classList.remove("chosen","correct","wrong");});
+      });
+      update();
+    }
+  });
+  update();
+});
+})();
+</script>
+
+</body>
+</html>

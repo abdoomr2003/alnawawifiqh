@@ -151,6 +151,16 @@
     border-top:1px solid var(--c-line);
   }
   footer .dua{font-family:var(--f-body);color:var(--c-primary);font-size:1.05rem}
+
+/* ✦ إضافات مولّد الموقع: شارة الاكتمال · آخر الأخبار · صندوق الإعلان */
+.badge-done{display:inline-block;vertical-align:middle;margin-inline-start:10px;font-family:var(--f-head,"Sakkal Majalla","Segoe UI",sans-serif);font-size:.74rem;font-weight:600;line-height:1.6;color:var(--c-primary,#1b5e4b);background:rgba(27,94,75,.08);border:1px solid rgba(27,94,75,.28);border-radius:999px;padding:2px 12px}
+header .badge-done{color:#fdfaf2;background:rgba(253,250,242,.14);border-color:rgba(253,250,242,.4)}
+.news{margin:4px 0 20px;padding:12px 18px;background:var(--c-card,#fff);border:1px solid var(--c-line,rgba(44,42,38,.09));border-inline-start:3px solid var(--c-gold,#b08d3e);border-radius:12px}
+.news h2{margin:0 0 6px;font-family:var(--f-head,"Sakkal Majalla","Segoe UI",sans-serif);font-size:.95rem;color:var(--c-primary-dark,#123f33)}
+.news ul{margin:0;padding-inline-start:18px}
+.news li{margin:3px 0;line-height:1.8}
+.announce{box-sizing:border-box;width:min(100% - 40px,780px);margin:0 auto 18px;padding:14px 18px;background:rgba(27,94,75,.05);border:1px solid rgba(27,94,75,.22);border-radius:12px;line-height:1.9}
+.announce b{color:var(--c-primary-dark,#123f33)}
 </style>
 </head>
 <body>
@@ -162,12 +172,19 @@
 </header>
 
 <main>
+  <div class="news">
+    <h2>آخر الأخبار</h2>
+    <ul>
+      <li><b>اكتملت سلسلة «شرح الآجرومية»</b> — أعلن الشيخ ختام السلسلة في الدرس ٣٧ (تتمة التمارين الشاملة)، ومقرر المعهد يحوي ٣٧ درسًا لا غير. (٢٢ ديسمبر ٢٠٢٦)</li>
+      <li><b>مادةٌ جديدةٌ: «شرح الورقات»</b> — سلسلة شرح «الورقات» في أصول الفقه بشرح الشيخ الدكتور لبيب نجيب — من المقدمة في الأصول وما بعدها.</li>
+    </ul>
+  </div>
 
   <div class="section-title">الشروح المكتوبة</div>
   <div class="cards">
     <a class="card" href="sharh-ajjurumiyya.html">
       <span class="tag">نحو</span>
-      <h2>شرح الآجرومية</h2>
+      <h2>شرح الآجرومية <span class="badge-done">مكتملة</span></h2>
       <p>سلسلة «حقيبة المشجرات والتمرينات على الآجرومية ونظمها» بشرح الشيخ بشير الدماطي — من الكلام إلى التمارين الشاملة.</p>
       <div class="meta">٣٧ درسًا · ٩ أسابيع</div>
     </a>
@@ -175,16 +192,20 @@
       <span class="tag">فقه شافعي</span>
       <h2>شرح متن أبي شجاع</h2>
       <p>سلسلة شرح «مختصر أبي شجاع» بشرح الشيخ لبيب نجيب — من كتاب الطهارة إلى أبواب البيوع.</p>
-      <div class="meta">٤٠ درسًا · ٩ أسابيع</div>
+      <div class="meta">٤٥ درسًا · ١٠ أسابيع</div>
     </a>
-
     <a class="card" href="sharh-tadhkirat.html">
       <span class="tag">آداب طالب العلم</span>
       <h2>شرح تذكرة السامع والمتكلم</h2>
       <p>سلسلة شرح «تذكرة السامع والمتكلم في أدب العالم والمتعلم» بشرح الشيخ حسام لطفي — من قناة تميّز.</p>
-      <div class="meta">أربعة دروس · أسبوعان</div>
+      <div class="meta">٦ دروس · ٣ أسابيع</div>
     </a>
-  </div>
+    <a class="card" href="sharh-waraqat.html">
+      <span class="tag">أصول الفقه</span>
+      <h2>شرح الورقات</h2>
+      <p>سلسلة شرح «الورقات» في أصول الفقه بشرح الشيخ الدكتور لبيب نجيب — من المقدمة في الأصول وما بعدها.</p>
+      <div class="meta">٣ دروس · أسبوع واحد</div>
+    </a>  </div>
 
   <div class="section-title">التدريبات التعليمية</div>
   <div class="cards">
@@ -197,10 +218,15 @@
     <a class="card" href="tadreeb-abu-shuja.html">
       <span class="tag">فقه شافعي</span>
       <h2>التدريب الفقهي — شرح متن أبي شجاع</h2>
-      <p>سلسلة شرح مختصر أبي شجاع بشرح الشيخ لبيب نجيب، الدروس ٠١–٤٠، أسئلة متنوعة مع التصحيح الفوري.</p>
-      <div class="meta">٤٥٤ سؤالًا · ٤٠ درسًا</div>
+      <p>سلسلة شرح مختصر أبي شجاع بشرح الشيخ لبيب نجيب، الدروس ٠١–٤٥، أسئلة متنوعة مع التصحيح الفوري.</p>
+      <div class="meta">٥٠٩ سؤالًا · ٤٥ درسًا</div>
     </a>
-  </div>
+    <a class="card" href="tadreeb-waraqat.html">
+      <span class="tag">أصول الفقه</span>
+      <h2>التدريب الأصولي — شرح الورقات</h2>
+      <p>سلسلة شرح متن الورقات في أصول الفقه بشرح الشيخ الدكتور لبيب نجيب، الدروس ٠١–٠٣، أسئلة متنوعة مع التصحيح الفوري.</p>
+      <div class="meta">٣٣ سؤالًا · ٣ دروس</div>
+    </a>  </div>
 
 </main>
 
@@ -208,14 +234,6 @@
   <p class="dua">نسأل الله أن ينفع بها طلبة العلم</p>
   <p>تعمل الصفحات كاملة من المتصفح — لا تحتاج تسجيلًا ولا تثبيتًا</p>
 </footer>
-
-
-
-
-
-
-
-
 <!-- ✦ الجولة التعليمية (Tutor) -->
 <style>
 .tour-fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:9990;width:40px;height:40px;border-radius:50%;
@@ -369,6 +387,9 @@ document.addEventListener("keydown",function(e){
 });
 })();
 </script>
+
+</body>
+</html>
 
 </body>
 </html>
