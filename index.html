@@ -176,7 +176,6 @@ header .badge-done{color:#fdfaf2;background:rgba(253,250,242,.14);border-color:r
     <h2>آخر الأخبار</h2>
     <ul>
       <li><b>اكتملت سلسلة «شرح الآجرومية»</b> — أعلن الشيخ ختام السلسلة في الدرس ٣٧ (تتمة التمارين الشاملة)، ومقرر المعهد يحوي ٣٧ درسًا لا غير. (٢٢ ديسمبر ٢٠٢٦)</li>
-      <li><b>مادةٌ جديدةٌ: «شرح الورقات»</b> — سلسلة شرح «الورقات» في أصول الفقه بشرح الشيخ الدكتور لبيب نجيب — من المقدمة في الأصول وما بعدها.</li>
     </ul>
   </div>
 
@@ -259,7 +258,7 @@ header .badge-done{color:#fdfaf2;background:rgba(253,250,242,.14);border-color:r
 .tour-spot{position:fixed;border-radius:10px;box-shadow:0 0 0 9999px rgba(18,32,27,.55);border:2px solid var(--c-gold,#b08d3e);
   pointer-events:none;transition:all 200ms cubic-bezier(0.22,1,0.36,1)}
 .tour-card{position:fixed;z-index:9993;max-width:340px;background:var(--c-card,#fff);border:1px solid var(--c-line,rgba(44,42,38,.09));
-  border-radius:12px;padding:16px 18px;box-shadow:0 8px 24px rgba(0,0,0,.18);
+  border-radius:12px;padding:16px 18px;box-shadow:0 8px 24px rgba(0,0,0,.18);box-sizing:border-box;
   font-family:var(--f-body,"Amiri",serif);color:var(--c-text,#2c2a26)}
 .tour-card .tc-step{font-size:.78rem;color:var(--c-gold-ink,#8a6c25);font-family:var(--f-head,"Sakkal Majalla",sans-serif);margin-bottom:6px}
 .tour-card .tc-title{font-weight:600;font-size:1.1rem;color:var(--c-primary-dark,#123f33);margin-bottom:6px;line-height:1.5}
@@ -272,21 +271,26 @@ header .badge-done{color:#fdfaf2;background:rgba(253,250,242,.14);border-color:r
 .tour-card .tc-next{color:#fdfaf2;background:var(--c-primary,#1b5e4b);border:none}
 .tour-card .tc-next:hover{background:var(--c-primary-dark,#123f33)}
 .tour-card .tc-prev:disabled{opacity:.35;cursor:default}
+.tour-card button:focus-visible{outline:2px solid var(--c-gold,#b08d3e);outline-offset:2px}
+.tour-fab:focus-visible{outline:2px solid var(--c-gold,#b08d3e);outline-offset:2px}
 @media print{.tour-fab,.tour-banner,.tour-overlay{display:none!important}}
 </style>
 <script>
 (function(){
 "use strict";
-var STEPS=[{"title":"أهلًا بك في موقع التدريبات الشرعية","body":"موقع مذاكرةٍ ذاتيٍّ: شروحٌ مكتوبة وتدريباتٌ تفاعلية في الفقه والنحو — كلُّ شيءٍ يعملُ من المتصفحِ مباشرةً بلا تسجيلٍ ولا تثبيتٍ. خذ دقيقةً لتعرفَ مكانهُ كلَّ شيءٍ."},{"sel":".section-title","nth":0,"title":"١ · الشروح المكتوبة","body":"فهارسُ الدروسِ كاملةً بتنسيقٍ كتابيٍّ. وداخلَ كلِّ درسٍ ستجدُ بعدَ كلِّ جزئيةٍ صندوقَ «تدريبُ الجزئيّةِ»: اقرأْ ثمَّ طبِّقْ فورًا في نفسِ الصفحةِ دونَ خروجٍ."},{"sel":".section-title","nth":1,"title":"٢ · التدريبات الشاملة","body":"مئاتُ الأسئلةِ بتصحيحٍ فوريٍّ وتعليلٍ لكلِّ خيارٍ، مع فلترةٍ حسبَ الدرسِ وترتيبٍ عشوائيٍّ — وتقدُّمُكَ يُحفَظُ تلقائيًّا في متصفحِكَ."},{"sel":"footer","title":"بلا حسابٍ ولا تحميل","body":"الصفحاتُ كلُّها تعملُ من المتصفحِ حتى في الموبايلِ، ومجانيةٌ تمامًا. ولو احتجتَ هذه الجولةَ مرةً أخرى فزرُّ «دليلِ الاستخدامِ» موجودٌ دائمًا بزاويةِ الشاشةِ."}];
+var STEPS=[{"title":"أهلًا بك في موقع التدريبات الشرعية","body":"موقعُ مذاكرةٍ ذاتيٍّ: شروحٌ مكتوبةٌ وتدريباتٌ تفاعليةٌ في النحو والفقه الشافعي وآدابُ طالبِ العلم وأصولُ الفقه — كلُّ شيءٍ يعملُ من المتصفحِ مباشرةً بلا تسجيلٍ ولا تثبيتٍ. خذ دقيقةً لتعرفَ مكانهُ كلَّ شيءٍ."},{"sel":".news","title":"آخرُ الأخبارِ","body":"هنا يظهرُ ما جديدُ الموقعِ: سلسلةٌ اكتملتْ، أو مادةٌ جديدةٌ أُضيفتْ — مع تاريخِ الخبرِ."},{"sel":".section-title","nth":0,"title":"١ · الشروحُ المكتوبةُ","body":"بطاقةٌ لكلِّ مادةٍ: اضغطْها لتفتحَ فهرسَ دروسِها كاملةً بتنسيقٍ كتابيٍّ. ودروسُ موادِّ التدريبِ (النحو والفقه الشافعي وأصولُ الفقه) فيها بعدَ كلِّ جزئيةٍ صندوقُ «تدريبُ الجزئيّةِ»: اقرأْ ثمَّ طبِّقْ فورًا في نفسِ الصفحةِ دونَ خروجٍ."},{"sel":".badge-done","title":"شارةُ «مكتملة»","body":"تُوضَعُ على المادةِ التي اكتملتْ سلسلتُها، فتعرفَ أنَّ دروسَها كلَّها قد صدرتْ ولا منتظرَ بعدها."},{"sel":".section-title","nth":1,"title":"٢ · التدريباتُ الشاملةُ","body":"بطاقةٌ لكلِّ مادةٍ ذاتِ تدريبٍ: مئاتُ الأسئلةِ بتصحيحٍ فوريٍّ وتعليلٍ لكلِّ خيارٍ، مع فلترةٍ حسبَ الدرسِ وترتيبٍ عشوائيٍّ — وتقدُّمُكَ يُحفَظُ تلقائيًّا في متصفحِكَ."},{"sel":".tour-fab","title":"بلا حسابٍ ولا تحميل","body":"الصفحاتُ كلُّها تعملُ من المتصفحِ حتى في الموبايلِ، ومجانيةٌ تمامًا. ولو احتجتَ هذه الجولةَ مرةً أخرى فزرُّ «؟» — دليلُ الاستخدامِ — موجودٌ دائمًا بزاويةِ الشاشةِ."}];
 var KEY="tour-seen-index";
 var L={"dir":"rtl","lang":"ar","fab":"؟","fabLabel":"دليل الاستخدام","bannerTitle":"أول مرة معك؟","bannerBody":"خذ جولةً سريعةً (أقل من دقيقة) تعرّفك بكل ما في الصفحة.","bannerStart":"ابدأ الجولة","bannerLater":"لاحقًا","skip":"تخطي الجولة","prev":"السابق","next":"التالي","done":"إنهاء","stepFmt":"الخطوة {n} من {t}"};
-var cur=0,active=false,els={};
+var AR="٠١٢٣٤٥٦٧٨٩",M=12,GAP=14,PAD=6;
+var cur=0,active=false,els={},curTarget=null,placeTok=0,raf=0;
+var reduced=false;try{reduced=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);}catch(e){}
+function num(n){return L.dir==="rtl"?String(n).replace(/\d/g,function(d){return AR.charAt(+d);}):String(n);}
 function h(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
 function markSeen(){try{localStorage.setItem(KEY,"1");}catch(e){}}
 function removeBanner(){var b=document.querySelector(".tour-banner");if(b)b.remove();}
 
 /* زر الدليل الدائم */
-var fab=h("button","tour-fab",L.fab);fab.title=L.fabLabel;fab.setAttribute("aria-label",L.fabLabel);
+var fab=h("button","tour-fab",L.fab);fab.type="button";fab.title=L.fabLabel;fab.setAttribute("aria-label",L.fabLabel);
 fab.onclick=function(){removeBanner();start();};document.body.appendChild(fab);
 
 /* بانر أول زيارة */
@@ -308,14 +312,14 @@ function target(step){
 function build(){
   var ov=h("div","tour-overlay");
   ov.appendChild(h("div","tour-spot"));
-  var card=h("div","tour-card");card.dir=L.dir;card.lang=L.lang;
+  var card=h("div","tour-card");card.dir=L.dir;card.lang=L.lang;card.setAttribute("role","dialog");card.tabIndex=-1;
   ov.appendChild(card);
   document.body.appendChild(ov);
   els.ov=ov;els.spot=ov.querySelector(".tour-spot");els.card=card;
 }
 function render(){
   els.card.innerHTML=
-    '<div class="tc-step">'+L.stepFmt.replace("{n}",cur+1).replace("{t}",STEPS.length)+'</div>'+
+    '<div class="tc-step">'+L.stepFmt.replace("{n}",num(cur+1)).replace("{t}",num(STEPS.length))+'</div>'+
     '<div class="tc-title">'+STEPS[cur].title+'</div>'+
     '<div class="tc-body">'+STEPS[cur].body+'</div>'+
     '<div class="tc-nav">'+
@@ -325,45 +329,88 @@ function render(){
     '</div>';
   els.card.querySelector(".tc-skip").onclick=end;
   els.card.querySelector(".tc-prev").onclick=function(){if(cur>0){cur--;show();}};
-  els.card.querySelector(".tc-next").onclick=function(){if(cur<STEPS.length-1){cur++;show();}else end();};
+  var nx=els.card.querySelector(".tc-next");
+  nx.onclick=function(){if(cur<STEPS.length-1){cur++;show();}else end();};
+  /* التركيز على «التالي» كي تعمل لوحة المفاتيح داخل البطاقة بلا تمرير للصفحة */
+  try{nx.focus({preventScroll:true});}catch(e){try{nx.focus();}catch(e2){}}
 }
-function positionCard(rect){
-  var vw=window.innerWidth,vh=window.innerHeight,gap=14;
-  if(!rect){
-    var cw=els.card.offsetWidth,ch=els.card.offsetHeight;
-    els.card.style.left=Math.max(12,(vw-cw)/2)+"px";
-    els.card.style.top=Math.max(12,(vh-ch)/2)+"px";
-    return;
+/* يضبط الضوء والبطاقة على موضع الهدف الحالي (يُستدعى بعد استقرار التمرير وعند تمرير المستخدم أو تغيّر حجم النافذة).
+   الضوء = الجزء الظاهر من الهدف؛ والبطاقة لا تغطيه: تحت الهدف أو فوقه، وفي الشاشات الضيقة شريطٌ أسفل الشاشة (أو أعلاها إن كان الهدف أسفلها).
+   بعد التمرير للهدف (لا عند تمرير المستخدم) إن لم يتسع الهدفُ والبطاقةُ في الشاشة معًا حُرِّكت الصفحة قليلًا ليستريحا معًا. */
+function align(follow){
+  var vw=window.innerWidth,vh=window.innerHeight;
+  els.spot.style.transition=follow?"none":"";
+  els.card.style.width="";els.card.style.left="";els.card.style.top="";
+  var r=null;
+  if(curTarget){
+    r=curTarget.getBoundingClientRect();
+    if(r.width||r.height){
+      var narrow=vw<600,cw,ch,left,top;
+      if(narrow){
+        cw=Math.min(340,vw-2*M);els.card.style.width=cw+"px";ch=els.card.offsetHeight;
+        top=vh-ch-M;
+        /* الهدف يستريح فوق البطاقة لو رُفع قليلًا (صفحة طويلة): ارفعه */
+        if(!follow&&r.bottom+PAD+GAP>top&&r.height+2*PAD+GAP+M<=top){
+          window.scrollBy(0,r.bottom+PAD+GAP-top);
+          r=curTarget.getBoundingClientRect();
+        }
+        var y0=Math.max(r.top-PAD,M),y1=Math.min(r.bottom+PAD,vh-M);
+        if(y1>top-GAP&&y0>ch+GAP+M+PAD)top=M;
+        if(top===M)y0=Math.max(y0,top+ch+GAP);else y1=Math.min(y1,top-GAP);
+        left=(vw-cw)/2;
+      }else{
+        cw=els.card.offsetWidth;ch=els.card.offsetHeight;
+        var below=r.bottom+GAP,above=r.top-GAP-ch,y0=Math.max(r.top-PAD,M),y1=Math.min(r.bottom+PAD,vh-M);
+        /* لا يتسعان معًا والهدف في وسط الشاشة: حاذِه بأعلاها (إن أمكن التمرير) فيتسع تحته */
+        if(!follow&&below+ch+M>vh&&above<M&&r.height+ch+GAP+2*M<=vh&&r.top-M>1){
+          window.scrollBy(0,r.top-M);
+          r=curTarget.getBoundingClientRect();
+          below=r.bottom+GAP;above=r.top-GAP-ch;y0=Math.max(r.top-PAD,M);y1=Math.min(r.bottom+PAD,vh-M);
+        }
+        if(below+ch+M<=vh)top=below;
+        else if(above>=M)top=above;
+        else{ /* لا مكان فوق ولا تحت: البطاقة أسفل الشاشة والضوء على الجزء الظاهر فوقها، فإن لم يبقَ منه شيء فالبطاقة أعلاها */
+          top=vh-ch-M;
+          if(y1-top+GAP<40){top=M;y0=Math.max(y0,top+ch+GAP);}else y1=Math.min(y1,top-GAP);
+        }
+        left=Math.min(Math.max(M,r.left+r.width/2-cw/2),Math.max(M,vw-cw-M));
+      }
+      if(y1-y0>=8){
+        els.spot.style.display="block";
+        els.spot.style.left=(r.left-PAD)+"px";els.spot.style.top=y0+"px";
+        els.spot.style.width=(r.width+2*PAD)+"px";els.spot.style.height=(y1-y0)+"px";
+      }else els.spot.style.display="none";
+      els.card.style.left=left+"px";els.card.style.top=top+"px";
+      return;
+    }
   }
-  var x=rect.left,y=rect.top,w=rect.width,hh=rect.height;
-  els.card.style.left="";els.card.style.top="";
-  var cw=els.card.offsetWidth,ch=els.card.offsetHeight;
-  var below=y+hh+gap+ch+20<vh;
-  var top=below?y+hh+gap:y-gap-ch;
-  top=Math.min(Math.max(12,top),Math.max(12,vh-ch-12));
-  var left=x+w/2-cw/2;
-  left=Math.min(Math.max(12,left),Math.max(12,vw-cw-12));
-  els.card.style.left=left+"px";els.card.style.top=top+"px";
+  els.spot.style.display="none";
+  cw=els.card.offsetWidth;ch=els.card.offsetHeight;
+  els.card.style.left=Math.max(M,(vw-cw)/2)+"px";els.card.style.top=Math.max(M,(vh-ch)/2)+"px";
 }
-var placeTok=0;
+function scrollTo(t){
+  var vh=window.innerHeight,r=t.getBoundingClientRect();
+  var tall=r.height>vh*0.6; /* الهدف أطول من الشاشة: يُحاذى بأعلاها كي يُرى أوله */
+  try{t.scrollIntoView({behavior:reduced?"auto":"smooth",block:tall?"start":"center"});}
+  catch(e){try{t.scrollIntoView();}catch(e2){}}
+}
 function place(step){
-  var t=target(step);
+  curTarget=target(step);
   render();
   var tok=++placeTok;
-  if(t){
-    if(t.scrollIntoView)t.scrollIntoView({behavior:"smooth",block:"center"});
-    setTimeout(function(){
-      if(tok!==placeTok||!active)return;
-      var r=t.getBoundingClientRect();
-      els.spot.style.display="block";
-      els.spot.style.left=(r.left-6)+"px";els.spot.style.top=(r.top-6)+"px";
-      els.spot.style.width=(r.width+12)+"px";els.spot.style.height=(r.height+12)+"px";
-      positionCard(r);
-    },320);
-  }else{
-    els.spot.style.display="none";
-    positionCard(null);
-  }
+  els.spot.style.display="none";
+  if(!curTarget){align(false);return;}
+  scrollTo(curTarget);
+  /* انتظار استقرار التمرير السلس (لا وقت ثابت: الصفحة الطويلة تتمدد) ثم الضبط */
+  var last=null,stable=0,waited=0;
+  (function poll(){
+    if(tok!==placeTok||!active)return;
+    var y=window.pageYOffset;
+    if(last!==null&&Math.abs(y-last)<0.5)stable++;else stable=0;
+    last=y;waited+=40;
+    if(stable>=2||waited>=1600){align(false);return;}
+    setTimeout(poll,40);
+  })();
 }
 function show(){
   place(STEPS[cur]);
@@ -371,12 +418,17 @@ function show(){
 function start(){
   if(active)return;active=true;cur=0;
   build();els.ov.classList.add("on");show();
-  window.addEventListener("resize",onR);
+  window.addEventListener("resize",onSR);
+  window.addEventListener("scroll",onSR,{passive:true});
 }
-function onR(){if(active)show();}
+function onSR(){ /* تمرير المستخدم أو تغيّر الحجم: الضوء يتبع الهدف */
+  if(!active||raf)return;
+  raf=requestAnimationFrame(function(){raf=0;if(active)align(true);});
+}
 function end(){
-  active=false;markSeen();
-  window.removeEventListener("resize",onR);
+  active=false;markSeen();placeTok++;
+  window.removeEventListener("resize",onSR);
+  window.removeEventListener("scroll",onSR);
   if(els.ov)els.ov.remove();
 }
 document.addEventListener("keydown",function(e){
@@ -387,9 +439,6 @@ document.addEventListener("keydown",function(e){
 });
 })();
 </script>
-
-</body>
-</html>
 
 </body>
 </html>

@@ -66,6 +66,8 @@ body{
 /* ====== شريط الأدوات ====== */
 .toolbar{margin:22px 0 14px; display:flex; flex-wrap:wrap; gap:8px; align-items:center}
 .toolbar .lbl{font-family:var(--f-head);font-size:.85rem;color:var(--g);margin-inline-end:4px}
+.toolbar .selinfo{font-family:var(--f-head);font-size:.85rem;color:var(--ink-soft);margin-inline-end:4px}
+.toolbar .selinfo[hidden]{display:none}
 .chip{
   font-family:var(--f-head); font-size:.82rem; cursor:pointer; user-select:none;
   border:1px solid var(--line); background:var(--paper); color:var(--ink-soft);
@@ -243,7 +245,8 @@ a.srcbtn:hover{background:var(--g3)}
   </div>
 
   <nav class="toolbar" id="toolbar">
-    <span class="lbl">النطاق:</span>
+    <span class="lbl" title="اختر درسًا واحدًا أو أكثر (مع Shift يُحدَّد مدى بين درسين)">النطاق:</span>
+    <span class="selinfo" id="selInfo" hidden aria-live="polite"></span>
     <!-- chips تُبنى بالجافاسكربت -->
     <span class="spacer"></span>
     <button class="mini-btn" id="btnShuffle" title="خلط ترتيب الأسئلة">ترتيبٌ عشوائيٌّ: مغلق</button>
@@ -315,6 +318,10 @@ const QS = [
 /* ====== أدوات مساعدة ====== */
 const AR = "٠١٢٣٤٥٦٧٨٩";
 function arNum(n){ return String(n).replace(/\d/g, d => AR[+d]); }
+/* عددٌ عربيٌّ بمفرده ومثناه وجمعه: ١ درس · ٢ درسان · ٥ دروس · ٤٥ درسًا */
+function countAr(n, one, two, few, many){
+  return arNum(n) + " " + (n === 1 ? one : n === 2 ? two : (n % 100) >= 11 ? many : few);
+}
 function $(id){ return document.getElementById(id); }
 let firstRender = true;
 function scrollCard(sel){
@@ -337,11 +344,11 @@ const LETTERS = ["أ","ب","ج","د"];
 const STORE_KEY = "train-usul-waraqat";
 const LMAX = Math.max.apply(null, Object.keys(LESSONS).map(Number));
 let S = {
-  filter: "all",     /* "all" أو رقم الدرس */
+  filter: [],        /* أرقام الدروس المختارة معًا؛ فراغ = كل الدروس */
   shuffle: false,
   order: [],         /* فهارس الأسئلة الجارية */
   pos: 0,
-  ans: {}            /* idx -> {c: رقم الخيار أو -1 للتخطي, ok} */
+  ans: {}            /* idx -> {c: رقم الخيار أو -1 للتخطي, ok} — يُحفظ لكل سؤال مهما تغيّر النطاق */
 };
 
 
@@ -359,9 +366,16 @@ function optPerm(qi, n){
   }
   return idx;
 }
+/** الاختيار مخزَّنًا دائمًا مصفوفة أرقام مرتبة بلا تكرار (القديم "all" أو رقم واحد يُقرأ كذلك) */
+function normFilter(v){
+  if(Array.isArray(v)) return [...new Set(v.map(Number).filter(Number.isFinite))].sort((a, b) => a - b);
+  if(v == null || v === "all") return [];
+  return Number.isFinite(+v) ? [+v] : [];
+}
+function allLessons(){ const a = []; for(let l = 1; l <= LMAX; l++) a.push(l); return a; }
 function buildOrder(){
   const list = [];
-  QS.forEach((q, i)=>{ if(S.filter === "all" || q.l === S.filter) list.push(i); });
+  QS.forEach((q, i)=>{ if(!S.filter.length || S.filter.includes(q.l)) list.push(i); });
   if(S.shuffle){
     for(let i = list.length - 1; i > 0; i--){
       const j = Math.floor(Math.random() * (i + 1));
@@ -369,9 +383,7 @@ function buildOrder(){
     }
   }
   S.order = list;
-  /* احذف إجابات الأسئلة التي خرجت من النطاق الحالي حفظًا للاتساق عند الحساب */
-  const inSet = new Set(list);
-  Object.keys(S.ans).forEach(k => { if(!inSet.has(+k)) delete S.ans[k]; });
+  /* إجاباتُ بقيةِ الدروس تبقى محفوظةً: تغييرُ النطاقِ لا يمحو تقدُّمَ درسٍ آخر، والنتائج تُحسب من النطاقِ الجاري فقط */
   S.pos = 0;
 }
 function save(){
@@ -382,28 +394,56 @@ function load(){
     const raw = localStorage.getItem(STORE_KEY);
     if(!raw) return false;
     const o = JSON.parse(raw);
-    if(o && Array.isArray(o.order) && o.order.every(i => QS[i])) { S = o; return true; }
+    if(o && Array.isArray(o.order) && o.order.every(i => QS[i])) { S = o; S.filter = normFilter(o.filter); return true; }
   }catch(e){}
   return false;
 }
 
-/* ====== شريط النطاق ====== */
+/* ====== شريط النطاق: درسٌ واحدٌ أو عدّةُ دروسٍ معًا ====== */
+let lastChip = null;   /* آخر شريحةٍ ضُغطت — مع Shift تُحدَّد الرقائقُ بينها وبين الجديدة */
+function setScope(sel){
+  const a = allLessons();
+  if(!sel.length || a.every(l => sel.includes(l))) sel = [];   /* لا شيءَ أو كلُّ شيءٍ = كل الدروس */
+  S.filter = sel.slice().sort((x, y) => x - y);
+  buildOrder(); save(); render();
+}
+function toggleLesson(l, range){
+  let sel = S.filter.slice();
+  if(range && lastChip != null && lastChip !== l){
+    const a = Math.min(l, lastChip), b = Math.max(l, lastChip);
+    for(let i = a; i <= b; i++) if(!sel.includes(i)) sel.push(i);
+  } else if(sel.includes(l)) sel = sel.filter(x => x !== l);
+  else sel.push(l);
+  lastChip = l;
+  setScope(sel);
+}
 function buildChips(){
   const bar = $("toolbar");
   bar.querySelectorAll(".chip").forEach(c => c.remove());
-  const mk = (key, label) => {
+  const mk = (label, on, title) => {
     const c = document.createElement("button");
-    c.className = "chip" + (String(S.filter) === String(key) ? " on" : "");
+    c.type = "button";
+    c.className = "chip" + (on ? " on" : "");
     c.textContent = label;
-    c.onclick = () => { S.filter = key; buildOrder(); save(); render(); };
+    c.title = title;
+    c.setAttribute("aria-pressed", on ? "true" : "false");
     return c;
   };
   const anchor = bar.querySelector(".spacer");
-  bar.insertBefore(mk("all", "كل الدروس (" + arNum(QS.length) + ")"), anchor);
+  const all = mk("كل الدروس (" + arNum(QS.length) + ")", !S.filter.length, "التدريب على أسئلة الدروس كلها");
+  all.onclick = () => { lastChip = null; setScope([]); };
+  bar.insertBefore(all, anchor);
   for(let l = 1; l <= LMAX; l++){
     const n = QS.filter(q => q.l === l).length;
-    bar.insertBefore(mk(l, "الدرس " + LESSONS[l].n + ": " + LESSONS[l].name + " (" + arNum(n) + ")"), anchor);
+    const c = mk("الدرس " + LESSONS[l].n + ": " + LESSONS[l].name + " (" + arNum(n) + ")", S.filter.includes(l), "اضغط لتختار هذا الدرس أو تلغي اختياره (مع Shift: تحديد مدى)");
+    c.onclick = (e) => toggleLesson(l, e.shiftKey);
+    bar.insertBefore(c, anchor);
   }
+  const info = $("selInfo");
+  if(S.filter.length){
+    info.textContent = countAr(S.filter.length, "درس", "درسان", "دروس", "درسًا") + " · " + countAr(S.order.length, "سؤال", "سؤالان", "أسئلة", "سؤالًا");
+    info.hidden = false;
+  } else info.hidden = true;
 }
 
 /* ====== عرض سؤال ====== */
@@ -646,7 +686,7 @@ $("btnShuffle").onclick = ()=>{
 $("btnReset").onclick = ()=>{
   if(!confirm("سيمحَثُ كلُّ تقدُّمِك ويبدأُ التدريبَ من أولِه — أتودُّ المتابعةَ؟")) return;
   try{ localStorage.removeItem(STORE_KEY); }catch(e){}
-  S = { filter:"all", shuffle:false, order:[], pos:0, ans:{} };
+  S = { filter:[], shuffle:false, order:[], pos:0, ans:{} };
   $("btnShuffle").textContent = "ترتيبٌ عشوائيٌّ: مغلق";
   $("btnShuffle").classList.remove("on");
   buildOrder(); render();
@@ -679,7 +719,7 @@ document.addEventListener("keydown", e=>{
     $("btnDiscard").onclick = ()=>{
       try{ localStorage.removeItem(STORE_KEY); }catch(e){}
       $("resumeBar").hidden = true;
-      S = { filter:"all", shuffle:false, order:[], pos:0, ans:{} };
+      S = { filter:[], shuffle:false, order:[], pos:0, ans:{} };
       $("btnShuffle").textContent = "ترتيبٌ عشوائيٌّ: مغلق";
       $("btnShuffle").classList.remove("on");
       buildOrder(); render();
@@ -715,7 +755,7 @@ document.addEventListener("keydown", e=>{
 .tour-spot{position:fixed;border-radius:10px;box-shadow:0 0 0 9999px rgba(18,32,27,.55);border:2px solid var(--c-gold,#b08d3e);
   pointer-events:none;transition:all 200ms cubic-bezier(0.22,1,0.36,1)}
 .tour-card{position:fixed;z-index:9993;max-width:340px;background:var(--c-card,#fff);border:1px solid var(--c-line,rgba(44,42,38,.09));
-  border-radius:12px;padding:16px 18px;box-shadow:0 8px 24px rgba(0,0,0,.18);
+  border-radius:12px;padding:16px 18px;box-shadow:0 8px 24px rgba(0,0,0,.18);box-sizing:border-box;
   font-family:var(--f-body,"Amiri",serif);color:var(--c-text,#2c2a26)}
 .tour-card .tc-step{font-size:.78rem;color:var(--c-gold-ink,#8a6c25);font-family:var(--f-head,"Sakkal Majalla",sans-serif);margin-bottom:6px}
 .tour-card .tc-title{font-weight:600;font-size:1.1rem;color:var(--c-primary-dark,#123f33);margin-bottom:6px;line-height:1.5}
@@ -728,21 +768,26 @@ document.addEventListener("keydown", e=>{
 .tour-card .tc-next{color:#fdfaf2;background:var(--c-primary,#1b5e4b);border:none}
 .tour-card .tc-next:hover{background:var(--c-primary-dark,#123f33)}
 .tour-card .tc-prev:disabled{opacity:.35;cursor:default}
+.tour-card button:focus-visible{outline:2px solid var(--c-gold,#b08d3e);outline-offset:2px}
+.tour-fab:focus-visible{outline:2px solid var(--c-gold,#b08d3e);outline-offset:2px}
 @media print{.tour-fab,.tour-banner,.tour-overlay{display:none!important}}
 </style>
 <script>
 (function(){
 "use strict";
-var STEPS=[{"title":"التدريبُ الأصوليُّ التفاعلي","body":"٣٣ سؤالًا بتصحيحٍ فوريٍّ. اخترْ إجابتَكَ فيظهرُ لكَ الصوابُ والخطأُ معَ تعليلِ كلِّ خيارٍ ومصدرِ المراجعةِ منَ الدرسِ."},{"sel":".how","title":"طريقةُ الإجابة","body":"اخترْ خيارًا فيُصحَّحْ فورًا أمامَكَ، وإنْ شئتَ «تخطَّ وأظهرِ الصوابَ». ومعَ كلِّ سؤالٍ زرُّ مشاهدةِ الدرسِ على يوتيوب."},{"sel":"#toolbar","title":"فلترةُ النطاق","body":"من شريطِ «النطاقِ» اخترْ درسًا بعينِهِ أو كلَّ الدروسِ — عدَّادُ كلِّ شريحةٍ يُظهرُ عددَ أسئلتِها."},{"sel":"#btnShuffle","title":"الترتيبُ العشوائيُّ","body":"زرٌّ يبعثرُ ترتيبَ الأسئلةِ — وترتيبُ الخياراتِ داخلَ كلِّ سؤالٍ مبدَّدٌ أصلًا حتى لا تحفظَ مواضعَ الإجاباتِ."},{"sel":".foot","title":"تقدُّمُكَ محفوظٌ","body":"يُحفَظُ تقدُّمُكَ تلقائيًّا في متصفحِكَ وتستأنفُهُ لاحقًا. وفي النهايةِ شاشةُ نتائجَ بأدائِكَ حسبَ الدرسِ والمهارةِ، مع زرِّ إعادةِ الأخطاءِ وحدَها."}];
+var STEPS=[{"title":"التدريبُ الأصوليُّ التفاعلي","body":"٣٣ سؤالًا بتصحيحٍ فوريٍّ. اخترْ إجابتَكَ فيظهرُ لكَ الصوابُ والخطأُ معَ تعليلِ كلِّ خيارٍ ومصدرِ المراجعةِ منَ الدرسِ."},{"sel":".how","title":"طريقةُ الإجابة","body":"اخترْ خيارًا فيُصحَّحْ فورًا أمامَكَ، وإنْ شئتَ «تخطَّ وأظهرِ الصوابَ». ومعَ كلِّ سؤالٍ زرٌّ يوصِّلُكَ إلى درسِهِ."},{"sel":"#toolbar","title":"فلترةُ النطاق","body":"من شريطِ «النطاقِ» اخترْ درسًا واحدًا أو عدَّةَ دروسٍ معًا (اضغطْ كلَّ شريحةٍ تريدُها فتثبتَ)، أو «كلَّ الدروسِ». الرقمُ بين القوسينِ عددُ أسئلتِها، وبجانبِ «النطاقِ» عددُ ما اخترتَه."},{"sel":"#btnShuffle","title":"الترتيبُ العشوائيُّ","body":"زرٌّ يبعثرُ ترتيبَ الأسئلةِ — وترتيبُ الخياراتِ داخلَ كلِّ سؤالٍ مبدَّدٌ أصلًا حتى لا تحفظَ مواضعَ الإجاباتِ."},{"sel":".foot","title":"تقدُّمُكَ محفوظٌ","body":"يُحفَظُ تقدُّمُكَ تلقائيًّا في متصفحِكَ وتستأنفُهُ لاحقًا. وفي النهايةِ شاشةُ نتائجَ بأدائِكَ حسبَ الدرسِ والمهارةِ، مع زرِّ إعادةِ الأخطاءِ وحدَها."}];
 var KEY="tour-seen-train-usul";
 var L={"dir":"rtl","lang":"ar","fab":"؟","fabLabel":"دليل الاستخدام","bannerTitle":"أول مرة معك؟","bannerBody":"خذ جولةً سريعةً (أقل من دقيقة) تعرّفك بكل ما في الصفحة.","bannerStart":"ابدأ الجولة","bannerLater":"لاحقًا","skip":"تخطي الجولة","prev":"السابق","next":"التالي","done":"إنهاء","stepFmt":"الخطوة {n} من {t}"};
-var cur=0,active=false,els={};
+var AR="٠١٢٣٤٥٦٧٨٩",M=12,GAP=14,PAD=6;
+var cur=0,active=false,els={},curTarget=null,placeTok=0,raf=0;
+var reduced=false;try{reduced=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);}catch(e){}
+function num(n){return L.dir==="rtl"?String(n).replace(/\d/g,function(d){return AR.charAt(+d);}):String(n);}
 function h(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
 function markSeen(){try{localStorage.setItem(KEY,"1");}catch(e){}}
 function removeBanner(){var b=document.querySelector(".tour-banner");if(b)b.remove();}
 
 /* زر الدليل الدائم */
-var fab=h("button","tour-fab",L.fab);fab.title=L.fabLabel;fab.setAttribute("aria-label",L.fabLabel);
+var fab=h("button","tour-fab",L.fab);fab.type="button";fab.title=L.fabLabel;fab.setAttribute("aria-label",L.fabLabel);
 fab.onclick=function(){removeBanner();start();};document.body.appendChild(fab);
 
 /* بانر أول زيارة */
@@ -764,14 +809,14 @@ function target(step){
 function build(){
   var ov=h("div","tour-overlay");
   ov.appendChild(h("div","tour-spot"));
-  var card=h("div","tour-card");card.dir=L.dir;card.lang=L.lang;
+  var card=h("div","tour-card");card.dir=L.dir;card.lang=L.lang;card.setAttribute("role","dialog");card.tabIndex=-1;
   ov.appendChild(card);
   document.body.appendChild(ov);
   els.ov=ov;els.spot=ov.querySelector(".tour-spot");els.card=card;
 }
 function render(){
   els.card.innerHTML=
-    '<div class="tc-step">'+L.stepFmt.replace("{n}",cur+1).replace("{t}",STEPS.length)+'</div>'+
+    '<div class="tc-step">'+L.stepFmt.replace("{n}",num(cur+1)).replace("{t}",num(STEPS.length))+'</div>'+
     '<div class="tc-title">'+STEPS[cur].title+'</div>'+
     '<div class="tc-body">'+STEPS[cur].body+'</div>'+
     '<div class="tc-nav">'+
@@ -781,45 +826,88 @@ function render(){
     '</div>';
   els.card.querySelector(".tc-skip").onclick=end;
   els.card.querySelector(".tc-prev").onclick=function(){if(cur>0){cur--;show();}};
-  els.card.querySelector(".tc-next").onclick=function(){if(cur<STEPS.length-1){cur++;show();}else end();};
+  var nx=els.card.querySelector(".tc-next");
+  nx.onclick=function(){if(cur<STEPS.length-1){cur++;show();}else end();};
+  /* التركيز على «التالي» كي تعمل لوحة المفاتيح داخل البطاقة بلا تمرير للصفحة */
+  try{nx.focus({preventScroll:true});}catch(e){try{nx.focus();}catch(e2){}}
 }
-function positionCard(rect){
-  var vw=window.innerWidth,vh=window.innerHeight,gap=14;
-  if(!rect){
-    var cw=els.card.offsetWidth,ch=els.card.offsetHeight;
-    els.card.style.left=Math.max(12,(vw-cw)/2)+"px";
-    els.card.style.top=Math.max(12,(vh-ch)/2)+"px";
-    return;
+/* يضبط الضوء والبطاقة على موضع الهدف الحالي (يُستدعى بعد استقرار التمرير وعند تمرير المستخدم أو تغيّر حجم النافذة).
+   الضوء = الجزء الظاهر من الهدف؛ والبطاقة لا تغطيه: تحت الهدف أو فوقه، وفي الشاشات الضيقة شريطٌ أسفل الشاشة (أو أعلاها إن كان الهدف أسفلها).
+   بعد التمرير للهدف (لا عند تمرير المستخدم) إن لم يتسع الهدفُ والبطاقةُ في الشاشة معًا حُرِّكت الصفحة قليلًا ليستريحا معًا. */
+function align(follow){
+  var vw=window.innerWidth,vh=window.innerHeight;
+  els.spot.style.transition=follow?"none":"";
+  els.card.style.width="";els.card.style.left="";els.card.style.top="";
+  var r=null;
+  if(curTarget){
+    r=curTarget.getBoundingClientRect();
+    if(r.width||r.height){
+      var narrow=vw<600,cw,ch,left,top;
+      if(narrow){
+        cw=Math.min(340,vw-2*M);els.card.style.width=cw+"px";ch=els.card.offsetHeight;
+        top=vh-ch-M;
+        /* الهدف يستريح فوق البطاقة لو رُفع قليلًا (صفحة طويلة): ارفعه */
+        if(!follow&&r.bottom+PAD+GAP>top&&r.height+2*PAD+GAP+M<=top){
+          window.scrollBy(0,r.bottom+PAD+GAP-top);
+          r=curTarget.getBoundingClientRect();
+        }
+        var y0=Math.max(r.top-PAD,M),y1=Math.min(r.bottom+PAD,vh-M);
+        if(y1>top-GAP&&y0>ch+GAP+M+PAD)top=M;
+        if(top===M)y0=Math.max(y0,top+ch+GAP);else y1=Math.min(y1,top-GAP);
+        left=(vw-cw)/2;
+      }else{
+        cw=els.card.offsetWidth;ch=els.card.offsetHeight;
+        var below=r.bottom+GAP,above=r.top-GAP-ch,y0=Math.max(r.top-PAD,M),y1=Math.min(r.bottom+PAD,vh-M);
+        /* لا يتسعان معًا والهدف في وسط الشاشة: حاذِه بأعلاها (إن أمكن التمرير) فيتسع تحته */
+        if(!follow&&below+ch+M>vh&&above<M&&r.height+ch+GAP+2*M<=vh&&r.top-M>1){
+          window.scrollBy(0,r.top-M);
+          r=curTarget.getBoundingClientRect();
+          below=r.bottom+GAP;above=r.top-GAP-ch;y0=Math.max(r.top-PAD,M);y1=Math.min(r.bottom+PAD,vh-M);
+        }
+        if(below+ch+M<=vh)top=below;
+        else if(above>=M)top=above;
+        else{ /* لا مكان فوق ولا تحت: البطاقة أسفل الشاشة والضوء على الجزء الظاهر فوقها، فإن لم يبقَ منه شيء فالبطاقة أعلاها */
+          top=vh-ch-M;
+          if(y1-top+GAP<40){top=M;y0=Math.max(y0,top+ch+GAP);}else y1=Math.min(y1,top-GAP);
+        }
+        left=Math.min(Math.max(M,r.left+r.width/2-cw/2),Math.max(M,vw-cw-M));
+      }
+      if(y1-y0>=8){
+        els.spot.style.display="block";
+        els.spot.style.left=(r.left-PAD)+"px";els.spot.style.top=y0+"px";
+        els.spot.style.width=(r.width+2*PAD)+"px";els.spot.style.height=(y1-y0)+"px";
+      }else els.spot.style.display="none";
+      els.card.style.left=left+"px";els.card.style.top=top+"px";
+      return;
+    }
   }
-  var x=rect.left,y=rect.top,w=rect.width,hh=rect.height;
-  els.card.style.left="";els.card.style.top="";
-  var cw=els.card.offsetWidth,ch=els.card.offsetHeight;
-  var below=y+hh+gap+ch+20<vh;
-  var top=below?y+hh+gap:y-gap-ch;
-  top=Math.min(Math.max(12,top),Math.max(12,vh-ch-12));
-  var left=x+w/2-cw/2;
-  left=Math.min(Math.max(12,left),Math.max(12,vw-cw-12));
-  els.card.style.left=left+"px";els.card.style.top=top+"px";
+  els.spot.style.display="none";
+  cw=els.card.offsetWidth;ch=els.card.offsetHeight;
+  els.card.style.left=Math.max(M,(vw-cw)/2)+"px";els.card.style.top=Math.max(M,(vh-ch)/2)+"px";
 }
-var placeTok=0;
+function scrollTo(t){
+  var vh=window.innerHeight,r=t.getBoundingClientRect();
+  var tall=r.height>vh*0.6; /* الهدف أطول من الشاشة: يُحاذى بأعلاها كي يُرى أوله */
+  try{t.scrollIntoView({behavior:reduced?"auto":"smooth",block:tall?"start":"center"});}
+  catch(e){try{t.scrollIntoView();}catch(e2){}}
+}
 function place(step){
-  var t=target(step);
+  curTarget=target(step);
   render();
   var tok=++placeTok;
-  if(t){
-    if(t.scrollIntoView)t.scrollIntoView({behavior:"smooth",block:"center"});
-    setTimeout(function(){
-      if(tok!==placeTok||!active)return;
-      var r=t.getBoundingClientRect();
-      els.spot.style.display="block";
-      els.spot.style.left=(r.left-6)+"px";els.spot.style.top=(r.top-6)+"px";
-      els.spot.style.width=(r.width+12)+"px";els.spot.style.height=(r.height+12)+"px";
-      positionCard(r);
-    },320);
-  }else{
-    els.spot.style.display="none";
-    positionCard(null);
-  }
+  els.spot.style.display="none";
+  if(!curTarget){align(false);return;}
+  scrollTo(curTarget);
+  /* انتظار استقرار التمرير السلس (لا وقت ثابت: الصفحة الطويلة تتمدد) ثم الضبط */
+  var last=null,stable=0,waited=0;
+  (function poll(){
+    if(tok!==placeTok||!active)return;
+    var y=window.pageYOffset;
+    if(last!==null&&Math.abs(y-last)<0.5)stable++;else stable=0;
+    last=y;waited+=40;
+    if(stable>=2||waited>=1600){align(false);return;}
+    setTimeout(poll,40);
+  })();
 }
 function show(){
   place(STEPS[cur]);
@@ -827,12 +915,17 @@ function show(){
 function start(){
   if(active)return;active=true;cur=0;
   build();els.ov.classList.add("on");show();
-  window.addEventListener("resize",onR);
+  window.addEventListener("resize",onSR);
+  window.addEventListener("scroll",onSR,{passive:true});
 }
-function onR(){if(active)show();}
+function onSR(){ /* تمرير المستخدم أو تغيّر الحجم: الضوء يتبع الهدف */
+  if(!active||raf)return;
+  raf=requestAnimationFrame(function(){raf=0;if(active)align(true);});
+}
 function end(){
-  active=false;markSeen();
-  window.removeEventListener("resize",onR);
+  active=false;markSeen();placeTok++;
+  window.removeEventListener("resize",onSR);
+  window.removeEventListener("scroll",onSR);
   if(els.ov)els.ov.remove();
 }
 document.addEventListener("keydown",function(e){
@@ -843,9 +936,6 @@ document.addEventListener("keydown",function(e){
 });
 })();
 </script>
-
-</body>
-</html>
 
 </body>
 </html>
